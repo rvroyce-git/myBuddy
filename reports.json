@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:15:20+05:30",
+  "generated_at": "2026-11-29T08:00:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -238,51 +238,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-11-28T08:00:04+05:30",
-        "headline": "AI startups secure major funding while unveiling new tools",
-        "summary": "European AI firms raised over €20 million across seed and follow‑on rounds, and several new AI‑powered products launched to help creators, marketers, and healthcare teams.",
+        "created_at": "2026-11-29T08:00:06+05:30",
+        "headline": "Big funding hits African fintech and AI, alongside several niche product launches",
+        "summary": "Tamara and Harbinger secured $400M and $340M respectively, fueling growth. New tools like OpenCrawl, Stacktrace, a women’s sports app, and Wender Desktop aim at specific user needs.",
         "items": [
           {
-            "title": "Nextesy, Swiss AI Startup with Balkan Roots, Raises €9M Seed Led by Swisscom Ventures",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjFmSDBka0x5Zm1KYzJWd0hCb3BRVHhJR01CZk83b1I4TWNOVlBQS3VjWWVKdkJpTDEwWTJQd0pEcU0wZm9ZdWVPenpLcE1IVlZoSXFDTnhyVU1nNWdaalVOazFhQ1VnNjhZbEZkWi0wbjIydzdwZm5tMUlDLVJmZDF0ME03ZTltb3Rpdlc0X25fM0NCRHM1cFFBVmRXQXFCWmxQVHlZUngwdkhobWlBZHhBVXpEQQ?oc=5",
-            "source": "The Recursive",
-            "blurb": "Nextesy secured €9 M seed funding, boosting its AI solutions for businesses.",
-            "published": "2026-11-27T13:06:13+00:00"
+            "title": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2FoaUJHQ0R6c28wb1JHTlg3YnA3em44ZUZWNmUzNFVfV1dhV1BZX1dZb3lOSkdCWkZjWFl0LXVhQTRhQjFGUVZ6WGpmd01vZlgzbFRSY05QTE5OWV9HUEpRdlhNeVVNbTVGYnRyVEdKRTRnVU11VDlobS11TE52NklabWJXMENmZFNVek1uWS1LbUtyM1VfYQ?oc=5",
+            "source": "shattered.io",
+            "blurb": "Tamara raises $400M, boosting its growth in Africa and Middle East markets.",
+            "published": "2026-11-28T12:35:21+00:00"
           },
           {
-            "title": "Dunzo founder Kabeer Biswas' AI startup M raises $9 million in follow-on round led by RTP",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQb01fX3dUN2t3VXhNbzJCUy1uY250T1d6cGtWQjVBSDhtbU9UeW1HQUZGZ2dUT1huS2FieEt0VWxxRFdHcWxHWHNOV2ZaaDgtRkRCQkxWZkhMRU9TWU5JbUNPaXFUT2NWN0hTZER5TFhYT05mVFJRMm9qdjl5WGlNRXM5alBMV3FHQmhKMnFYd3U1bHFpam1RMVNfeFBabTNSdDFQRHBZTFZfQ2NDQ0lhOHpnZzNaMENrZXJ4Sk1hMWN1TFJvZkxsdl9NWUVUVkNqNVl5YTI0N3AzTGpqRUt3NTdJVzN1dUE?oc=5",
-            "source": "Moneycontrol.com",
-            "blurb": "M raised $9 M in a follow‑on round, expanding its AI platform for brands.",
-            "published": "2026-11-27T09:13:00+00:00"
+            "title": "Harbinger secures $340M across latest funding rounds",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ3RKYWpFTGcycWFvSFFnYktNcGxzOTJkd3BxcGowTktXYUtPcWYtanRyZVhoa0xYemEtU1Y5NVc1VXV1bXVQRzN4Vm5zZ0w4VnNtbk5jSWVjVDZVOG9WbjQ5X25rcmJFZlplTHFOeHFqVHJaeVBPZnYyOU5Va01JUjNmN0dQWV9JX2c?oc=5",
+            "source": "Mezha.net",
+            "blurb": "Harbinger secures $340M across recent rounds, expanding its AI capabilities.",
+            "published": "2026-11-28T13:51:54+00:00"
           },
           {
-            "title": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPamk4dkVsX1pjV3hKLVZNdS1sNnJJNEw0SmRfeGtYSG9USENMODVzTkRRTWJCZWxGdWxiMzNVM1pNNmd5bTlOVS1uV0Z1NVZhUDJtajdoWm9aYmR2alp0TFRmR08yRXpSanFTb19Qay1qOHlJa3JDSnplOU50MVptVFdYVVBqTjBmdVBHWFVCQzdlUHE3bEdFdVJObkg4S0F4OHY4UnEwdVFLQnRrRUlHcGFBb0VxeG9VRk1STzFienpFUC1HUW1WZDNINHBGNzZYTVNCRg?oc=5",
-            "source": "EU-Startups",
-            "blurb": "SPCTR obtained €2.8 M to develop real‑time tumour margin tools for surgeons.",
-            "published": "2026-11-27T08:31:52+00:00"
+            "title": "This new sports app is designed specifically for women’s sports",
+            "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+            "source": "TechCrunch Startups",
+            "blurb": "New sports app targets women’s sports fans, offering engagement without real‑money gambling.",
+            "published": "2026-11-28T16:43:39+00:00"
           },
           {
-            "title": "Belgian cyber insurance startup Inqase raises €1M",
-            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZDlkbzA0Nlk1TXR4Tm1SLUxxZWhkNzd5NzRJUjBCVkVETFByQ0k2Yzl0RkIyNVpsd1hjS2hmV21sbG5QdHNMMHFfRE1zZWxxSzF5U2JqMFNlUzhCS05RNnlCYWdSQjFVWUFpZS00aTlXLVlwOFlLNTMtamQ2REVaOHo0NUU4UQ?oc=5",
-            "source": "Tech.eu",
-            "blurb": "Inqase lifted €1 M to grow its Belgian cyber‑insurance offering.",
-            "published": "2026-11-27T15:25:13+00:00"
-          },
-          {
-            "title": "Woomool",
-            "url": "https://www.producthunt.com/products/woomool",
+            "title": "OpenCrawl",
+            "url": "https://www.producthunt.com/products/opencrawl",
             "source": "Product Hunt",
-            "blurb": "Woomool launches an AI Canvas that turns ideas into visual drafts.",
-            "published": "2026-11-27T05:09:46+00:00"
+            "blurb": "OpenCrawl offers multiplayer for coding agents, letting developers collaborate AI code helpers.",
+            "published": "2026-11-27T22:38:08+00:00"
           },
           {
-            "title": "Depost AI",
-            "url": "https://www.producthunt.com/products/depost-ai",
+            "title": "Stacktrace",
+            "url": "https://www.producthunt.com/products/stacktrace",
             "source": "Product Hunt",
-            "blurb": "Depost AI introduces a LinkedIn agent that learns brand‑specific content strategies.",
-            "published": "2026-11-27T03:17:55+00:00"
+            "blurb": "Stacktrace provides real‑time steering and guardrails for AI agents, improving safety and control.",
+            "published": "2026-11-27T22:38:05+00:00"
+          },
+          {
+            "title": "Wender Desktop",
+            "url": "https://www.producthunt.com/products/wender",
+            "source": "Product Hunt",
+            "blurb": "Wender Desktop is a free Paper alternative, giving users a cost‑free note‑taking tool.",
+            "published": "2026-11-27T17:15:03+00:00"
           }
         ]
       }
