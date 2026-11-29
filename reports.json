@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:45:07+05:30",
+  "generated_at": "2026-11-29T06:30:47+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,44 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-11-28T06:30:43+05:30",
-        "headline": "Study warns AI chatbots could amplify government speech restrictions",
-        "summary": "A new study flags chatbots spreading government speech limits, while AI now simulates electron hops far longer than before. Unions demand safeguards, drones get AI guidance for palm pollination, and Meta’s moderation…",
+        "created_at": "2026-11-29T06:30:45+05:30",
+        "headline": "Hidden malware in Hugging Face AI models infects thousands",
+        "summary": "Security breach hits AI model hub, while Google speeds training and policymakers push AI regulation.",
         "items": [
           {
-            "title": "AI chatbots are at risk of spreading government restrictions on online speech, a new study says",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVjFuOFg0OGc1Q2h0QU00eks0ckNYclRuaXJsS0d3WThkNWlkS2VhNnhuVzZXbmdCWlJJS1dvWGdBWEJhM3pGVklJZm4tSnNHVTJJQWdyLS1HcGtCclp5dDJRM0pqQVNqaXpTam96MUFmMDRSWUhYdnJ6NmlWNzJtUmdkTTYwZ3hxQVY5ZU5sVnlock5kOFItSFlGaG1vcFd1RVpNWjBGRkNXSldZSUR0ZFZMWnhiWnloS3JQTkFRZkVEQzlyVllJTmFrcHdDOGVVV3c?oc=5",
-            "source": "Genocide Watch",
-            "blurb": "Study finds chatbots may spread government-imposed speech restrictions, raising free‑speech concerns.",
-            "published": "2026-11-28T00:36:51+00:00"
+            "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+            "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+            "source": "Hacker News",
+            "blurb": "Hidden malware in GGUF LLM models on Hugging Face infected 2400 users, raising security concerns.",
+            "published": "2026-11-28T11:57:04+00:00"
           },
           {
-            "title": "AI simulates electron hops over far longer times than conventional quantum calculations",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPekhZSHFNRGZyV0hnQnFadmpWanZFVmZrV1MwdFhuM3BTb1lCN215TDNBNld3RWF0WEZkd0ItdTlzMWkwc3JUNXFYakx6cFR2LWIwUmxZa0UzcVdXalEtNlQ3dGRMWThxLXNkODYyOFl6VVFsZTh0VkhNQkxXaGl1aUVR?oc=5",
-            "source": "Phys.org",
-            "blurb": "AI simulates electron hops over much longer times than traditional quantum calculations, boosting research speed.",
-            "published": "2026-11-27T23:40:05+00:00"
+            "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+            "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+            "source": "Hacker News",
+            "blurb": "Google's DeepCrossAttention delivers similar model quality up to three times faster, speeding AI training.",
+            "published": "2026-11-27T23:06:29+00:00"
           },
           {
-            "title": "AITUC meet in Bengaluru calls for safeguards against AI-driven worker exploitation",
-            "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeVh1SUtxb2E5SmpHa21KOExSY0YxQ1VZb0d4R1VfbTVPaGVINTZzcXI0MHg3cW5CUWVuNmZ6dVZCZk5xaUNjaE50X25JdlFwYkwxZUhubUVNSjNHYjBQemhHWWRERWcyR3Y0RERhd2Znd2U5Z3I3VkZieFhNLXVjZXNabGNkTVBFRFJoZWhrZ1pCc2lNQXpyZ3dZZGpVTk1HeDNScW9kV1J2YUhuVzNnVDhfc1dOTzRBOGZ4bUFLYzRadWdWclFJTXBKSjRNWWtwN0FjcE9lQ2pKTkJ3OGc?oc=5",
-            "source": "Deccan Herald",
-            "blurb": "AITUC meeting in Bengaluru urges safeguards against AI‑driven worker exploitation.",
-            "published": "2026-11-27T23:35:38+00:00"
+            "title": "From E-Rate to AI: Sen. Ed Markey’s Long Campaign for Digital Protections",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzNDZ2N3UHpEb0N6VFU2Z3NWby1qOUc3UkZMMjNuRVkxR1F5ZF9sMVM2c19LM3dDWGxtd2NMM015WVFMb2JWSFphbzZOZnpzNHVYcXBZQVI4ME5sTUMtbHp0OFVzUzNSNWtFWXpIdGo0VG83SlRTall3ZXkzRXpDOEpLLWRDRC1xcnFkanE1X21GOElTZ2VnQ3ZMZ3FqQXMycWZ3cw?oc=5",
+            "source": "Broadband Breakfast",
+            "blurb": "Sen. Ed Markey pushes digital protections, extending his E‑Rate advocacy to AI regulation.",
+            "published": "2026-11-28T23:04:09+00:00"
           },
           {
-            "title": "Offboard Artificial Intelligence Guides Low Cost Drone for Oil Palm Pollination",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUxDd3BjV05wQ3VERnFscjN4Q1lJQTY4MGVTZEFkSjdob1FxOUtybV9aWDN4VDhvWFNMcGQ4VlN3dG5UVFk1aC1MVHZrVGcxTDdBc20wZVpRWjl2Ym1WZEZJVHR2dnN2bGxXaWZnVzhGeDNoTjZ6aGVxc21OSTFySGM1OUpEUEhvNGxBQzdyR0tlTFZmdFBLR29STlR1UXc2YUs2UlBtNA?oc=5",
-            "source": "Bioengineer.org",
-            "blurb": "Offboard AI guides low‑cost drone for oil palm pollination, showing agricultural use.",
-            "published": "2026-11-27T21:12:46+00:00"
+            "title": "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom",
+            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMVM5N0c5LVVVeF9Eb1FoRXc1Z2hFdkpLOVpsclVvdmVmb29wLUNNUU9YTm1LN0tWTFhwMjB2alhrbWtpNHZrRXRIdldRVjBKcnRaQTVBaWtTUllYaXdDa0JyZHpRUlVQaG02cFJ4Y3pFZw?oc=5",
+            "source": "KuCoin",
+            "blurb": "Comparison of Anthropic and NVIDIA stocks to gauge investor exposure to the AI boom.",
+            "published": "2026-11-29T00:25:31+00:00"
           },
           {
-            "title": "Meta's Content Moderation Said to Be Severely Broken After Moving to Human Reviewers to AI",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPczY1UEsxblVVakRQbk5hNU9TSXU1NjdCS0tSZDllbGs2VjJ3di1WTWZld29aVnYwM3p3c2JtcElmWWhrM1RuWnVTMThlZmZYQkRtWFE5dWZ5RWs4d2t5R2djdEZBM1NBWXl2VXR3Z3dSRWw2QzZsRFFZbm80dV83SnczRkg?oc=5",
-            "source": "Futurism",
-            "blurb": "Meta’s shift to AI‑assisted moderation leaves system broken, according to reports.",
-            "published": "2026-11-27T19:51:00+00:00"
+            "title": "How labour demand is changing as AI improves",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYX0RnbG5LbjlpRWxzLVlpaHc1X2h4Ylo1T3hJQlBEZHBfNk52NkdwUXlwcjB1d1hzUGVQWXN1VU1QQW02YTRCNUlYU3V6S3ZMODVxcVhGbjZ4N3BYOUpiVzM5VjJNemxWOWdIdEVPSWhFeXVWTW01MQ?oc=5",
+            "source": "CEPR",
+            "blurb": "Study examines how AI advances are reshaping labour demand across industries.",
+            "published": "2026-11-29T00:25:49+00:00"
+          },
+          {
+            "title": "15 Basic Schools in Hohoe Introduced to Artificial Intelligence",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnWHBJVGx1V1c3S1lldWRVQlRDSHNNVVBMWnRVdzR5OWVhbEYtc3hPSmpwemxOTVFpY0dCTTBRQVBETDI5MkRQUUFacW9OeDNCTmRMMnM2SzdrSC1jUlQyaVVEd9IBXEFVX3lxTE1MM1c0YkZveWt6UXhRakEzLWtmeHJJRWRCQWtPaXo5Y0tSNEp5c3NXVTF3QWI4WEpnRVk3cXlpUW94MkFoalpMbUZKdDFmc1Z3aFpPRUYwS2ZQYVpU?oc=5",
+            "source": "Modern Ghana",
+            "blurb": "Fifteen basic schools in Hohoe start AI lessons, expanding tech education locally.",
+            "published": "2026-11-28T23:10:00+00:00"
           }
         ]
       }
