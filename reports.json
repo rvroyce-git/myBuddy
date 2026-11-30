@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:15:21+05:30",
+  "generated_at": "2026-11-30T07:30:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -110,51 +110,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-11-27T07:30:04+05:30",
-        "headline": "New benchmarks aim to test AI more realistically across diverse tasks",
-        "summary": "Today's items show fresh benchmarks for math reasoning, wearable fall detection, marine robotics, legal reasoning, AI performance, and time‑series tasks, each targeting more realistic evaluation.",
+        "created_at": "2026-11-30T07:30:05+05:30",
+        "headline": "New methods boost safety, privacy, and efficiency of retrieval‑augmented generation",
+        "summary": "RAG combines external evidence with language models to improve output quality. Recent papers add training‑free injection defenses, privacy‑aware federated client selection, constraint‑aligned retrieval, token‑efficient…",
         "items": [
           {
-            "title": "Diverse Alternative Reasoning Traces for Hard Math Problems",
-            "url": "https://arxiv.org/abs/2611.34928v1",
-            "source": "arXiv evaluation",
-            "blurb": "Diverse reasoning traces help evaluate LLMs on hard math where standard solutions are rare.",
-            "published": "2026-11-25T18:59:11+00:00"
+            "title": "BRAG: Bayesian Retrieval Augmented Generation",
+            "url": "https://arxiv.org/abs/2611.31656v1",
+            "source": "arXiv RAG",
+            "blurb": "BRAG introduces Bayesian weighting to choose retrieved chunks, unifying feedback heuristics.",
+            "published": "2026-11-23T22:41:00+00:00"
           },
           {
-            "title": "Standardized Deep Learning Benchmark Tests Wearable AI Models for Fall Detection",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRnlONXNjTTFNUFRicUVNekZ1N3l2N0dfbmliUmVGWDJTZHZpZ3BDS25rS1lKQjIxNWpVdG1yd3dLY1RGa2pOYkJOejBXQjhuLThIZzFVNllmeUpvZDlySlpockZ6X0YxVlBZUzlPUUVuSUlOcHp6Z1FKNTVjN2dUNkdiclItcWJjTTVrYkpMd0V2czloOG5aODkwR0xyUGNzZS1fdk1mOGY?oc=5",
-            "source": "Bioengineer.org",
-            "blurb": "Standardized benchmark tests wearable AI models' ability to detect falls accurately.",
-            "published": "2026-11-26T11:26:38+00:00"
+            "title": "MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance",
+            "url": "https://arxiv.org/abs/2611.34188v1",
+            "source": "arXiv RAG",
+            "blurb": "MINE offers a training‑free defense against indirect prompt injection using mutual information and embedding variance.",
+            "published": "2026-11-25T11:16:43+00:00"
           },
           {
-            "title": "One Ocean, Many Tasks: A Data-Grounded Simulation Suite and Benchmark for Marine Robotics",
-            "url": "https://arxiv.org/abs/2611.34925v1",
-            "source": "arXiv evaluation",
-            "blurb": "OneOcean provides a data‑grounded simulation suite and benchmark for marine robotics tasks.",
-            "published": "2026-11-25T18:58:56+00:00"
+            "title": "Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation",
+            "url": "https://arxiv.org/abs/2611.33890v1",
+            "source": "arXiv RAG",
+            "blurb": "Privacy‑Aware Adaptive Client Selection reduces query load and protects data in federated RAG.",
+            "published": "2026-11-25T07:05:49+00:00"
           },
           {
-            "title": "IMDA and Scale Advance AI Evaluation with New Legal Reasoning Benchmark",
-            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTzB0a2tsVWh1ODJOZ2tZR0J2dlpFWkluOGhsb2VGa1B3cW9MYVhaYjBTeVhxbWVHSWFuNi1sR29GRHR4TEFfZkVqZHN4ajJkSkhkbEZxSGJtUndIMVBhREkwVUp0N20zWDN5T205cVdKZmlGRFFhUDJRX1NFY0pRSFhLZHUtVkhERXR4Z3BYN0xKaktvdkE4V1RaN0lZa0NtSmRPRWswQ1ZxZEpWOFFDOW1DVTgxMEVaQWd6M0VMZTBDUQ?oc=5",
-            "source": "IMDA",
-            "blurb": "New legal reasoning benchmark released by IMDA and Scale Advance to evaluate AI.",
-            "published": "2026-11-26T02:53:17+00:00"
+            "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
+            "url": "https://arxiv.org/abs/2611.33497v1",
+            "source": "arXiv RAG",
+            "blurb": "CA‑RAG aligns retrieval with structural constraints, improving compliance‑sensitive long‑form generation.",
+            "published": "2026-11-24T22:18:26+00:00"
           },
           {
-            "title": "OpenClaw launches an AI performance benchmark that it argues is more realistic than others",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdWlCRUt4Mk9ncUFRenYzbWtSbU5IZUpWLS1jVkp0MHBaWlI5NldkT09GTUY5ZlZZWHNqeVJyeHRnYVREWkVWTzVQMjdlRmt2WlhlclZwS2FyV05WMGl0UnZvV18tMWZvd1QyZmRrUkxHdDZYaGZEZEV4LUlPdkdpLTlfM183eGE1X2lWc19ZTXBVc1lFRHlqZndBLWZVOGRDLW1MNXhPbGZUNmlTaWhDMkFoakZXbVJqQU4xZHdxSzNaM1NaTVlrY0FLX0tmd3VSSnlkM3hCc2k?oc=5",
-            "source": "Computerworld",
-            "blurb": "OpenClaw's AI performance benchmark claims greater realism than existing tests.",
-            "published": "2026-11-25T02:35:40+00:00"
+            "title": "Efficient Video Retrieval Augmented Generation via Token Allocation",
+            "url": "https://arxiv.org/abs/2611.32938v1",
+            "source": "arXiv RAG",
+            "blurb": "Efficient Video RAG allocates tokens per segment, cutting processing while keeping relevant visual evidence.",
+            "published": "2026-11-24T16:43:31+00:00"
           },
           {
-            "title": "Put the World Back: Timestamps Matter in Time Series Reasoning",
-            "url": "https://arxiv.org/abs/2611.34848v1",
-            "source": "arXiv evaluation",
-            "blurb": "Timestamp‑aware evaluation highlights whether models truly link events to time series data.",
-            "published": "2026-11-25T18:23:07+00:00"
+            "title": "Rethinking Document Indexing for LLM-based Analysis",
+            "url": "https://arxiv.org/abs/2611.31679v1",
+            "source": "arXiv RAG",
+            "blurb": "Rethinking document indexing avoids full‑text prompts, lowering cost and hallucination risk for LLM analysis.",
+            "published": "2026-11-23T23:10:00+00:00"
           }
         ]
       }
