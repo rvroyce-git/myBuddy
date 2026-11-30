@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:45:06+05:30",
+  "generated_at": "2026-11-30T06:30:46+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-11-29T06:30:45+05:30",
-        "headline": "Hidden malware in Hugging Face AI models infects thousands",
-        "summary": "Security breach hits AI model hub, while Google speeds training and policymakers push AI regulation.",
+        "created_at": "2026-11-30T06:30:45+05:30",
+        "headline": "OpenAI sues Apple over alleged AI trade‑secret theft",
+        "summary": "OpenAI has filed a countersuit accusing Apple of stealing its AI trade secrets, while Anthropic reports a cryptanalysis breakthrough, Samsung readies a humanoid robot, and policy and market shifts affect the AI sector.",
         "items": [
           {
-            "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-            "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+            "title": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
+            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVG5pRHdNMC0yR0UwM0w2OVY4UHFmNFhSOEVkekNvb2lHZkFOaHdzRmFnbXBPMzB3R2ptWHg4NlZKb2ZQU01RalRMSjhmeGJLbEE5QWU1ekZZUl9nTFJRd2xjNnN0dGJublFtV3djOGRBeTUtdjBqVGJsVkFmN3piMFJ5emt2bXZ6WFo1RmZaMkNiUWh3RWRjbFNUaWxVRmVicHFiUXdrdzA3ZEstRTh6S2s3bFI3YVk?oc=5",
+            "source": "PYMNTS.com",
+            "blurb": "OpenAI sues Apple, alleging theft of AI trade secrets.",
+            "published": "2026-11-29T22:36:54+00:00"
+          },
+          {
+            "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+            "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
             "source": "Hacker News",
-            "blurb": "Hidden malware in GGUF LLM models on Hugging Face infected 2400 users, raising security concerns.",
-            "published": "2026-11-28T11:57:04+00:00"
+            "blurb": "Anthropic claims breakthrough in theoretical cryptanalysis using AI.",
+            "published": "2026-11-29T19:54:02+00:00"
           },
           {
-            "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-            "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-            "source": "Hacker News",
-            "blurb": "Google's DeepCrossAttention delivers similar model quality up to three times faster, speeding AI training.",
-            "published": "2026-11-27T23:06:29+00:00"
+            "title": "Samsung Prepares to Unveil Humanoid Robot Model",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
+            "source": "PYMNTS.com",
+            "blurb": "Samsung to unveil new humanoid robot model, showcasing advanced AI.",
+            "published": "2026-11-30T00:21:34+00:00"
           },
           {
-            "title": "From E-Rate to AI: Sen. Ed Markey’s Long Campaign for Digital Protections",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzNDZ2N3UHpEb0N6VFU2Z3NWby1qOUc3UkZMMjNuRVkxR1F5ZF9sMVM2c19LM3dDWGxtd2NMM015WVFMb2JWSFphbzZOZnpzNHVYcXBZQVI4ME5sTUMtbHp0OFVzUzNSNWtFWXpIdGo0VG83SlRTall3ZXkzRXpDOEpLLWRDRC1xcnFkanE1X21GOElTZ2VnQ3ZMZ3FqQXMycWZ3cw?oc=5",
-            "source": "Broadband Breakfast",
-            "blurb": "Sen. Ed Markey pushes digital protections, extending his E‑Rate advocacy to AI regulation.",
-            "published": "2026-11-28T23:04:09+00:00"
+            "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
+            "source": "CNBC",
+            "blurb": "US chip restrictions may widen AI gap with China, officials warn.",
+            "published": "2026-11-29T23:03:44+00:00"
           },
           {
-            "title": "Anthropic vs. NVIDIA: Which Offers Better Exposure to the AI Boom",
-            "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tMVM5N0c5LVVVeF9Eb1FoRXc1Z2hFdkpLOVpsclVvdmVmb29wLUNNUU9YTm1LN0tWTFhwMjB2alhrbWtpNHZrRXRIdldRVjBKcnRaQTVBaWtTUllYaXdDa0JyZHpRUlVQaG02cFJ4Y3pFZw?oc=5",
-            "source": "KuCoin",
-            "blurb": "Comparison of Anthropic and NVIDIA stocks to gauge investor exposure to the AI boom.",
-            "published": "2026-11-29T00:25:31+00:00"
+            "title": "Deloitte eyes artificial intelligence hiring push in Big Four race",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXZiWksyTW5tNW5LZWJqSElwNlpFQ1ZvUE8zOWo5TTJmbGFzRzFQdmRHN2dkclV5b3NDSVprX3FyTHBxcXNQVG1MNW90dnBwTkFaLWpQYlFhZFI0MmVvei11czZUVGJMSHN3Y1c2eHFwbHNTQ1MzVTk2cFNBMmQwUG9UMUJRUHZOX0RabElheklkZlgzNE5IbnFPV1MyNVluZnB4ZFI4aWUtSVpjZEE?oc=5",
+            "source": "Financial News London",
+            "blurb": "Deloitte plans AI hiring push to compete in Big Four consulting.",
+            "published": "2026-11-30T00:14:18+00:00"
           },
           {
-            "title": "How labour demand is changing as AI improves",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBYX0RnbG5LbjlpRWxzLVlpaHc1X2h4Ylo1T3hJQlBEZHBfNk52NkdwUXlwcjB1d1hzUGVQWXN1VU1QQW02YTRCNUlYU3V6S3ZMODVxcVhGbjZ4N3BYOUpiVzM5VjJNemxWOWdIdEVPSWhFeXVWTW01MQ?oc=5",
-            "source": "CEPR",
-            "blurb": "Study examines how AI advances are reshaping labour demand across industries.",
-            "published": "2026-11-29T00:25:49+00:00"
-          },
-          {
-            "title": "15 Basic Schools in Hohoe Introduced to Artificial Intelligence",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnWHBJVGx1V1c3S1lldWRVQlRDSHNNVVBMWnRVdzR5OWVhbEYtc3hPSmpwemxOTVFpY0dCTTBRQVBETDI5MkRQUUFacW9OeDNCTmRMMnM2SzdrSC1jUlQyaVVEd9IBXEFVX3lxTE1MM1c0YkZveWt6UXhRakEzLWtmeHJJRWRCQWtPaXo5Y0tSNEp5c3NXVTF3QWI4WEpnRVk3cXlpUW94MkFoalpMbUZKdDFmc1Z3aFpPRUYwS2ZQYVpU?oc=5",
-            "source": "Modern Ghana",
-            "blurb": "Fifteen basic schools in Hohoe start AI lessons, expanding tech education locally.",
-            "published": "2026-11-28T23:10:00+00:00"
+            "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead",
+            "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaWU5SWJaeXdydUhDYUt2ajlpcHZGTkVyNHIzbzlnc1lwSDBVMk9KUFNKUndDTkNPNnRmV01pNXBVajhkaU1LeHRUQTR2NWtMWGhqam95NmZ6WXF5cDJidGlEdEZud0gzSU1KSUZmRllMSVh0eHd4Tm9acGxoVTlBNXd6b2xtTkZqanZTTFd2aFdtZW1aZ3REWnlxbzgzUTYwXzREZnFQb2VlOGRRYnFqMWpvU2VxZFc5THl1c2FUN3NXYVRSaTg5V205cjdfT3JGdGt0SFI1Qi1QVjNqd2tCQ0o1RmQ2bHZhWWUyRmtEYVNISHd0M3hybFhXcGppR08tVnBaeVBnN05EdVIzNzFWQ2RrRmxwNWNxMUpDNzdZX2xDQQ?oc=5",
+            "source": "The Globe and Mail",
+            "blurb": "Three AI stocks down over 50% suggested as Nvidia alternatives.",
+            "published": "2026-11-29T22:58:57+00:00"
           }
         ]
       }
