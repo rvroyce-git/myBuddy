@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T07:30:07+05:30",
+  "generated_at": "2026-11-30T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -224,51 +224,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-11-29T08:00:06+05:30",
-        "headline": "Big funding hits African fintech and AI, alongside several niche product launches",
-        "summary": "Tamara and Harbinger secured $400M and $340M respectively, fueling growth. New tools like OpenCrawl, Stacktrace, a women’s sports app, and Wender Desktop aim at specific user needs.",
+        "created_at": "2026-11-30T08:00:04+05:30",
+        "headline": "Astrobase secures $75M to build reusable rockets for India's space ambitions",
+        "summary": "Funding and new tools dominate the startup scene, with Astrobase raising $75 million for reusable rockets and several product launches targeting researchers, developers, and PR teams.",
         "items": [
           {
-            "title": "Tamara Lands $400M as Africa, Mideast Raise $552.6M",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX2FoaUJHQ0R6c28wb1JHTlg3YnA3em44ZUZWNmUzNFVfV1dhV1BZX1dZb3lOSkdCWkZjWFl0LXVhQTRhQjFGUVZ6WGpmd01vZlgzbFRSY05QTE5OWV9HUEpRdlhNeVVNbTVGYnRyVEdKRTRnVU11VDlobS11TE52NklabWJXMENmZFNVek1uWS1LbUtyM1VfYQ?oc=5",
-            "source": "shattered.io",
-            "blurb": "Tamara raises $400M, boosting its growth in Africa and Middle East markets.",
-            "published": "2026-11-28T12:35:21+00:00"
-          },
-          {
-            "title": "Harbinger secures $340M across latest funding rounds",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQ3RKYWpFTGcycWFvSFFnYktNcGxzOTJkd3BxcGowTktXYUtPcWYtanRyZVhoa0xYemEtU1Y5NVc1VXV1bXVQRzN4Vm5zZ0w4VnNtbk5jSWVjVDZVOG9WbjQ5X25rcmJFZlplTHFOeHFqVHJaeVBPZnYyOU5Va01JUjNmN0dQWV9JX2c?oc=5",
-            "source": "Mezha.net",
-            "blurb": "Harbinger secures $340M across recent rounds, expanding its AI capabilities.",
-            "published": "2026-11-28T13:51:54+00:00"
-          },
-          {
-            "title": "This new sports app is designed specifically for women’s sports",
-            "url": "https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/",
+            "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+            "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
             "source": "TechCrunch Startups",
-            "blurb": "New sports app targets women’s sports fans, offering engagement without real‑money gambling.",
-            "published": "2026-11-28T16:43:39+00:00"
+            "blurb": "Astrobase raises $75M Series A to develop reusable rockets for orbital launches by 2029.",
+            "published": "2026-11-30T00:00:00+00:00"
           },
           {
-            "title": "OpenCrawl",
-            "url": "https://www.producthunt.com/products/opencrawl",
+            "title": "Scholar Search by Context.dev",
+            "url": "https://www.producthunt.com/products/context-dev",
             "source": "Product Hunt",
-            "blurb": "OpenCrawl offers multiplayer for coding agents, letting developers collaborate AI code helpers.",
-            "published": "2026-11-27T22:38:08+00:00"
+            "blurb": "Scholar Search launches, letting researchers locate papers from vague memories, easing literature discovery.",
+            "published": "2026-11-29T03:57:43+00:00"
           },
           {
-            "title": "Stacktrace",
-            "url": "https://www.producthunt.com/products/stacktrace",
+            "title": "Yalqen Browser",
+            "url": "https://www.producthunt.com/products/yalqen-browser",
             "source": "Product Hunt",
-            "blurb": "Stacktrace provides real‑time steering and guardrails for AI agents, improving safety and control.",
-            "published": "2026-11-27T22:38:05+00:00"
+            "blurb": "Yalqen Browser, an open‑source Arc alternative, targets developers seeking customizable browsing tools.",
+            "published": "2026-11-28T19:46:05+00:00"
           },
           {
-            "title": "Wender Desktop",
-            "url": "https://www.producthunt.com/products/wender",
+            "title": "Skillland",
+            "url": "https://www.producthunt.com/products/skillland",
             "source": "Product Hunt",
-            "blurb": "Wender Desktop is a free Paper alternative, giving users a cost‑free note‑taking tool.",
-            "published": "2026-11-27T17:15:03+00:00"
+            "blurb": "Skillland offers pre‑scored agent skills, helping users assess capabilities before installation.",
+            "published": "2026-11-28T19:43:36+00:00"
+          },
+          {
+            "title": "Pulldog",
+            "url": "https://www.producthunt.com/products/pulldog",
+            "source": "Product Hunt",
+            "blurb": "Pulldog delivers a pocket‑sized PR manager, letting teams handle press releases on the go.",
+            "published": "2026-11-28T11:14:43+00:00"
+          },
+          {
+            "title": "Norwest Partner Backs Israel Cybersecurity Lead",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdERKY1R6Q054eEVzOTRGRkoyZmpKRlI5eHpTcnNPOXRSblB1MmpZdE1ELWZDVy0waHppQmFCWDVlRm1UNE1BOXVPQjV3WTFxcUR5MDRuUVNMcDJqcFhlaU45c0c2TkU0Rzg1SDBMQWl0b0tqLVU5N0haMTZmT1lrSS1qcW9tNDV3aGJTOF9ZSEwyUQ?oc=5",
+            "source": "shattered.io",
+            "blurb": "Norwest Partner backs Israeli cybersecurity leader, providing capital to expand its security solutions.",
+            "published": "2026-11-29T17:20:09+00:00"
           }
         ]
       }
