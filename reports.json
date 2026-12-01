@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:00:01+05:30",
+  "generated_at": "2026-12-01T06:30:48+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-11-30T06:30:45+05:30",
-        "headline": "OpenAI sues Apple over alleged AI trade‑secret theft",
-        "summary": "OpenAI has filed a countersuit accusing Apple of stealing its AI trade secrets, while Anthropic reports a cryptanalysis breakthrough, Samsung readies a humanoid robot, and policy and market shifts affect the AI sector.",
+        "created_at": "2026-12-01T06:30:46+05:30",
+        "headline": "OpenAI pushes safety standards as firms roll out new AI tools and controls",
+        "summary": "OpenAI proposes shared safety guidelines while Netomi and Google launch new AI‑driven products, and other firms unveil collaborative and niche AI tools.",
         "items": [
           {
-            "title": "OpenAI Countersuit Accuses Apple of Stealing Trade Secrets",
-            "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVG5pRHdNMC0yR0UwM0w2OVY4UHFmNFhSOEVkekNvb2lHZkFOaHdzRmFnbXBPMzB3R2ptWHg4NlZKb2ZQU01RalRMSjhmeGJLbEE5QWU1ekZZUl9nTFJRd2xjNnN0dGJublFtV3djOGRBeTUtdjBqVGJsVkFmN3piMFJ5emt2bXZ6WFo1RmZaMkNiUWh3RWRjbFNUaWxVRmVicHFiUXdrdzA3ZEstRTh6S2s3bFI3YVk?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "OpenAI sues Apple, alleging theft of AI trade secrets.",
-            "published": "2026-11-29T22:36:54+00:00"
+            "title": "Netomi unlocks the agentic web for the enterprise",
+            "url": "https://openai.com/business/customer-stories/netomi-2026",
+            "source": "OpenAI News",
+            "blurb": "Netomi launches Agentic Digital Experience Studio, using OpenAI tech to personalize enterprise digital interactions.",
+            "published": "2026-11-30T08:00:00+00:00"
           },
           {
-            "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-            "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+            "title": "People must remain in control of the future",
+            "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+            "source": "OpenAI News",
+            "blurb": "OpenAI proposes shared AI safety standards to keep people in control as AI gets more capable.",
+            "published": "2026-11-30T00:00:00+00:00"
+          },
+          {
+            "title": "We're rolling out a new model training control for Search Services History.",
+            "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+            "source": "Google AI Blog",
+            "blurb": "Google adds setting to opt out of AI training while retaining Search, Maps, Shopping history.",
+            "published": "2026-11-30T15:00:00+00:00"
+          },
+          {
+            "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+            "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+            "source": "OpenAI News",
+            "blurb": "Smart Biz iT's cyber coach coordinates tasks, follow‑ups and catches issues for small teams.",
+            "published": "2026-11-30T00:00:00+00:00"
+          },
+          {
+            "title": "CrowdGPT – A Collaboratively Trained AI",
+            "url": "https://www.crowdgpt.net/",
             "source": "Hacker News",
-            "blurb": "Anthropic claims breakthrough in theoretical cryptanalysis using AI.",
-            "published": "2026-11-29T19:54:02+00:00"
+            "blurb": "CrowdGPT is an AI model trained collaboratively, highlighting community‑driven development.",
+            "published": "2026-11-30T19:48:01+00:00"
           },
           {
-            "title": "Samsung Prepares to Unveil Humanoid Robot Model",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWUxOXVLNUpDZkpTbXgxNG15YmlPRnZiRnZjUDVmTlVyaXpDakNGU0dWZHRCcXQ2dkVDa1Fma3pOQXo4UE9UbEJna2htQlAtS0ZNYzZUYmdkSzV6OW1LS25qNlg4VFdmR3FIYmV1LWtPYWdiYU1tVk5sM1lqSjBWckQxWldEZGxJdkg4NzNVcFVXcjFibXRrb3NrbVY0VGQxR1d1TGFBRjk?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "Samsung to unveil new humanoid robot model, showcasing advanced AI.",
-            "published": "2026-11-30T00:21:34+00:00"
-          },
-          {
-            "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE96eHhIV3FpYmtOdmpGcm5EOFNuT1B3MElfbHBoTTl5dS1BM1cwN2ZObFlaRFpjWnpkQmNWSjV3OE83WG5VOXhoNjFuSFF2SzR3OGFFb0I2aWs3am9jdDlBMWdpU3RHcEM2X09wdlRtblp0NUZI0gF6QVVfeXFMUFRGQUxiY2tFczlSRl95ZjVMYzR3d21RdFZRTXRsYzZJcUNHeGJKV2l4SXFqY21pdUt1VTk0SmNIN0E0MmlLWlA0MlZ4RmhkNWo2NHlSeDRzdVItUERnQmdKdGd3SEZYZDhDbEFXckJTOWl4MTdOMklvOGc?oc=5",
-            "source": "CNBC",
-            "blurb": "US chip restrictions may widen AI gap with China, officials warn.",
-            "published": "2026-11-29T23:03:44+00:00"
-          },
-          {
-            "title": "Deloitte eyes artificial intelligence hiring push in Big Four race",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbXZiWksyTW5tNW5LZWJqSElwNlpFQ1ZvUE8zOWo5TTJmbGFzRzFQdmRHN2dkclV5b3NDSVprX3FyTHBxcXNQVG1MNW90dnBwTkFaLWpQYlFhZFI0MmVvei11czZUVGJMSHN3Y1c2eHFwbHNTQ1MzVTk2cFNBMmQwUG9UMUJRUHZOX0RabElheklkZlgzNE5IbnFPV1MyNVluZnB4ZFI4aWUtSVpjZEE?oc=5",
-            "source": "Financial News London",
-            "blurb": "Deloitte plans AI hiring push to compete in Big Four consulting.",
-            "published": "2026-11-30T00:14:18+00:00"
-          },
-          {
-            "title": "Instead of Rushing to Buy Nvidia, Here Are 3 Artificial Intelligence (AI) Stocks Down More Than 50% to Buy Instead",
-            "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNaWU5SWJaeXdydUhDYUt2ajlpcHZGTkVyNHIzbzlnc1lwSDBVMk9KUFNKUndDTkNPNnRmV01pNXBVajhkaU1LeHRUQTR2NWtMWGhqam95NmZ6WXF5cDJidGlEdEZud0gzSU1KSUZmRllMSVh0eHd4Tm9acGxoVTlBNXd6b2xtTkZqanZTTFd2aFdtZW1aZ3REWnlxbzgzUTYwXzREZnFQb2VlOGRRYnFqMWpvU2VxZFc5THl1c2FUN3NXYVRSaTg5V205cjdfT3JGdGt0SFI1Qi1QVjNqd2tCQ0o1RmQ2bHZhWWUyRmtEYVNISHd0M3hybFhXcGppR08tVnBaeVBnN05EdVIzNzFWQ2RrRmxwNWNxMUpDNzdZX2xDQQ?oc=5",
-            "source": "The Globe and Mail",
-            "blurb": "Three AI stocks down over 50% suggested as Nvidia alternatives.",
-            "published": "2026-11-29T22:58:57+00:00"
+            "title": "Multiscale Artificial Intelligence Pipeline Accurately Measures Nematode Body Size Across Complex Postures",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNYTJXay1ZY1lIM1Y0YWo3T1phT1MxekF3NXlhcUVDV0VxQ1BWM3Y5UWtWdWRTUzFzMTQ1cG1UYUt0SmI5QmtGVjdiR0NYX1Bodm5kSHpYa1lBMnNFczY0emhEdzU3cFRkb0lCbzg0VksxRFpiWVFPNjUtRi1jdnFobm9vV1gyVWM2OW1HUnhMSUpKc0ozNXZINUJGLVdPenJ4MTJkNVJoRGZvR1NCb3BHVHVMWS1UNnZfTWR6a280bU5IdGdLdzN1bElfQQ?oc=5",
+            "source": "Bioengineer.org",
+            "blurb": "New AI pipeline measures nematode body size accurately, even in complex postures.",
+            "published": "2026-12-01T00:22:30+00:00"
           }
         ]
       }
