@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T08:00:07+05:30",
+  "generated_at": "2026-12-01T08:15:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -309,16 +309,44 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-11-30T08:15:03+05:30",
-        "headline": "Kandinsky-ImageSR-2.0, an open-source image-to-image model, gains traction",
-        "summary": "The Kandinsky-ImageSR-2.0 model from kandinskylab performs image-to-image transformations. It has over 1,700 downloads and 400 likes on Hugging Face.",
+        "created_at": "2026-12-01T08:15:05+05:30",
+        "headline": "New open‑source models Olmicro and Granite Docling V2 aim for efficiency and document AI",
+        "summary": "Hugging Face introduces Olmicro, small hybrid models, and Granite Docling V2, compact vision‑language models for document conversion. Other posts discuss broader open‑source trends and tools, but give few specifics.",
         "items": [
           {
-            "title": "kandinskylab/Kandinsky-ImageSR-2.0",
-            "url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
-            "source": "Hugging Face Trending",
-            "blurb": "Image-to-image model from kandinskylab, popular with 1,744 downloads and 411 likes",
-            "published": "2026-11-24T08:51:19+00:00"
+            "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+            "url": "https://huggingface.co/blog/allenai/olmicro",
+            "source": "Hugging Face Blog",
+            "blurb": "Olmicro: small, efficient hybrid models released openly for various AI tasks.",
+            "published": "2026-11-30T16:17:39+00:00"
+          },
+          {
+            "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+            "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+            "source": "Hugging Face Blog",
+            "blurb": "Granite Docling V2: compact vision‑language model for end‑to‑end document conversion.",
+            "published": "2026-11-30T15:10:01+00:00"
+          },
+          {
+            "title": "State of Open Source on Hugging Face: Fall 2026",
+            "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+            "source": "Hugging Face Blog",
+            "blurb": "State of Open Source report outlines 2026 trends on Hugging Face.",
+            "published": "2026-11-30T22:15:02+00:00"
+          },
+          {
+            "title": "AutoFA: Towards Targeted AI Improvement",
+            "url": "https://huggingface.co/blog/nvidia/autofa",
+            "source": "Hugging Face Blog",
+            "blurb": "AutoFA explores targeted AI improvement, details on implementation are limited.",
+            "published": "2026-11-30T13:56:10+00:00"
+          },
+          {
+            "title": "Edge AI in wonderland",
+            "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+            "source": "Hugging Face Blog",
+            "blurb": "Edge AI in wonderland discusses edge computing AI, but provides few specifics.",
+            "published": "2026-11-30T11:16:32+00:00"
           }
         ]
       }
