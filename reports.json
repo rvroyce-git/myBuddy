@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:30:05+05:30",
+  "generated_at": "2026-12-01T07:45:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -195,51 +195,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-11-28T07:45:04+05:30",
-        "headline": "New benchmarks and models aim to make AI agents more versatile and responsive",
-        "summary": "Researchers introduce methods to improve long‑sequence stability, broaden agent benchmarks, and boost visual and interactive AI performance, while scaling in‑context learning for robotics.",
+        "created_at": "2026-12-01T07:45:05+05:30",
+        "headline": "New AI papers boost robot touch, LLM speed, and tool-use reliability",
+        "summary": "Researchers introduce tactile supervision for real‑world robot tasks, joint scheduling to speed LLM agents, and a benchmark for trustworthy tool use. Other work improves visual decision models, predicts reasoning…",
         "items": [
           {
-            "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
-            "url": "https://huggingface.co/papers/2611.34051",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Gated DeltaNet‑2 adds channel‑wise erase/write control, helping stable long‑sequence modeling.",
-            "published": "2026-11-24T19:00:00+00:00"
+            "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
+            "url": "https://arxiv.org/abs/2611.38632v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Code-as-Policy robots gain tactile feedback, improving real‑world manipulation beyond simulation.",
+            "published": "2026-11-28T08:18:29+00:00"
           },
           {
-            "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-            "url": "https://huggingface.co/papers/2611.34232",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "OS‑Omni benchmark tests a single agent across web, mobile, and desktop long‑term tasks.",
-            "published": "2026-11-24T19:00:00+00:00"
+            "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
+            "url": "https://arxiv.org/abs/2611.38629v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "JS² combines scheduling and speculative decoding, cutting LLM‑agent task completion time.",
+            "published": "2026-11-28T08:09:25+00:00"
           },
           {
-            "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
-            "url": "https://huggingface.co/papers/2611.34813",
+            "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+            "url": "https://huggingface.co/papers/2611.37957",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Coding agents outperform video models at visual reasoning, using code generation to solve vision tasks.",
-            "published": "2026-11-24T19:00:00+00:00"
+            "blurb": "MultiVerse tests agents’ ability to ask clarifications and use tools reliably in complex tasks.",
+            "published": "2026-11-26T19:00:00+00:00"
           },
           {
-            "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-            "url": "https://huggingface.co/papers/2611.28732",
+            "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+            "url": "https://huggingface.co/papers/2611.37375",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Entangle scales human‑video in‑context learning for robot manipulation on unseen tasks, authors report.",
-            "published": "2026-11-24T19:00:00+00:00"
+            "blurb": "LightDecision‑1 offers an open‑vocab multimodal decision model preserving visual semantics.",
+            "published": "2026-11-26T19:00:00+00:00"
           },
           {
-            "title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
-            "url": "https://huggingface.co/papers/2611.34693",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "ShowNow introduces fine‑grained speculative streaming to cut latency in interactive world‑model video generation.",
-            "published": "2026-11-24T19:00:00+00:00"
+            "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
+            "url": "https://arxiv.org/abs/2611.38628v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Authors propose label‑free method to predict when reasoning answers will break under rewording.",
+            "published": "2026-11-28T08:09:12+00:00"
           },
           {
-            "title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
-            "url": "https://huggingface.co/papers/2611.34852",
+            "title": "DMTP: A Better First Token for Block Drafting via MTP",
+            "url": "https://huggingface.co/papers/2611.37561",
             "source": "Hugging Face Daily Papers",
-            "blurb": "DRBench Pro provides a knowledge‑centric test for deep research agents, measuring direction‑finding ability.",
-            "published": "2026-11-24T19:00:00+00:00"
+            "blurb": "DMTP introduces a better first token, enhancing block‑draft speculative decoding efficiency.",
+            "published": "2026-11-26T19:00:00+00:00"
           }
         ]
       }
