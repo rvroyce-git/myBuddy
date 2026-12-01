@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:45:07+05:30",
+  "generated_at": "2026-12-01T08:00:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -252,51 +252,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-11-30T08:00:04+05:30",
-        "headline": "Astrobase secures $75M to build reusable rockets for India's space ambitions",
-        "summary": "Funding and new tools dominate the startup scene, with Astrobase raising $75 million for reusable rockets and several product launches targeting researchers, developers, and PR teams.",
+        "created_at": "2026-12-01T08:00:05+05:30",
+        "headline": "AI chip startup Nuvacore secures $200M Series A, hitting $2.2B valuation",
+        "summary": "Nuvacore’s massive funding underscores growing demand for AI‑optimized hardware. Meanwhile, Astrobase, Caelus Space, and wearable startups launch products tackling rockets, infrastructure safety, and health monitoring.",
         "items": [
           {
-            "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
-            "url": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+            "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+            "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
             "source": "TechCrunch Startups",
-            "blurb": "Astrobase raises $75M Series A to develop reusable rockets for orbital launches by 2029.",
-            "published": "2026-11-30T00:00:00+00:00"
+            "blurb": "Nuvacore raised $200M Series A, valuation $2.2B, delivering AI‑optimized processors for data centers.",
+            "published": "2026-11-30T14:11:43+00:00"
           },
           {
-            "title": "Scholar Search by Context.dev",
-            "url": "https://www.producthunt.com/products/context-dev",
+            "title": "Tech3 | Astrobase raises $75 million to build reusable rockets; Sahi valuation zooms to $600 million; and more",
+            "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ2oxdnJxNGpvZTNmWkczblBOVElUaWwwTXE0VU1wQTgwRmQ1N2ZweDFuX3BjNTJfZlhuQ1VwYmF6cF9XX3ZWZVBiMmtvLVF3WjJmMFo3aFZkTHVFTi0xUjRmWXhZUFY2d0RPSFlDOWZpMkhtcTlRRnh2QUhJS21iVUgxbTZHRnlFZUNCQnpmZ1UwQ0ozZXgwcGFCOVFyb2ZvdktfY0loYXFVT1kwbVB6ajFrZEdOdnVWekhibEVlSVcxOFJGRUdpVjMwUUVOeWhha3VsUWRHa2pLanAxaGVGSXo3X1lRZjlXcmVlTWFQOHN1Y19ieUR1WUl0UjBxbVg2aEd0dVdnZHgzZw?oc=5",
+            "source": "Moneycontrol.com",
+            "blurb": "Astrobase secured $75M to develop reusable rockets, aiming to lower launch costs.",
+            "published": "2026-11-30T14:56:18+00:00"
+          },
+          {
+            "title": "This startup uses AI to predict building and bridge collapses from space",
+            "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+            "source": "TechCrunch Startups",
+            "blurb": "Caelus Space uses AI and satellite images to predict building and bridge collapses, enhancing safety.",
+            "published": "2026-11-30T14:23:06+00:00"
+          },
+          {
+            "title": "Parallel AI for Google Ads",
+            "url": "https://www.producthunt.com/products/parallel-4",
             "source": "Product Hunt",
-            "blurb": "Scholar Search launches, letting researchers locate papers from vague memories, easing literature discovery.",
-            "published": "2026-11-29T03:57:43+00:00"
+            "blurb": "Parallel AI audits and runs Google Ads, helping marketers stop wasteful ad spend.",
+            "published": "2026-11-30T02:55:07+00:00"
           },
           {
-            "title": "Yalqen Browser",
-            "url": "https://www.producthunt.com/products/yalqen-browser",
+            "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
+            "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
+            "source": "TechCrunch Startups",
+            "blurb": "Two startups develop smart contact lenses and skin bandages, bringing electronics directly onto the body.",
+            "published": "2026-11-29T21:54:57+00:00"
+          },
+          {
+            "title": "HeyDot",
+            "url": "https://www.producthunt.com/products/heydot",
             "source": "Product Hunt",
-            "blurb": "Yalqen Browser, an open‑source Arc alternative, targets developers seeking customizable browsing tools.",
-            "published": "2026-11-28T19:46:05+00:00"
-          },
-          {
-            "title": "Skillland",
-            "url": "https://www.producthunt.com/products/skillland",
-            "source": "Product Hunt",
-            "blurb": "Skillland offers pre‑scored agent skills, helping users assess capabilities before installation.",
-            "published": "2026-11-28T19:43:36+00:00"
-          },
-          {
-            "title": "Pulldog",
-            "url": "https://www.producthunt.com/products/pulldog",
-            "source": "Product Hunt",
-            "blurb": "Pulldog delivers a pocket‑sized PR manager, letting teams handle press releases on the go.",
-            "published": "2026-11-28T11:14:43+00:00"
-          },
-          {
-            "title": "Norwest Partner Backs Israel Cybersecurity Lead",
-            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdERKY1R6Q054eEVzOTRGRkoyZmpKRlI5eHpTcnNPOXRSblB1MmpZdE1ELWZDVy0waHppQmFCWDVlRm1UNE1BOXVPQjV3WTFxcUR5MDRuUVNMcDJqcFhlaU45c0c2TkU0Rzg1SDBMQWl0b0tqLVU5N0haMTZmT1lrSS1qcW9tNDV3aGJTOF9ZSEwyUQ?oc=5",
-            "source": "shattered.io",
-            "blurb": "Norwest Partner backs Israeli cybersecurity leader, providing capital to expand its security solutions.",
-            "published": "2026-11-29T17:20:09+00:00"
+            "blurb": "HeyDot lets users say “Hey” plus a domain name to trigger ChatGPT responses.",
+            "published": "2026-11-29T22:15:54+00:00"
           }
         ]
       }
