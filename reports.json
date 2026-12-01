@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T06:30:48+05:30",
+  "generated_at": "2026-12-01T07:00:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,16 +66,44 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-11-30T07:00:04+05:30",
-        "headline": "New Balance Japan breach exposes millions of customer records",
-        "summary": "A third‑party breach leaked 3.74 million New Balance Japan online‑store records, compromising personal data.",
+        "created_at": "2026-12-01T07:00:05+05:30",
+        "headline": "Critical WordPress plugin flaw and other active exploits threaten personal and web assets",
+        "summary": "Hackers are exploiting a critical WP Rocket bug, plus known attacks on Google Authenticator, Rejetto file server, Android TV boxes, and a DNS provider breach. Update, patch, and secure affected devices promptly.",
         "items": [
           {
-            "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
-            "url": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+            "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
             "source": "BleepingComputer",
-            "blurb": "New Balance Japan online store data leaked; personal info of 3.74 M customers exposed",
-            "published": "2026-11-29T15:16:42+00:00"
+            "blurb": "WP Rocket plugin (CVE‑2026‑125812) allows arbitrary PHP execution; update immediately.",
+            "published": "2026-11-30T16:20:14+00:00"
+          },
+          {
+            "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+            "source": "CISA Advisories",
+            "blurb": "Rejetto HTTP File Server (CVE‑2026‑61500) uses weak PRNG; apply vendor patch.",
+            "published": "2026-11-30T12:00:00+00:00"
+          },
+          {
+            "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+            "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+            "source": "BleepingComputer",
+            "blurb": "Google Authenticator iOS 27 update crashes, locking 2FA codes; postpone update.",
+            "published": "2026-11-30T23:16:29+00:00"
+          },
+          {
+            "title": "GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps",
+            "url": "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+            "source": "The Hacker News",
+            "blurb": "GreedyRat hijacks Android TV boxes for bandwidth selling; uninstall unknown apps, monitor traffic.",
+            "published": "2026-11-30T16:38:52+00:00"
+          },
+          {
+            "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+            "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+            "source": "The Hacker News",
+            "blurb": "easyDNS breach exposed AWS keys and mail hashes; rotate keys, change passwords now.",
+            "published": "2026-11-30T16:02:56+00:00"
           }
         ]
       }
