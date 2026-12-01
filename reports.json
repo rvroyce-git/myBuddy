@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:00:07+05:30",
+  "generated_at": "2026-12-01T07:30:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -138,51 +138,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-11-30T07:30:05+05:30",
-        "headline": "New methods boost safety, privacy, and efficiency of retrieval‑augmented generation",
-        "summary": "RAG combines external evidence with language models to improve output quality. Recent papers add training‑free injection defenses, privacy‑aware federated client selection, constraint‑aligned retrieval, token‑efficient…",
+        "created_at": "2026-12-01T07:30:03+05:30",
+        "headline": "AI agents expand into tool use, planning, and self‑debugging",
+        "summary": "AI agents are learning to handle complex tool chains, plan under uncertainty, create code from images, and even edit neural network weights, showing growing versatility.",
         "items": [
           {
-            "title": "BRAG: Bayesian Retrieval Augmented Generation",
-            "url": "https://arxiv.org/abs/2611.31656v1",
-            "source": "arXiv RAG",
-            "blurb": "BRAG introduces Bayesian weighting to choose retrieved chunks, unifying feedback heuristics.",
-            "published": "2026-11-23T22:41:00+00:00"
+            "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+            "url": "https://arxiv.org/abs/2611.37957v1",
+            "source": "arXiv agents",
+            "blurb": "MultiVerse benchmark tests agents’ ability to ask clarifying questions for incomplete, multi‑tool tasks.",
+            "published": "2026-11-27T18:59:57+00:00"
           },
           {
-            "title": "MINE: A Training-Free Defense against Indirect Prompt Injection via Mutual Information and Embedding Variance",
-            "url": "https://arxiv.org/abs/2611.34188v1",
-            "source": "arXiv RAG",
-            "blurb": "MINE offers a training‑free defense against indirect prompt injection using mutual information and embedding variance.",
-            "published": "2026-11-25T11:16:43+00:00"
+            "title": "AWS Launches AI Agents That Predict Returns and Process Refunds",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEszSTZZY1RTeFJISi1EWlNuMFNPWUtHWEZlblUxYUpFU05Dc1g1MlhrZUg1YV9HX0JDcEdvaTFRXzJxZzU5ZVBvOXQzb1hNWDdMOFhJdUNBYWJkR1lhUlpyYmlqLTZmQWpLVWxlaXZubXFDRmt0clllUWtneHR6d2pjbFJidkhMWDJVWkVlVFFVTmxnaS1fQlhuNnJvbWNPSWprVUdpRmNxcEwtdmtBblFTUzQ3WUh4QzhlMFRR?oc=5",
+            "source": "PYMNTS.com",
+            "blurb": "AWS launches agents that forecast product returns and automatically handle refund processing.",
+            "published": "2026-12-01T01:41:58+00:00"
           },
           {
-            "title": "Privacy-Aware Adaptive Client Selection for Federated Retrieval-Augmented Generation",
-            "url": "https://arxiv.org/abs/2611.33890v1",
-            "source": "arXiv RAG",
-            "blurb": "Privacy‑Aware Adaptive Client Selection reduces query load and protects data in federated RAG.",
-            "published": "2026-11-25T07:05:49+00:00"
+            "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
+            "url": "https://arxiv.org/abs/2611.37955v1",
+            "source": "arXiv agents",
+            "blurb": "Belief‑guided planning lets robots imagine hidden object states to act in dynamic homes.",
+            "published": "2026-11-27T18:59:52+00:00"
           },
           {
-            "title": "CA-RAG: Constraint-Aligned Retrieval for Structurally Faithful Long-Form Generation",
-            "url": "https://arxiv.org/abs/2611.33497v1",
-            "source": "arXiv RAG",
-            "blurb": "CA‑RAG aligns retrieval with structural constraints, improving compliance‑sensitive long‑form generation.",
-            "published": "2026-11-24T22:18:26+00:00"
+            "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+            "url": "https://arxiv.org/abs/2611.37943v1",
+            "source": "arXiv agents",
+            "blurb": "Bowerbird agents generate websites from screenshots using long‑horizon perception, coding, and verification steps.",
+            "published": "2026-11-27T18:58:37+00:00"
           },
           {
-            "title": "Efficient Video Retrieval Augmented Generation via Token Allocation",
-            "url": "https://arxiv.org/abs/2611.32938v1",
-            "source": "arXiv RAG",
-            "blurb": "Efficient Video RAG allocates tokens per segment, cutting processing while keeping relevant visual evidence.",
-            "published": "2026-11-24T16:43:31+00:00"
+            "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
+            "url": "https://arxiv.org/abs/2611.37941v1",
+            "source": "arXiv agents",
+            "blurb": "COMPASS combines reasoning and precise motor control so robots follow vague instructions safely.",
+            "published": "2026-11-27T18:58:09+00:00"
           },
           {
-            "title": "Rethinking Document Indexing for LLM-based Analysis",
-            "url": "https://arxiv.org/abs/2611.31679v1",
-            "source": "arXiv RAG",
-            "blurb": "Rethinking document indexing avoids full‑text prompts, lowering cost and hallucination risk for LLM analysis.",
-            "published": "2026-11-23T23:10:00+00:00"
+            "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
+            "url": "https://arxiv.org/abs/2611.37936v1",
+            "source": "arXiv agents",
+            "blurb": "Bench the Weights evaluates agents’ skill at directly editing neural network weights for debugging.",
+            "published": "2026-11-27T18:57:10+00:00"
           }
         ]
       }
