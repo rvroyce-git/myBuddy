@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:45:06+05:30",
+  "generated_at": "2026-12-02T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -231,51 +231,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-01T08:00:05+05:30",
-        "headline": "AI chip startup Nuvacore secures $200M Series A, hitting $2.2B valuation",
-        "summary": "Nuvacore’s massive funding underscores growing demand for AI‑optimized hardware. Meanwhile, Astrobase, Caelus Space, and wearable startups launch products tackling rockets, infrastructure safety, and health monitoring.",
+        "created_at": "2026-12-02T08:00:05+05:30",
+        "headline": "Big funding rounds and AI‑powered product launches dominate startup news",
+        "summary": "Eon secured $250 M at a $7 B valuation, while Etched’s round values it at $40 B. New tools include AWS’s AI Office suite, Besydr’s coding supervisor, and other funded startups.",
         "items": [
           {
-            "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
-            "url": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+            "title": "AI data startup Eon raises $250M at $7B valuation",
+            "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
             "source": "TechCrunch Startups",
-            "blurb": "Nuvacore raised $200M Series A, valuation $2.2B, delivering AI‑optimized processors for data centers.",
-            "published": "2026-11-30T14:11:43+00:00"
+            "blurb": "Eon raised $250 M, reaching a $7 B valuation, boosting its AI data platform.",
+            "published": "2026-12-01T19:38:52+00:00"
           },
           {
-            "title": "Tech3 | Astrobase raises $75 million to build reusable rockets; Sahi valuation zooms to $600 million; and more",
-            "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPQ2oxdnJxNGpvZTNmWkczblBOVElUaWwwTXE0VU1wQTgwRmQ1N2ZweDFuX3BjNTJfZlhuQ1VwYmF6cF9XX3ZWZVBiMmtvLVF3WjJmMFo3aFZkTHVFTi0xUjRmWXhZUFY2d0RPSFlDOWZpMkhtcTlRRnh2QUhJS21iVUgxbTZHRnlFZUNCQnpmZ1UwQ0ozZXgwcGFCOVFyb2ZvdktfY0loYXFVT1kwbVB6ajFrZEdOdnVWekhibEVlSVcxOFJGRUdpVjMwUUVOeWhha3VsUWRHa2pLanAxaGVGSXo3X1lRZjlXcmVlTWFQOHN1Y19ieUR1WUl0UjBxbVg2aEd0dVdnZHgzZw?oc=5",
-            "source": "Moneycontrol.com",
-            "blurb": "Astrobase secured $75M to develop reusable rockets, aiming to lower launch costs.",
-            "published": "2026-11-30T14:56:18+00:00"
+            "title": "Exclusive | New Funding Round Led by Khosla Ventures Would Value Chip Startup Etched at $40 Billion",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYjlDM0hXWlpZTGFpQl9YWnVzeXpsUDVCdUhMaEV2aFlRWXpUY01pOC1kZmwtZEp5SWR6Z2ZDVFlNVHFZVl95cnduaEtZTWhsVm5TbHRZMmpiWlRpb3l0VXVaSlk3OHdJeWo2c0IxdGtPUUxqUFpNMzBYMXVzMnVaN2lVMXp6S01neHFDUVIxa2pHTTlBLUtwVDZWUUMxanduc1pKXzN0M3ZxbDNiZ0psSVNqVlBSN1A4ODJkVkl5aGc0WTNNREl3c3hTejI4alFF?oc=5",
+            "source": "WSJ",
+            "blurb": "Etched’s new funding values the chip startup at $40 B, signaling strong investor interest.",
+            "published": "2026-12-01T21:18:00+00:00"
           },
           {
-            "title": "This startup uses AI to predict building and bridge collapses from space",
-            "url": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+            "title": "Canva alumni grab Vinod Khosla’s attention for $20 million Seed round",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzh3dUtINkFNY2gyV0pXRHoxZzdNZDg2TEI5SGpCWHVVdU1NMktOQndEWl82TkZyZWFMZEJTMGVCcndyVGVKaVYtcXN1MDhlaHZpcmhfQWt4RVd6QTk1RWkwYUJEVUNGaUFNSGhwWTlSZmlBcWNKR2lKRHFYQnRUandiTXVsc2FBMXNkWE5NbjFRdXk0YWFFUC1lZmczUXJnck8tVkNsRThxX2tKUV9adQ?oc=5",
+            "source": "Startup Daily",
+            "blurb": "Canva alumni secured a $20 M seed round, attracting Vinod Khosla’s backing.",
+            "published": "2026-12-01T22:26:56+00:00"
+          },
+          {
+            "title": "Pure raises $12.5 million to build a modern market for precious metals",
+            "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
             "source": "TechCrunch Startups",
-            "blurb": "Caelus Space uses AI and satellite images to predict building and bridge collapses, enhancing safety.",
-            "published": "2026-11-30T14:23:06+00:00"
+            "blurb": "Pure raised $12.5 M to launch an online marketplace for buying precious metals.",
+            "published": "2026-12-01T14:21:59+00:00"
           },
           {
-            "title": "Parallel AI for Google Ads",
-            "url": "https://www.producthunt.com/products/parallel-4",
+            "title": "AWS Quick Docs, Sheets & Slides",
+            "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
             "source": "Product Hunt",
-            "blurb": "Parallel AI audits and runs Google Ads, helping marketers stop wasteful ad spend.",
-            "published": "2026-11-30T02:55:07+00:00"
+            "blurb": "AWS introduced Quick Docs, Sheets & Slides, an AI‑native alternative to Microsoft Office.",
+            "published": "2026-12-01T03:08:02+00:00"
           },
           {
-            "title": "From smart contact lenses to smart bandages, tech is getting closer to the human body",
-            "url": "https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/",
-            "source": "TechCrunch Startups",
-            "blurb": "Two startups develop smart contact lenses and skin bandages, bringing electronics directly onto the body.",
-            "published": "2026-11-29T21:54:57+00:00"
-          },
-          {
-            "title": "HeyDot",
-            "url": "https://www.producthunt.com/products/heydot",
+            "title": "Besydr",
+            "url": "https://www.producthunt.com/products/besydr",
             "source": "Product Hunt",
-            "blurb": "HeyDot lets users say “Hey” plus a domain name to trigger ChatGPT responses.",
-            "published": "2026-11-29T22:15:54+00:00"
+            "blurb": "Besydr offers a self‑learning supervisor for coding agents, improving automated development.",
+            "published": "2026-12-01T01:59:56+00:00"
           }
         ]
       }
