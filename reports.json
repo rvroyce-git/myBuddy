@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:00:08+05:30",
+  "generated_at": "2026-12-02T07:30:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -145,51 +145,23 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-01T07:30:03+05:30",
-        "headline": "AI agents expand into tool use, planning, and self‑debugging",
-        "summary": "AI agents are learning to handle complex tool chains, plan under uncertainty, create code from images, and even edit neural network weights, showing growing versatility.",
+        "created_at": "2026-12-02T07:30:03+05:30",
+        "headline": "SageMaker tools help track fine‑tuning for EU AI Act compliance",
+        "summary": "SageMaker now offers a FLOPs meter to measure fine‑tuning compute, supporting developers to meet EU AI Act limits. AWS also provides guidance on fine‑tuning large language models under the law.",
         "items": [
           {
-            "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-            "url": "https://arxiv.org/abs/2611.37957v1",
-            "source": "arXiv agents",
-            "blurb": "MultiVerse benchmark tests agents’ ability to ask clarifying questions for incomplete, multi‑tool tasks.",
-            "published": "2026-11-27T18:59:57+00:00"
+            "title": "SageMaker FLOPs Meter: EU AI Act Fine-Tune Tracking",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUZPNGpVeWJpTmdya2N3MTExUEhtRFE3MGFsN0dRNXpFYVg4Sm9hUk5XZ2RQRmd6LUpHY1dKMENZdTZTaTBldUxBQ1gxajdPMUZsVkd4dVBtM2NaZUxrcjZTVUdDWTF6NzRUV1R2VjYxcERKaXpWTWN0S1I2WE16NDZjTGx2ZkRzMkt6RW5vZw?oc=5",
+            "source": "explainx.ai",
+            "blurb": "SageMaker FLOPs Meter tracks fine‑tuning compute to help meet EU AI Act requirements",
+            "published": "2026-11-30T22:27:08+00:00"
           },
           {
-            "title": "AWS Launches AI Agents That Predict Returns and Process Refunds",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeEszSTZZY1RTeFJISi1EWlNuMFNPWUtHWEZlblUxYUpFU05Dc1g1MlhrZUg1YV9HX0JDcEdvaTFRXzJxZzU5ZVBvOXQzb1hNWDdMOFhJdUNBYWJkR1lhUlpyYmlqLTZmQWpLVWxlaXZubXFDRmt0clllUWtneHR6d2pjbFJidkhMWDJVWkVlVFFVTmxnaS1fQlhuNnJvbWNPSWprVUdpRmNxcEwtdmtBblFTUzQ3WUh4QzhlMFRR?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "AWS launches agents that forecast product returns and automatically handle refund processing.",
-            "published": "2026-12-01T01:41:58+00:00"
-          },
-          {
-            "title": "Grounded in Imagination: Belief-Guided Embodied Task Planning in Uncertain, Dynamic Environments",
-            "url": "https://arxiv.org/abs/2611.37955v1",
-            "source": "arXiv agents",
-            "blurb": "Belief‑guided planning lets robots imagine hidden object states to act in dynamic homes.",
-            "published": "2026-11-27T18:59:52+00:00"
-          },
-          {
-            "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
-            "url": "https://arxiv.org/abs/2611.37943v1",
-            "source": "arXiv agents",
-            "blurb": "Bowerbird agents generate websites from screenshots using long‑horizon perception, coding, and verification steps.",
-            "published": "2026-11-27T18:58:37+00:00"
-          },
-          {
-            "title": "COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields",
-            "url": "https://arxiv.org/abs/2611.37941v1",
-            "source": "arXiv agents",
-            "blurb": "COMPASS combines reasoning and precise motor control so robots follow vague instructions safely.",
-            "published": "2026-11-27T18:58:09+00:00"
-          },
-          {
-            "title": "Bench the Weights: Can AI Agents Debug Neural Networks?",
-            "url": "https://arxiv.org/abs/2611.37936v1",
-            "source": "arXiv agents",
-            "blurb": "Bench the Weights evaluates agents’ skill at directly editing neural network weights for debugging.",
-            "published": "2026-11-27T18:57:10+00:00"
+            "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI | Amazon Web Services",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3VoREZsRklISVpZSDJGanZuR1E3TFNTT0dXR2RYZkphckViMk1NbjgxUVRGN2lWeUlNSnNxTXZPWDBzdENXNGZadmVka20zclAzTFQ4WF8tUUdXdVNrVW9IcFZQUXdLN0xyUVhYM2dhUTdQdTNwMl9iSVVfcFFfY1hpSkpqTC1NZDZtZDZXalo5cElPaW9pT01CNnEwRnRTcnZWT3dvcTFONDZxek5VZng1NWM3MEJNbGtOb2p2dW4?oc=5",
+            "source": "Amazon Web Services",
+            "blurb": "Amazon SageMaker guide explains how to fine‑tune LLMs under EU AI Act rules",
+            "published": "2026-11-30T18:55:54+00:00"
           }
         ]
       }
