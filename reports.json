@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T08:00:06+05:30",
+  "generated_at": "2026-12-02T08:15:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -288,44 +288,44 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-01T08:15:05+05:30",
-        "headline": "New open‑source models Olmicro and Granite Docling V2 aim for efficiency and document AI",
-        "summary": "Hugging Face introduces Olmicro, small hybrid models, and Granite Docling V2, compact vision‑language models for document conversion. Other posts discuss broader open‑source trends and tools, but give few specifics.",
+        "created_at": "2026-12-02T08:15:04+05:30",
+        "headline": "New open-source AI models span research agents, multimodal embeddings, and text generation",
+        "summary": "Recent releases include a research agent, multimodal embedder, document model, image‑text tool and a text generator.",
         "items": [
           {
-            "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-            "url": "https://huggingface.co/blog/allenai/olmicro",
+            "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+            "url": "https://huggingface.co/blog/allenai/dr-tulu2",
             "source": "Hugging Face Blog",
-            "blurb": "Olmicro: small, efficient hybrid models released openly for various AI tasks.",
-            "published": "2026-11-30T16:17:39+00:00"
+            "blurb": "DR Tulu 2 is an open research agent trained in varied simulated environments.",
+            "published": "2026-12-01T15:56:55+00:00"
           },
           {
-            "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
-            "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
-            "source": "Hugging Face Blog",
-            "blurb": "Granite Docling V2: compact vision‑language model for end‑to‑end document conversion.",
-            "published": "2026-11-30T15:10:01+00:00"
+            "title": "mistralai/Mistral-Multimodal-Embed-1B",
+            "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+            "source": "Hugging Face Trending",
+            "blurb": "Mistral-Multimodal-Embed-1B extracts features across modalities; 1B‑parameter model.",
+            "published": "2026-11-18T10:39:58+00:00"
           },
           {
-            "title": "State of Open Source on Hugging Face: Fall 2026",
-            "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-            "source": "Hugging Face Blog",
-            "blurb": "State of Open Source report outlines 2026 trends on Hugging Face.",
-            "published": "2026-11-30T22:15:02+00:00"
+            "title": "ibm-granite/granite-docling-v2-2b",
+            "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
+            "source": "Hugging Face Trending",
+            "blurb": "Granite‑Docling‑v2‑2b handles image‑text tasks; 2B‑parameter model.",
+            "published": "2026-11-23T14:03:57+00:00"
           },
           {
-            "title": "AutoFA: Towards Targeted AI Improvement",
-            "url": "https://huggingface.co/blog/nvidia/autofa",
-            "source": "Hugging Face Blog",
-            "blurb": "AutoFA explores targeted AI improvement, details on implementation are limited.",
-            "published": "2026-11-30T13:56:10+00:00"
+            "title": "baidu/Unlimited-SVG",
+            "url": "https://huggingface.co/baidu/Unlimited-SVG",
+            "source": "Hugging Face Trending",
+            "blurb": "Unlimited‑SVG converts images and text to text, enabling SVG generation.",
+            "published": "2026-11-25T03:40:42+00:00"
           },
           {
-            "title": "Edge AI in wonderland",
-            "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
-            "source": "Hugging Face Blog",
-            "blurb": "Edge AI in wonderland discusses edge computing AI, but provides few specifics.",
-            "published": "2026-11-30T11:16:32+00:00"
+            "title": "Amazon-FMR/Ergo",
+            "url": "https://huggingface.co/Amazon-FMR/Ergo",
+            "source": "Hugging Face Trending",
+            "blurb": "Ergo is a text‑generation model from Amazon‑FMR, ready for use.",
+            "published": "2026-11-23T19:59:25+00:00"
           }
         ]
       }
