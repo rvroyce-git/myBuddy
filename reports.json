@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:30:05+05:30",
+  "generated_at": "2026-12-02T07:45:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -174,51 +174,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-01T07:45:05+05:30",
-        "headline": "New AI papers boost robot touch, LLM speed, and tool-use reliability",
-        "summary": "Researchers introduce tactile supervision for real‑world robot tasks, joint scheduling to speed LLM agents, and a benchmark for trustworthy tool use. Other work improves visual decision models, predicts reasoning…",
+        "created_at": "2026-12-02T07:45:05+05:30",
+        "headline": "New AI papers push video generation, robotics, and model training toward real‑world use",
+        "summary": "Researchers introduce methods to improve interactive video creation, train diffusion models without external encoders, and enhance robot precision, among other advances.",
         "items": [
           {
-            "title": "Code as Tactile Supervisor: Grounding Robot Agents with Demonstration Priors and Tactile Supervision",
-            "url": "https://arxiv.org/abs/2611.38632v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Code-as-Policy robots gain tactile feedback, improving real‑world manipulation beyond simulation.",
-            "published": "2026-11-28T08:18:29+00:00"
-          },
-          {
-            "title": "JS$^2$: Joint Scheduling and Speculative Decoding for Efficient Agentic LLM Inference",
-            "url": "https://arxiv.org/abs/2611.38629v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "JS² combines scheduling and speculative decoding, cutting LLM‑agent task completion time.",
-            "published": "2026-11-28T08:09:25+00:00"
-          },
-          {
-            "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
-            "url": "https://huggingface.co/papers/2611.37957",
+            "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+            "url": "https://huggingface.co/papers/2611.41909",
             "source": "Hugging Face Daily Papers",
-            "blurb": "MultiVerse tests agents’ ability to ask clarifications and use tools reliably in complex tasks.",
-            "published": "2026-11-26T19:00:00+00:00"
+            "blurb": "Semantic Forcing tackles implausible transitions and repetition in streaming video generation, authors say.",
+            "published": "2026-11-29T19:00:00+00:00"
           },
           {
-            "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-            "url": "https://huggingface.co/papers/2611.37375",
+            "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+            "url": "https://huggingface.co/papers/2611.41846",
             "source": "Hugging Face Daily Papers",
-            "blurb": "LightDecision‑1 offers an open‑vocab multimodal decision model preserving visual semantics.",
-            "published": "2026-11-26T19:00:00+00:00"
+            "blurb": "Harness^2 rewrites prompts and programs so VLM‑based robots can perform millimeter‑precise manipulation.",
+            "published": "2026-11-29T19:00:00+00:00"
           },
           {
-            "title": "Easy to Solve, Hard to Break? Label-Free Prediction of Answer Robustness in Reasoning Models",
-            "url": "https://arxiv.org/abs/2611.38628v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Authors propose label‑free method to predict when reasoning answers will break under rewording.",
-            "published": "2026-11-28T08:09:12+00:00"
-          },
-          {
-            "title": "DMTP: A Better First Token for Block Drafting via MTP",
-            "url": "https://huggingface.co/papers/2611.37561",
+            "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
+            "url": "https://huggingface.co/papers/2611.41506",
             "source": "Hugging Face Daily Papers",
-            "blurb": "DMTP introduces a better first token, enhancing block‑draft speculative decoding efficiency.",
-            "published": "2026-11-26T19:00:00+00:00"
+            "blurb": "GuaVAE trains VAEs end‑to‑end with diffusion transformers, removing need for external visual encoders.",
+            "published": "2026-11-29T19:00:00+00:00"
+          },
+          {
+            "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
+            "url": "https://huggingface.co/papers/2611.41446",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "ReSQue learns reusable queries to compress video model caches without losing needed information.",
+            "published": "2026-11-29T19:00:00+00:00"
+          },
+          {
+            "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
+            "url": "https://huggingface.co/papers/2611.41862",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Sampler Replay trains the sampler, not the trainer, to fix train‑inference mismatch in RLVR.",
+            "published": "2026-11-29T19:00:00+00:00"
+          },
+          {
+            "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
+            "url": "https://huggingface.co/papers/2611.40952",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Progress‑Aware Distillation adjusts teaching signals based on student progress, aiming for better multimodal agent…",
+            "published": "2026-11-29T19:00:00+00:00"
           }
         ]
       }
