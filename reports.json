@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:00:06+05:30",
+  "generated_at": "2026-12-03T08:15:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -302,44 +302,16 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-02T08:15:04+05:30",
-        "headline": "New open-source AI models span research agents, multimodal embeddings, and text generation",
-        "summary": "Recent releases include a research agent, multimodal embedder, document model, image‑text tool and a text generator.",
+        "created_at": "2026-12-03T08:15:03+05:30",
+        "headline": "MolmoWeb 2 launches as open visual web agent using reinforcement learning",
+        "summary": "MolmoWeb 2 is a new open-source visual web agent that learns via reinforcement learning. Other items discuss multilingual benchmarks and speech recognition leaderboards.",
         "items": [
           {
-            "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-            "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+            "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+            "url": "https://huggingface.co/blog/allenai/molmoweb2",
             "source": "Hugging Face Blog",
-            "blurb": "DR Tulu 2 is an open research agent trained in varied simulated environments.",
-            "published": "2026-12-01T15:56:55+00:00"
-          },
-          {
-            "title": "mistralai/Mistral-Multimodal-Embed-1B",
-            "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
-            "source": "Hugging Face Trending",
-            "blurb": "Mistral-Multimodal-Embed-1B extracts features across modalities; 1B‑parameter model.",
-            "published": "2026-11-18T10:39:58+00:00"
-          },
-          {
-            "title": "ibm-granite/granite-docling-v2-2b",
-            "url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b",
-            "source": "Hugging Face Trending",
-            "blurb": "Granite‑Docling‑v2‑2b handles image‑text tasks; 2B‑parameter model.",
-            "published": "2026-11-23T14:03:57+00:00"
-          },
-          {
-            "title": "baidu/Unlimited-SVG",
-            "url": "https://huggingface.co/baidu/Unlimited-SVG",
-            "source": "Hugging Face Trending",
-            "blurb": "Unlimited‑SVG converts images and text to text, enabling SVG generation.",
-            "published": "2026-11-25T03:40:42+00:00"
-          },
-          {
-            "title": "Amazon-FMR/Ergo",
-            "url": "https://huggingface.co/Amazon-FMR/Ergo",
-            "source": "Hugging Face Trending",
-            "blurb": "Ergo is a text‑generation model from Amazon‑FMR, ready for use.",
-            "published": "2026-11-23T19:59:25+00:00"
+            "blurb": "MolmoWeb 2: visual web agent using reinforcement learning, enabling open browsing capabilities",
+            "published": "2026-12-02T15:59:23+00:00"
           }
         ]
       }
