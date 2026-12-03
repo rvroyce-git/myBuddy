@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:30:06+05:30",
+  "generated_at": "2026-12-03T07:45:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -188,51 +188,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-02T07:45:05+05:30",
-        "headline": "New AI papers push video generation, robotics, and model training toward real‑world use",
-        "summary": "Researchers introduce methods to improve interactive video creation, train diffusion models without external encoders, and enhance robot precision, among other advances.",
+        "created_at": "2026-12-03T07:45:04+05:30",
+        "headline": "New AI papers boost reasoning, safety, and real‑world applications",
+        "summary": "Researchers propose methods to compress LLM reasoning, align evaluations with humans, test cryptography code, and improve medical and math agents.",
         "items": [
           {
-            "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-            "url": "https://huggingface.co/papers/2611.41909",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Semantic Forcing tackles implausible transitions and repetition in streaming video generation, authors say.",
-            "published": "2026-11-29T19:00:00+00:00"
+            "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+            "url": "https://arxiv.org/abs/2612.03091v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Distilling Model-Inherent Reasoning Circuit: compresses LLMs by teaching students internal reasoning, not just outputs.",
+            "published": "2026-12-02T03:51:48+00:00"
           },
           {
-            "title": "Harness^2: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
-            "url": "https://huggingface.co/papers/2611.41846",
+            "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+            "url": "https://huggingface.co/papers/2612.02431",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Harness^2 rewrites prompts and programs so VLM‑based robots can perform millimeter‑precise manipulation.",
-            "published": "2026-11-29T19:00:00+00:00"
+            "blurb": "EvalOpt creates evolving evaluators that learn from human feedback to better judge open‑ended AI outputs.",
+            "published": "2026-11-30T19:00:00+00:00"
           },
           {
-            "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
-            "url": "https://huggingface.co/papers/2611.41506",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "GuaVAE trains VAEs end‑to‑end with diffusion transformers, removing need for external visual encoders.",
-            "published": "2026-11-29T19:00:00+00:00"
+            "title": "PQCImplement-Bench: Evaluating LLMs on Implementing NIST Post-Quantum Standards in Production Cryptographic Libraries",
+            "url": "https://arxiv.org/abs/2612.03088v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "PQCImplement‑Bench tests whether LLMs can correctly add NIST post‑quantum crypto code to libraries.",
+            "published": "2026-12-02T03:47:46+00:00"
           },
           {
-            "title": "ReSQue: Representative Surrogate Query for Streaming Video KV Cache Compression",
-            "url": "https://huggingface.co/papers/2611.41446",
+            "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+            "url": "https://huggingface.co/papers/2612.02356",
             "source": "Hugging Face Daily Papers",
-            "blurb": "ReSQue learns reusable queries to compress video model caches without losing needed information.",
-            "published": "2026-11-29T19:00:00+00:00"
+            "blurb": "Sage‑Med‑Harness scales medical AI agents by auto‑configuring resources and controls across tasks.",
+            "published": "2026-11-30T19:00:00+00:00"
           },
           {
-            "title": "Sampler Replay: Train The Sampler Not The Trainer in Reinforcement Learning with Verifiable Rewards",
-            "url": "https://huggingface.co/papers/2611.41862",
+            "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+            "url": "https://huggingface.co/papers/2612.01153",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Sampler Replay trains the sampler, not the trainer, to fix train‑inference mismatch in RLVR.",
-            "published": "2026-11-29T19:00:00+00:00"
+            "blurb": "Visual In‑Context RL lets agents learn from visual prompts without per‑task training.",
+            "published": "2026-11-30T19:00:00+00:00"
           },
           {
-            "title": "Progress-Aware On-Policy Distillation for Multimodal Agents",
-            "url": "https://huggingface.co/papers/2611.40952",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Progress‑Aware Distillation adjusts teaching signals based on student progress, aiming for better multimodal agent…",
-            "published": "2026-11-29T19:00:00+00:00"
+            "title": "From Self-Correction to Self-Evolution: Agentic Test-Time Learning for Mathematical Reasoning",
+            "url": "https://arxiv.org/abs/2612.03069v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "SC2S builds on self‑correction to let models evolve reasoning skills during test time.",
+            "published": "2026-12-02T03:27:36+00:00"
           }
         ]
       }
