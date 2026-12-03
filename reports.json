@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:45:07+05:30",
+  "generated_at": "2026-12-03T06:30:48+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,37 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-02T06:30:46+05:30",
-        "headline": "OpenAI and AWS deepen partnership to accelerate enterprise AI and cyber‑defense",
-        "summary": "OpenAI and AWS are expanding their tie‑up to help businesses deploy AI safely, while Amazon unveils a fast, low‑cost open‑weights model and AI tools raise new security and research implications.",
+        "created_at": "2026-12-03T06:30:47+05:30",
+        "headline": "OpenAI expands tools and partnerships, rolling out dots and Salesforce workflow integration",
+        "summary": "OpenAI adds Salesforce workflow plugins to ChatGPT and launches its dot assistant worldwide for Plus users. A new research report shows business demand for advanced AI models.",
         "items": [
           {
-            "title": "OpenAI and AWS expand partnership at re:Invent",
-            "url": "https://openai.com/index/openai-aws-reinvent-2026",
+            "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+            "url": "https://openai.com/index/expanding-our-salesforce-partnership",
             "source": "OpenAI News",
-            "blurb": "OpenAI and AWS expand partnership, boosting enterprise AI deployment and cyber defense.",
-            "published": "2026-12-01T16:30:00+00:00"
+            "blurb": "OpenAI and Salesforce expand partnership, adding sales and marketing workflows to ChatGPT via plugin.",
+            "published": "2026-12-02T01:05:00+00:00"
           },
           {
-            "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-            "url": "https://www.aboutamazon.com/amazon-ergo",
-            "source": "Hacker News",
-            "blurb": "Amazon launches Ergo, an open‑weights model offering speed and lower cost for developers.",
-            "published": "2026-12-01T17:52:30+00:00"
+            "title": "Bringing dots to more people in ChatGPT",
+            "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+            "source": "OpenAI News",
+            "blurb": "Dots now available worldwide for ChatGPT Plus, offering a proactive assistant across apps.",
+            "published": "2026-12-02T00:00:00+00:00"
           },
           {
-            "title": "Artex and other AI hacking tools are giving government defenders less time to react",
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMWZ3ak1FUzBsUGdZbi16RGVaREJDNEt3bGpOdzV6aGU2QUtaVDh3ZlFBMlB2WXgtOXlzYTdUTW0wTTZMN1BCbUVwdUp3MWxhYTY2QmJlTTdFX1BZZGJibFl4TGRoakpON1JPT0l0amlwbHhkNEpZdXNwbDF2Y0ppeDgtcWpNb0JnRUJvMnoybUpyWnNadWlsU0NURUtOdVJzdnZvcXRjd0NDYkRnLXNoWGNPYmlPSG93azd5UThJOWFLRW1KQXhheS1LU1IyNE5qZEpsVXo3S3VndVdySndnM3Jpc3Jkc3hwUEhzN3JB?oc=5",
-            "source": "Nextgov/FCW",
-            "blurb": "AI hacking tools such as Artex shorten government defenders’ response windows, raising security concerns.",
-            "published": "2026-12-01T23:57:00+00:00"
+            "title": "The demand for frontier intelligence",
+            "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+            "source": "OpenAI News",
+            "blurb": "OpenAI research shows business use of frontier AI models is growing across roles.",
+            "published": "2026-12-02T20:00:00+00:00"
           },
           {
-            "title": "Simulated skies and real telescope data help AI pick out distant quasars",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nbnlfT1poSVJwa0dieTl5QmxicElTeUVLdzY2WVREcy1KaEo0MHlGaWU3cl9ocG1ELWRteXE5bWRPckx4bklBR2Exc01HSElaWVRaWFQwSU8tbXVaTktEbGxxNWZ1QURSZjUzSUxWS2JyMHlOakRN?oc=5",
-            "source": "Phys.org",
-            "blurb": "AI combines simulated skies with telescope data to spot distant quasars, aiding astronomy.",
-            "published": "2026-12-01T23:00:02+00:00"
-          },
-          {
-            "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-            "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-            "source": "Hacker News",
-            "blurb": "Claude’s 5‑minute prompt cache cuts wait time versus GPT’s 30‑minute cache.",
-            "published": "2026-12-01T16:27:59+00:00"
-          },
-          {
-            "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-            "url": "https://cirg.org/statements/1/",
-            "source": "Hacker News",
-            "blurb": "Anthropic’s lattice cryptography findings receive initial assessment, guiding future encryption work.",
-            "published": "2026-11-30T22:55:32+00:00"
+            "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+            "url": "https://openai.com/business/customer-stories/leave-a-nest",
+            "source": "OpenAI News",
+            "blurb": "Leave a Nest CIO uses OpenAI dot in Slack to handle IT requests.",
+            "published": "2026-12-02T20:00:00+00:00"
           }
         ]
       }
