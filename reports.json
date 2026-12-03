@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T06:30:48+05:30",
+  "generated_at": "2026-12-03T07:00:08+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -52,51 +52,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-02T07:00:06+05:30",
-        "headline": "Critical firmware flaw and iOS malware push urge immediate updates and caution",
-        "summary": "A 18‑year‑old UEFI bug (CVE‑2026‑97631) can bypass Secure Boot, and older iOS versions face web‑based malware. Update firmware and iOS now, and beware fake security apps and malicious AI tools.",
+        "created_at": "2026-12-03T07:00:06+05:30",
+        "headline": "Critical Android, Django, and HPE flaws demand immediate updates",
+        "summary": "Multiple high‑severity bugs affect Android devices, Django sites, and HPE networking gear; patch now and watch for Android malware.",
         "items": [
           {
-            "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
-            "url": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+            "title": "Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction",
+            "url": "https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html",
             "source": "The Hacker News",
-            "blurb": "Critical UEFI flaw (CVE‑2026‑97631) bypasses Secure Boot; apply firmware updates ASAP.",
-            "published": "2026-12-01T16:31:45+00:00"
+            "blurb": "Android video decoder and IMS flaws enable RCE without user action; update to Android 17 QPR2.",
+            "published": "2026-12-02T15:30:43+00:00"
           },
           {
-            "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
-            "url": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+            "title": "HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access",
+            "url": "https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html",
             "source": "The Hacker News",
-            "blurb": "Older iOS versions vulnerable to web‑based malware; update iPhone to latest iOS now.",
-            "published": "2026-12-01T16:50:26+00:00"
+            "blurb": "HPE Networking Central COP has two CVE‑10.0 flaws allowing full takeover; apply the latest patches.",
+            "published": "2026-12-02T14:57:04+00:00"
           },
           {
-            "title": "Nextgen Healthcare Mirth Connect",
-            "url": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-            "source": "CISA Advisories",
-            "blurb": "Nextgen Healthcare Mirth Connect flaws allow script execution and MITM; patch affected versions.",
-            "published": "2026-12-01T12:00:00+00:00"
+            "title": "New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation",
+            "url": "https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html",
+            "source": "The Hacker News",
+            "blurb": "Django4Shell (CVE‑2026‑124827, CVSS 9.0) can cause remote code execution; upgrade to patched releases.",
+            "published": "2026-12-02T13:30:23+00:00"
           },
           {
-            "title": "Docker Sandboxes bug could leak AI API keys via malicious updates",
-            "url": "https://www.bleepingcomputer.com/news/security/docker-sandboxes-bug-could-leak-ai-api-keys-via-malicious-updates/",
+            "title": "New TZRat Android malware silently livestreams victims’ screens",
+            "url": "https://www.bleepingcomputer.com/news/security/new-tzrat-android-malware-silently-livestreams-victims-screens/",
             "source": "BleepingComputer",
-            "blurb": "Docker Sandboxes can leak AI API keys via malicious kit updates; verify sources before installing.",
-            "published": "2026-12-01T21:59:05+00:00"
+            "blurb": "TZRat Android RAT streams screens silently; keep devices updated and avoid unknown apps.",
+            "published": "2026-12-02T20:57:23+00:00"
           },
           {
-            "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-            "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+            "title": "Osaic Wealth data breach impacts personal info of 3.3 million people",
+            "url": "https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/",
             "source": "BleepingComputer",
-            "blurb": "Fake 2FA and AI apps on Microsoft Store hide backdoors; uninstall and avoid unknown apps.",
-            "published": "2026-12-01T20:35:25+00:00"
+            "blurb": "Osaic Wealth breach exposed 3.3 million personal records; monitor accounts for suspicious activity.",
+            "published": "2026-12-02T22:32:39+00:00"
           },
           {
-            "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
-            "url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
-            "source": "The Hacker News",
-            "blurb": "Thousands of fake game‑cheat pages on Hugging Face/GitHub deliver password‑stealing malware; don’t download.",
-            "published": "2026-12-01T12:36:27+00:00"
+            "title": "AI pentest tool used to breach ISP’s Linux servers, steal customer data",
+            "url": "https://www.bleepingcomputer.com/news/security/ai-pentest-tool-used-to-breach-isps-linux-servers-steal-customer-data/",
+            "source": "BleepingComputer",
+            "blurb": "AI pentest tool breached ISP Linux servers, stealing data; ensure strong passwords and patch systems.",
+            "published": "2026-12-02T19:30:57+00:00"
           }
         ]
       }
