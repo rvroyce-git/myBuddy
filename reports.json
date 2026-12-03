@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:00:08+05:30",
+  "generated_at": "2026-12-03T07:30:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -131,23 +131,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-02T07:30:03+05:30",
-        "headline": "SageMaker tools help track fine‑tuning for EU AI Act compliance",
-        "summary": "SageMaker now offers a FLOPs meter to measure fine‑tuning compute, supporting developers to meet EU AI Act limits. AWS also provides guidance on fine‑tuning large language models under the law.",
+        "created_at": "2026-12-03T07:30:05+05:30",
+        "headline": "New video AI research focuses on physically realistic generation and efficient action modeling",
+        "summary": "Today's papers show AI is moving toward video generation that respects physics and can be tied to robot actions, while also improving restoration and rendering pipelines.",
         "items": [
           {
-            "title": "SageMaker FLOPs Meter: EU AI Act Fine-Tune Tracking",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUZPNGpVeWJpTmdya2N3MTExUEhtRFE3MGFsN0dRNXpFYVg4Sm9hUk5XZ2RQRmd6LUpHY1dKMENZdTZTaTBldUxBQ1gxajdPMUZsVkd4dVBtM2NaZUxrcjZTVUdDWTF6NzRUV1R2VjYxcERKaXpWTWN0S1I2WE16NDZjTGx2ZkRzMkt6RW5vZw?oc=5",
-            "source": "explainx.ai",
-            "blurb": "SageMaker FLOPs Meter tracks fine‑tuning compute to help meet EU AI Act requirements",
-            "published": "2026-11-30T22:27:08+00:00"
+            "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+            "url": "https://arxiv.org/abs/2612.02403v1",
+            "source": "arXiv audio & video",
+            "blurb": "DominoPlanner lets video generators follow programmable physical dynamics, improving realism of complex interactions.",
+            "published": "2026-12-01T18:46:16+00:00"
           },
           {
-            "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI | Amazon Web Services",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPX3VoREZsRklISVpZSDJGanZuR1E3TFNTT0dXR2RYZkphckViMk1NbjgxUVRGN2lWeUlNSnNxTXZPWDBzdENXNGZadmVka20zclAzTFQ4WF8tUUdXdVNrVW9IcFZQUXdLN0xyUVhYM2dhUTdQdTNwMl9iSVVfcFFfY1hpSkpqTC1NZDZtZDZXalo5cElPaW9pT01CNnEwRnRTcnZWT3dvcTFONDZxek5VZng1NWM3MEJNbGtOb2p2dW4?oc=5",
-            "source": "Amazon Web Services",
-            "blurb": "Amazon SageMaker guide explains how to fine‑tune LLMs under EU AI Act rules",
-            "published": "2026-11-30T18:55:54+00:00"
+            "title": "PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation",
+            "url": "https://arxiv.org/abs/2612.02329v1",
+            "source": "arXiv audio & video",
+            "blurb": "PhysGenHOI conditions hand‑object videos on physics, ensuring motions respect object properties and forces.",
+            "published": "2026-12-01T17:59:19+00:00"
+          },
+          {
+            "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+            "url": "https://arxiv.org/abs/2612.02428v1",
+            "source": "arXiv audio & video",
+            "blurb": "Video models are being split into content planning and pixel rendering, mirroring graphics pipelines.",
+            "published": "2026-12-01T18:57:01+00:00"
+          },
+          {
+            "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+            "url": "https://arxiv.org/abs/2612.02077v1",
+            "source": "arXiv audio & video",
+            "blurb": "LeanWAM trains world‑action models efficiently, linking robot actions with predicted visual futures.",
+            "published": "2026-12-01T15:45:13+00:00"
+          },
+          {
+            "title": "CliffStop: How many steps do WAMs need?",
+            "url": "https://arxiv.org/abs/2612.02072v1",
+            "source": "arXiv audio & video",
+            "blurb": "CliffStop studies how many denoising steps WAMs need, seeking faster inference without costly distillation.",
+            "published": "2026-12-01T15:42:00+00:00"
+          },
+          {
+            "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
+            "url": "https://arxiv.org/abs/2612.02445v1",
+            "source": "arXiv audio & video",
+            "blurb": "CoRest restores multi‑view images using geometric guidance, preserving details across viewpoints.",
+            "published": "2026-12-01T18:59:21+00:00"
           }
         ]
       }
