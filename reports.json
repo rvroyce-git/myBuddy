@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:45:05+05:30",
+  "generated_at": "2026-12-03T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -245,51 +245,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-02T08:00:05+05:30",
-        "headline": "Big funding rounds and AI‑powered product launches dominate startup news",
-        "summary": "Eon secured $250 M at a $7 B valuation, while Etched’s round values it at $40 B. New tools include AWS’s AI Office suite, Besydr’s coding supervisor, and other funded startups.",
+        "created_at": "2026-12-03T08:00:04+05:30",
+        "headline": "AI startups secure massive funding while launching new productivity tools",
+        "summary": "Discovery Loop lands $1.2 B seed, Ora raises $75 M, and other AI‑focused startups debut tools for notes, meetings, legal work, and coding.",
         "items": [
           {
-            "title": "AI data startup Eon raises $250M at $7B valuation",
-            "url": "https://techcrunch.com/2026/12/01/ai-data-startup-eon-raises-250m-at-7b-valuation/",
+            "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGJWYjBlSW5mNlFiVmp6TG43eXlnVUdXSXdwOXM3MDhKUGs5T1RPbUthdF9SenhaR2dwVmdyN1FoNHcxMTlfRWtKV0p5bU5ieU1vM2ItYjZ1OUowdjdtc2RKTnhDUXVtMlBNR2kzdEszbnl4cFF0MUxnYkJfbTJJNjJrQWxJRVJLN0ZZemkwTE11MDhfTHI4YUpNVUpLNUU?oc=5",
+            "source": "TechCrunch",
+            "blurb": "Discovery Loop raises $1.2 B seed to build AI agents infrastructure.",
+            "published": "2026-12-02T21:42:03+00:00"
+          },
+          {
+            "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+            "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
             "source": "TechCrunch Startups",
-            "blurb": "Eon raised $250 M, reaching a $7 B valuation, boosting its AI data platform.",
-            "published": "2026-12-01T19:38:52+00:00"
+            "blurb": "Ora secures $75 M to develop web‑ready AI agents with Google, Anthropic, OpenAI.",
+            "published": "2026-12-02T13:00:00+00:00"
           },
           {
-            "title": "Exclusive | New Funding Round Led by Khosla Ventures Would Value Chip Startup Etched at $40 Billion",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYjlDM0hXWlpZTGFpQl9YWnVzeXpsUDVCdUhMaEV2aFlRWXpUY01pOC1kZmwtZEp5SWR6Z2ZDVFlNVHFZVl95cnduaEtZTWhsVm5TbHRZMmpiWlRpb3l0VXVaSlk3OHdJeWo2c0IxdGtPUUxqUFpNMzBYMXVzMnVaN2lVMXp6S01neHFDUVIxa2pHTTlBLUtwVDZWUUMxanduc1pKXzN0M3ZxbDNiZ0psSVNqVlBSN1A4ODJkVkl5aGc0WTNNREl3c3hTejI4alFF?oc=5",
-            "source": "WSJ",
-            "blurb": "Etched’s new funding values the chip startup at $40 B, signaling strong investor interest.",
-            "published": "2026-12-01T21:18:00+00:00"
-          },
-          {
-            "title": "Canva alumni grab Vinod Khosla’s attention for $20 million Seed round",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzh3dUtINkFNY2gyV0pXRHoxZzdNZDg2TEI5SGpCWHVVdU1NMktOQndEWl82TkZyZWFMZEJTMGVCcndyVGVKaVYtcXN1MDhlaHZpcmhfQWt4RVd6QTk1RWkwYUJEVUNGaUFNSGhwWTlSZmlBcWNKR2lKRHFYQnRUandiTXVsc2FBMXNkWE5NbjFRdXk0YWFFUC1lZmczUXJnck8tVkNsRThxX2tKUV9adQ?oc=5",
-            "source": "Startup Daily",
-            "blurb": "Canva alumni secured a $20 M seed round, attracting Vinod Khosla’s backing.",
-            "published": "2026-12-01T22:26:56+00:00"
-          },
-          {
-            "title": "Pure raises $12.5 million to build a modern market for precious metals",
-            "url": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+            "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
+            "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
             "source": "TechCrunch Startups",
-            "blurb": "Pure raised $12.5 M to launch an online marketplace for buying precious metals.",
-            "published": "2026-12-01T14:21:59+00:00"
+            "blurb": "Manifest, an AI legal startup, buys a New York law firm to expand services.",
+            "published": "2026-12-03T01:44:59+00:00"
           },
           {
-            "title": "AWS Quick Docs, Sheets & Slides",
-            "url": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+            "title": "Kai",
+            "url": "https://www.producthunt.com/products/kai-9001",
             "source": "Product Hunt",
-            "blurb": "AWS introduced Quick Docs, Sheets & Slides, an AI‑native alternative to Microsoft Office.",
-            "published": "2026-12-01T03:08:02+00:00"
+            "blurb": "Kai offers AI sticky notes that quickly capture and organize personal memories.",
+            "published": "2026-12-02T07:07:21+00:00"
           },
           {
-            "title": "Besydr",
-            "url": "https://www.producthunt.com/products/besydr",
+            "title": "Wafflenote",
+            "url": "https://www.producthunt.com/products/wafflenote",
             "source": "Product Hunt",
-            "blurb": "Besydr offers a self‑learning supervisor for coding agents, improving automated development.",
-            "published": "2026-12-01T01:59:56+00:00"
+            "blurb": "Wafflenote provides cloud‑based meeting notes for any call, improving team documentation.",
+            "published": "2026-12-02T04:23:44+00:00"
+          },
+          {
+            "title": "Amazon Ergo",
+            "url": "https://www.producthunt.com/products/amazon-ergo",
+            "source": "Product Hunt",
+            "blurb": "Amazon Ergo delivers open‑weight coding AI, processing over 400 tokens per second.",
+            "published": "2026-12-02T01:51:30+00:00"
           }
         ]
       }
