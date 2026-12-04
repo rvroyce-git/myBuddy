@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:45:06+05:30",
+  "generated_at": "2026-12-04T08:00:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -259,51 +259,44 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-03T08:00:04+05:30",
-        "headline": "AI startups secure massive funding while launching new productivity tools",
-        "summary": "Discovery Loop lands $1.2 B seed, Ora raises $75 M, and other AI‑focused startups debut tools for notes, meetings, legal work, and coding.",
+        "created_at": "2026-12-04T08:00:06+05:30",
+        "headline": "AI startups raise billions as new creative tools launch",
+        "summary": "Baseten secured $3 billion, valuing it at $30 billion, while Cognition raised over $3 billion at a $78 billion valuation. Meanwhile, CLIPZO, Lexi’s World, and Aera debut AI‑powered products for creators, kids, and work…",
         "items": [
           {
-            "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObGJWYjBlSW5mNlFiVmp6TG43eXlnVUdXSXdwOXM3MDhKUGs5T1RPbUthdF9SenhaR2dwVmdyN1FoNHcxMTlfRWtKV0p5bU5ieU1vM2ItYjZ1OUowdjdtc2RKTnhDUXVtMlBNR2kzdEszbnl4cFF0MUxnYkJfbTJJNjJrQWxJRVJLN0ZZemkwTE11MDhfTHI4YUpNVUpLNUU?oc=5",
-            "source": "TechCrunch",
-            "blurb": "Discovery Loop raises $1.2 B seed to build AI agents infrastructure.",
-            "published": "2026-12-02T21:42:03+00:00"
-          },
-          {
-            "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-            "url": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+            "title": "Inference startup Baseten raises $3B at $30B valuation",
+            "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
             "source": "TechCrunch Startups",
-            "blurb": "Ora secures $75 M to develop web‑ready AI agents with Google, Anthropic, OpenAI.",
-            "published": "2026-12-02T13:00:00+00:00"
+            "blurb": "Baseten raises $3 billion, hitting $30 billion valuation; expands AI inference platform.",
+            "published": "2026-12-03T23:49:46+00:00"
           },
           {
-            "title": "AI legal startup Manifest buys a boutique law firm, launching what could be a bigger roll-up trend",
-            "url": "https://techcrunch.com/2026/12/02/ai-legal-startup-manifest-buys-a-boutique-law-firm-launching-what-could-be-a-bigger-roll-up-trend/",
+            "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+            "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
             "source": "TechCrunch Startups",
-            "blurb": "Manifest, an AI legal startup, buys a New York law firm to expand services.",
-            "published": "2026-12-03T01:44:59+00:00"
+            "blurb": "Cognition secures over $3 billion, valuation $78 billion; annual revenue run rate $1.4 billion.",
+            "published": "2026-12-03T21:43:28+00:00"
           },
           {
-            "title": "Kai",
-            "url": "https://www.producthunt.com/products/kai-9001",
+            "title": "CLIPZO",
+            "url": "https://www.producthunt.com/products/clipzo",
             "source": "Product Hunt",
-            "blurb": "Kai offers AI sticky notes that quickly capture and organize personal memories.",
-            "published": "2026-12-02T07:07:21+00:00"
+            "blurb": "CLIPZO lets users animate any scene with a single text prompt.",
+            "published": "2026-12-03T06:56:55+00:00"
           },
           {
-            "title": "Wafflenote",
-            "url": "https://www.producthunt.com/products/wafflenote",
+            "title": "Lexi's World",
+            "url": "https://www.producthunt.com/products/lexi-s-world",
             "source": "Product Hunt",
-            "blurb": "Wafflenote provides cloud‑based meeting notes for any call, improving team documentation.",
-            "published": "2026-12-02T04:23:44+00:00"
+            "blurb": "Lexi’s World lets kids cast word spells to create planets, encouraging learning through play.",
+            "published": "2026-12-03T06:08:39+00:00"
           },
           {
-            "title": "Amazon Ergo",
-            "url": "https://www.producthunt.com/products/amazon-ergo",
+            "title": "Aera",
+            "url": "https://www.producthunt.com/products/aera-browser",
             "source": "Product Hunt",
-            "blurb": "Amazon Ergo delivers open‑weight coding AI, processing over 400 tokens per second.",
-            "published": "2026-12-02T01:51:30+00:00"
+            "blurb": "Aera offers AI agents that handle real work tasks, streamlining productivity for teams.",
+            "published": "2026-12-03T03:48:26+00:00"
           }
         ]
       }
