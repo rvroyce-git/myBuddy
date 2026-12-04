@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:00:07+05:30",
+  "generated_at": "2026-12-04T08:15:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -309,16 +309,44 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-03T08:15:03+05:30",
-        "headline": "MolmoWeb 2 launches as open visual web agent using reinforcement learning",
-        "summary": "MolmoWeb 2 is a new open-source visual web agent that learns via reinforcement learning. Other items discuss multilingual benchmarks and speech recognition leaderboards.",
+        "created_at": "2026-12-04T08:15:04+05:30",
+        "headline": "New open-source models boost on-device AI and vision-language capabilities",
+        "summary": "Hugging Face highlights several fresh models, including Qwen 4 for on-device use, Molmo 3 for 3D vision-language, VisionPsy2 under 1 B parameters, plus Qwen4‑35B and Google’s CellGemma.",
         "items": [
           {
-            "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-            "url": "https://huggingface.co/blog/allenai/molmoweb2",
+            "title": "Qwen/Qwen4-35B-A3B",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "source": "Hugging Face Trending",
+            "blurb": "Qwen4‑35B‑A3B: image‑text‑to‑text model from Qwen, gaining strong community interest.",
+            "published": "2026-12-03T02:45:46+00:00"
+          },
+          {
+            "title": "google/cellgemma-e4b",
+            "url": "https://huggingface.co/google/cellgemma-e4b",
+            "source": "Hugging Face Trending",
+            "blurb": "google/cellgemma‑e4b: text‑generation model from Google, popular with over 6 k downloads.",
+            "published": "2026-09-27T03:08:55+00:00"
+          },
+          {
+            "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+            "url": "https://huggingface.co/blog/allenai/molmo3",
             "source": "Hugging Face Blog",
-            "blurb": "MolmoWeb 2: visual web agent using reinforcement learning, enabling open browsing capabilities",
-            "published": "2026-12-02T15:59:23+00:00"
+            "blurb": "Molmo 3: vision‑language model adding 3D understanding, released via Hugging Face.",
+            "published": "2026-12-03T15:55:32+00:00"
+          },
+          {
+            "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+            "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+            "source": "Hugging Face Blog",
+            "blurb": "VisionPsy2: sub‑1 B parameter on‑device VLM pushing efficiency limits.",
+            "published": "2026-12-03T05:01:31+00:00"
+          },
+          {
+            "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+            "url": "https://huggingface.co/blog/qwen4",
+            "source": "Hugging Face Blog",
+            "blurb": "Welcome Qwen 4: new on‑device intelligence model announced on Hugging Face Blog.",
+            "published": "2026-12-04T00:00:00+00:00"
           }
         ]
       }
