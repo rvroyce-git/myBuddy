@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T08:00:07+05:30",
+  "generated_at": "2026-12-05T08:15:08+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -316,44 +316,30 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-04T08:15:04+05:30",
-        "headline": "New open-source models boost on-device AI and vision-language capabilities",
-        "summary": "Hugging Face highlights several fresh models, including Qwen 4 for on-device use, Molmo 3 for 3D vision-language, VisionPsy2 under 1 B parameters, plus Qwen4‑35B and Google’s CellGemma.",
+        "created_at": "2026-12-05T08:15:06+05:30",
+        "headline": "New open-source models, including a 35B image‑text model, are gaining traction",
+        "summary": "The Hugging Face blog highlights Ash for edge AI, while the trending Qwen4‑35B model sees millions of downloads for image‑text tasks. Inkling‑Mini lacks details.",
         "items": [
           {
-            "title": "Qwen/Qwen4-35B-A3B",
-            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+            "title": "unsloth/Qwen4-35B-A3B-GGUF",
+            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
             "source": "Hugging Face Trending",
-            "blurb": "Qwen4‑35B‑A3B: image‑text‑to‑text model from Qwen, gaining strong community interest.",
-            "published": "2026-12-03T02:45:46+00:00"
+            "blurb": "Qwen4‑35B‑A3B‑GGUF handles image‑to‑text, already downloaded 3.5 M times.",
+            "published": "2026-12-03T04:11:31+00:00"
           },
           {
-            "title": "google/cellgemma-e4b",
-            "url": "https://huggingface.co/google/cellgemma-e4b",
+            "title": "Ash: a leading Physical AI model built for the edge",
+            "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+            "source": "Hugging Face Blog",
+            "blurb": "Ash targets physical AI on edge devices, promising low‑latency processing.",
+            "published": "2026-12-04T15:30:06+00:00"
+          },
+          {
+            "title": "poseljacob/Inkling-2-Mini-tweet-v5",
+            "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
             "source": "Hugging Face Trending",
-            "blurb": "google/cellgemma‑e4b: text‑generation model from Google, popular with over 6 k downloads.",
-            "published": "2026-09-27T03:08:55+00:00"
-          },
-          {
-            "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-            "url": "https://huggingface.co/blog/allenai/molmo3",
-            "source": "Hugging Face Blog",
-            "blurb": "Molmo 3: vision‑language model adding 3D understanding, released via Hugging Face.",
-            "published": "2026-12-03T15:55:32+00:00"
-          },
-          {
-            "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-            "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-            "source": "Hugging Face Blog",
-            "blurb": "VisionPsy2: sub‑1 B parameter on‑device VLM pushing efficiency limits.",
-            "published": "2026-12-03T05:01:31+00:00"
-          },
-          {
-            "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-            "url": "https://huggingface.co/blog/qwen4",
-            "source": "Hugging Face Blog",
-            "blurb": "Welcome Qwen 4: new on‑device intelligence model announced on Hugging Face Blog.",
-            "published": "2026-12-04T00:00:00+00:00"
+            "blurb": "Inkling‑2‑Mini‑tweet‑v5 listed without description, purpose unclear.",
+            "published": "2026-11-30T18:02:07+00:00"
           }
         ]
       }
