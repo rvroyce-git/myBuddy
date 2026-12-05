@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:45:05+05:30",
+  "generated_at": "2026-12-05T08:00:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -259,44 +259,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-04T08:00:06+05:30",
-        "headline": "AI startups raise billions as new creative tools launch",
-        "summary": "Baseten secured $3 billion, valuing it at $30 billion, while Cognition raised over $3 billion at a $78 billion valuation. Meanwhile, CLIPZO, Lexi’s World, and Aera debut AI‑powered products for creators, kids, and work…",
+        "created_at": "2026-12-05T08:00:06+05:30",
+        "headline": "New AI‑powered tools and major funding reshape startup landscape",
+        "summary": "Product Hunt highlights AI app builders Propello and Loupe, while big investors Palantir and T. Rowe Price pour billions into defense and late‑stage startups.",
         "items": [
           {
-            "title": "Inference startup Baseten raises $3B at $30B valuation",
-            "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+            "title": "Propello",
+            "url": "https://www.producthunt.com/products/propello-2",
+            "source": "Product Hunt",
+            "blurb": "Propello lets developers turn Claude or Codex models into an app builder.",
+            "published": "2026-12-04T07:39:28+00:00"
+          },
+          {
+            "title": "Loupe",
+            "url": "https://www.producthunt.com/products/loupe-7",
+            "source": "Product Hunt",
+            "blurb": "Loupe lets Mac users point at a misbehaving app, then an agent repairs it.",
+            "published": "2026-12-04T02:31:31+00:00"
+          },
+          {
+            "title": "Experiential Observability",
+            "url": "https://www.producthunt.com/products/experiential-labs",
+            "source": "Product Hunt",
+            "blurb": "Experiential Observability offers an agent‑first tool for monitoring software behavior.",
+            "published": "2026-12-04T05:39:33+00:00"
+          },
+          {
+            "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+            "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
             "source": "TechCrunch Startups",
-            "blurb": "Baseten raises $3 billion, hitting $30 billion valuation; expands AI inference platform.",
-            "published": "2026-12-03T23:49:46+00:00"
+            "blurb": "Tech Zity Vilnius opens two buildings in a former textile factory, creating a European tech campus.",
+            "published": "2026-12-04T08:50:43+00:00"
           },
           {
-            "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-            "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+            "title": "Palantir to lead $1 billion funding round for Ukrainian defense startup",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHJWMUtkVUFNRFpaZGZkeElWNDFfVEFaMlVVLVNUSXdiSmVqYmRxSTNDN0kwR19RTmdyWkxveklISml1V0pybkRCNDJDaDVMeFBjRTJITHI1aU15QXhvS2hYNWFTVjBWck9VWFJOYkYzc0drY2Q5WXhuSW5DSkRZQ2VneFZlZ3VzWFpWU3Y0TQ?oc=5",
+            "source": "Traders Union",
+            "blurb": "Palantir leads $1 billion round for Ukrainian defense startup Traders Union.",
+            "published": "2026-12-04T16:41:48+00:00"
+          },
+          {
+            "title": "T. Rowe Price raises $880M for late-stage startups",
+            "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
             "source": "TechCrunch Startups",
-            "blurb": "Cognition secures over $3 billion, valuation $78 billion; annual revenue run rate $1.4 billion.",
-            "published": "2026-12-03T21:43:28+00:00"
-          },
-          {
-            "title": "CLIPZO",
-            "url": "https://www.producthunt.com/products/clipzo",
-            "source": "Product Hunt",
-            "blurb": "CLIPZO lets users animate any scene with a single text prompt.",
-            "published": "2026-12-03T06:56:55+00:00"
-          },
-          {
-            "title": "Lexi's World",
-            "url": "https://www.producthunt.com/products/lexi-s-world",
-            "source": "Product Hunt",
-            "blurb": "Lexi’s World lets kids cast word spells to create planets, encouraging learning through play.",
-            "published": "2026-12-03T06:08:39+00:00"
-          },
-          {
-            "title": "Aera",
-            "url": "https://www.producthunt.com/products/aera-browser",
-            "source": "Product Hunt",
-            "blurb": "Aera offers AI agents that handle real work tasks, streamlining productivity for teams.",
-            "published": "2026-12-03T03:48:26+00:00"
+            "blurb": "T. Rowe Price raises $880 million to invest in late‑stage startups like Anthropic.",
+            "published": "2026-12-04T00:38:56+00:00"
           }
         ]
       }
