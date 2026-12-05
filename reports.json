@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:00:08+05:30",
+  "generated_at": "2026-12-05T07:15:19+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -123,16 +123,16 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-04T07:15:19+05:30",
-        "headline": "Microsoft’s AI Agents guide surges with 830 new stars",
-        "summary": "The repo offers 18 Jupyter notebook lessons for beginners to build AI agents. Its recent 830-star jump shows strong interest from learners and developers.",
+        "created_at": "2026-12-05T07:15:18+05:30",
+        "headline": "TradingAgents library gains attention with over 125k stars for finance AI",
+        "summary": "The TypeScript repo helps developers build AI-driven trading bots. It’s trending after gaining 503 stars, reaching 125,131 total.",
         "items": [
           {
-            "title": "microsoft/ai-agents-for-beginners",
-            "url": "https://github.com/microsoft/ai-agents-for-beginners",
+            "title": "TauricResearch/TradingAgents",
+            "url": "https://github.com/TauricResearch/TradingAgents",
             "source": "GitHub Trending",
-            "blurb": "18 beginner Jupyter lessons on AI agents, gaining 830 stars, drawing developers.",
-            "published": "2026-12-03T17:30:11+00:00"
+            "blurb": "TradingAgents library enables AI-powered trading bots for finance developers; gained 503 stars, now 125,131 total",
+            "published": "2026-12-04T19:03:17+00:00"
           }
         ]
       }
