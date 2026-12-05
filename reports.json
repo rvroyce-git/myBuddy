@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T01:00:01+05:30",
+  "generated_at": "2026-12-05T06:30:47+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-04T06:30:45+05:30",
-        "headline": "Big AI moves: new models, tools, and security partnerships emerge",
-        "summary": "Intuit and OpenAI launch NightFalcon for workflow security, while Amazon and a European team release open models Ergo and Prelude 9B. Google adds mid‑conversation API tweaks, and AI funding and surveillance concerns…",
+        "created_at": "2026-12-05T06:30:45+05:30",
+        "headline": "China-linked hackers allegedly used AI tools to breach several U.S. government agencies",
+        "summary": "OpenAI offers free ChatGPT Enterprise to California agencies, and a report says China-linked hackers used AI to breach U.S. agencies. Lawmakers propose AI safety rules.",
         "items": [
           {
-            "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-            "url": "https://openai.com/business/customer-stories/intuit",
+            "title": "Expanding AI access for California’s public servants",
+            "url": "https://openai.com/index/expanding-ai-access-california-government",
             "source": "OpenAI News",
-            "blurb": "NightFalcon, built by Intuit and OpenAI, automates investigations and guides remediation for complex workflows.",
-            "published": "2026-12-03T14:00:00+00:00"
+            "blurb": "OpenAI gives California agencies free ChatGPT Enterprise, 50% usage discount",
+            "published": "2026-12-04T16:00:00+00:00"
           },
           {
-            "title": "Amazon Enters the Open Model Race With Ergo",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcTNnYU9fb2hzOUQwV2xPcHlDTWwyNlNEQmlXQ1g0RExKZnVGeWZVMHNDX2xlQmwyZzhCNmdCM0JQSjNCTmVrS29adzhUWFJKNnpLdy1qTGxsemd3THdhTjREVm9uN3AyQW5sOWZVWWxmNG9tYmFyMHEwLXNxaVBRN0M5M2VGekV4X3VRTGctaU9LY1Z0X1JOVUZiX3dpTU4tOS1J?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "Amazon launches open‑source model Ergo, entering the competitive open model market.",
-            "published": "2026-12-04T00:05:59+00:00"
+            "title": "China-linked hackers likely breached several US agencies using artificial intelligence tool: Report",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
+            "source": "Anadolu Ajansı",
+            "blurb": "China-linked hackers likely breached U.S. agencies using an AI tool",
+            "published": "2026-12-04T23:58:03+00:00"
           },
           {
-            "title": "Prelude 9B open European model",
-            "url": "https://openeurollm.eu/blog/prelude-announcement",
+            "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmFiNEpGTnZUdUtmWERMckdHdkV5aFlFMjBRdGRPblhLZXc1UW9rcTdIdTVxWkpsMEdtSnFfVDFWZ2ZvdndEaUE0cG5XTmhKcjJjSlZXU244d05NUjNlTkRsYmo0T2ZJa0ctcEtqY0VXam0wQUpvSkpUTmsyTGh2a1BybDFja1VUUlhMN1ZWMG1oNXVETnlIc3hhYkxydi1zVXNjSXdmQlp6YkhKR0tyMWxTSlg0cWxBLXo3VkJWN05yR0FRUDA0TERMYld5OWc?oc=5",
+            "source": "Nextgov/FCW",
+            "blurb": "Bipartisan House proposal aims to set safety rules for frontier AI",
+            "published": "2026-12-04T22:52:00+00:00"
+          },
+          {
+            "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
             "source": "Hacker News",
-            "blurb": "Prelude 9B, an open European AI model, is now publicly available.",
-            "published": "2026-12-03T17:32:51+00:00"
+            "blurb": "OpenAI missing revenue targets sparked tech stock sell‑off",
+            "published": "2026-12-04T13:52:04+00:00"
           },
           {
-            "title": "Introducing mid-conversation instructions in the Gemini API",
-            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-            "source": "Google AI Blog",
-            "blurb": "Google adds mid‑conversation instructions to Gemini API, letting developers adjust behavior on the fly.",
-            "published": "2026-12-03T18:00:00+00:00"
+            "title": "Trump Heads to Arizona to Highlight Jobs Tied to AI Boom After a Week of Bruising Nvidia Headlines",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUlgyRVNubTVIalY0akhtb1p6UUhwVTZnTEFMWjZKM25QZzRvTGVnTm83dTl3WXVXSVoxMEZaOFBqekJXX3BaTEVlQXEzM1ZJa2ZrNlZuSXJuVlJ0enIxSEQ5REFkdGpPRndXTEc3ZnNGRlI1TXdRT3BTVll6SC01QmVhaGlXZDF5MnVHbE44ZTJMczFscXptcGt6WGdOaTdrd1pubG1GNWxoYlNnZTI3cFJlUEp5cUlackhmNzU1andXZjR6QkVUVVNPWVktY2tpSEJubTIxdEVyU1JXbFVJb2FWZFpxLWVG?oc=5",
+            "source": "The Well News",
+            "blurb": "Trump visits Arizona to promote AI‑related jobs amid Nvidia headlines",
+            "published": "2026-12-04T22:21:36+00:00"
           },
           {
-            "title": "Resolvd Raises $7 Million for AI Agents That Police Hospital Supply Chain Costs",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQzkxUUJ0NUdhNGxWWGhWVTYycF9oLUoweWt3dVcyN3FTLTJOd05BUExrOXJSY2xDX0g0TUlockp3TFU3R0pnX3VOaldQeVlzd05QVWtCenQyYTdSQ0U2bmx4c3NsaDkxbVkwR3RJSUxNQy1CcHRzb29mcG5TaUNOd2QtbUVtRHZBUkt5azNkQ3lNMXlteTd0UEdENmRRbWljb05CeWdhNnVVX3gwME54MGp2bWhveDdkRTlObi1sdGZ0dG95cG9xcEM5SG9vY2V2Qnc?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "Resolvd secures $7 million to develop AI agents monitoring hospital supply‑chain costs.",
-            "published": "2026-12-04T00:34:24+00:00"
-          },
-          {
-            "title": "Redmond WA Police secretly implemented AI mass surveillance",
-            "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
             "source": "Hacker News",
-            "blurb": "Redmond, WA police reportedly deployed secret AI mass‑surveillance system.",
-            "published": "2026-12-03T20:58:47+00:00"
+            "blurb": "Google Cloud AI alert delayed 10 hours, causing a $76K unexpected bill",
+            "published": "2026-12-04T13:35:38+00:00"
           }
         ]
       }
