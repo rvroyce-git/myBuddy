@@ -1,0 +1,349 @@
+{
+  "generated_at": "2026-12-05T09:45:08+05:30",
+  "topics": [
+    {
+      "id": "ai_news",
+      "title": "AI news",
+      "emoji": "🧠",
+      "description": "The day's AI news in plain words — models, labs, funding, policy and open source.",
+      "schedule": "Daily · 06:30 IST",
+      "bit": 0,
+      "report": {
+        "created_at": "2026-12-05T06:30:45+05:30",
+        "headline": "China-linked hackers allegedly used AI tools to breach several U.S. government agencies",
+        "summary": "OpenAI offers free ChatGPT Enterprise to California agencies, and a report says China-linked hackers used AI to breach U.S. agencies. Lawmakers propose AI safety rules.",
+        "items": [
+          {
+            "title": "Expanding AI access for California’s public servants",
+            "url": "https://openai.com/index/expanding-ai-access-california-government",
+            "source": "OpenAI News",
+            "blurb": "OpenAI gives California agencies free ChatGPT Enterprise, 50% usage discount",
+            "published": "2026-12-04T16:00:00+00:00"
+          },
+          {
+            "title": "China-linked hackers likely breached several US agencies using artificial intelligence tool: Report",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
+            "source": "Anadolu Ajansı",
+            "blurb": "China-linked hackers likely breached U.S. agencies using an AI tool",
+            "published": "2026-12-04T23:58:03+00:00"
+          },
+          {
+            "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmFiNEpGTnZUdUtmWERMckdHdkV5aFlFMjBRdGRPblhLZXc1UW9rcTdIdTVxWkpsMEdtSnFfVDFWZ2ZvdndEaUE0cG5XTmhKcjJjSlZXU244d05NUjNlTkRsYmo0T2ZJa0ctcEtqY0VXam0wQUpvSkpUTmsyTGh2a1BybDFja1VUUlhMN1ZWMG1oNXVETnlIc3hhYkxydi1zVXNjSXdmQlp6YkhKR0tyMWxTSlg0cWxBLXo3VkJWN05yR0FRUDA0TERMYld5OWc?oc=5",
+            "source": "Nextgov/FCW",
+            "blurb": "Bipartisan House proposal aims to set safety rules for frontier AI",
+            "published": "2026-12-04T22:52:00+00:00"
+          },
+          {
+            "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
+            "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+            "source": "Hacker News",
+            "blurb": "OpenAI missing revenue targets sparked tech stock sell‑off",
+            "published": "2026-12-04T13:52:04+00:00"
+          },
+          {
+            "title": "Trump Heads to Arizona to Highlight Jobs Tied to AI Boom After a Week of Bruising Nvidia Headlines",
+            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUlgyRVNubTVIalY0akhtb1p6UUhwVTZnTEFMWjZKM25QZzRvTGVnTm83dTl3WXVXSVoxMEZaOFBqekJXX3BaTEVlQXEzM1ZJa2ZrNlZuSXJuVlJ0enIxSEQ5REFkdGpPRndXTEc3ZnNGRlI1TXdRT3BTVll6SC01QmVhaGlXZDF5MnVHbE44ZTJMczFscXptcGt6WGdOaTdrd1pubG1GNWxoYlNnZTI3cFJlUEp5cUlackhmNzU1andXZjR6QkVUVVNPWVktY2tpSEJubTIxdEVyU1JXbFVJb2FWZFpxLWVG?oc=5",
+            "source": "The Well News",
+            "blurb": "Trump visits Arizona to promote AI‑related jobs amid Nvidia headlines",
+            "published": "2026-12-04T22:21:36+00:00"
+          },
+          {
+            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+            "source": "Hacker News",
+            "blurb": "Google Cloud AI alert delayed 10 hours, causing a $76K unexpected bill",
+            "published": "2026-12-04T13:35:38+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "security",
+      "title": "Cybersecurity alerts",
+      "emoji": "🛡️",
+      "description": "Fresh security advisories and breaches, with what they mean and what to do.",
+      "schedule": "Daily · 07:00 IST",
+      "bit": 1,
+      "report": {
+        "created_at": "2026-12-05T07:00:06+05:30",
+        "headline": "Critical vulnerabilities in TeamCity and PingIDM are actively exploited—patch now",
+        "summary": "TeamCity’s critical flaw and Ping Identity’s exploited bugs demand immediate updates. Also beware of malware from G.SKILL downloads and upcoming Chrome certificate changes.",
+        "items": [
+          {
+            "title": "Critical JetBrains TeamCity flaw exploited to hijack build agents",
+            "url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+            "source": "BleepingComputer",
+            "blurb": "JetBrains TeamCity CVE‑2026‑136858 critical flaw hijacks build agents—apply latest patch now",
+            "published": "2026-12-04T19:18:19+00:00"
+          },
+          {
+            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "source": "CISA Advisories",
+            "blurb": "Ping Identity PingIDM CVE‑2026‑80325/80326 actively exploited—install vendor patches immediately",
+            "published": "2026-12-04T12:00:00+00:00"
+          },
+          {
+            "title": "G.SKILL website hacked to distribute malware in software downloads",
+            "url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
+            "source": "BleepingComputer",
+            "blurb": "G.SKILL website compromised—malicious Windows backdoor in downloads; use trusted sources only",
+            "published": "2026-12-04T21:56:42+00:00"
+          },
+          {
+            "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
+            "url": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+            "source": "The Hacker News",
+            "blurb": "EAGERBEE backdoor with HiveMind plugin used against Russian/Belarus targets; watch for unusual activity",
+            "published": "2026-12-04T16:16:11+00:00"
+          },
+          {
+            "title": "Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings",
+            "url": "https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/",
+            "source": "BleepingComputer",
+            "blurb": "Chrome will distrust ECDSA P‑256 CA certificates from March 2027—prepare for browser updates",
+            "published": "2026-12-04T18:09:49+00:00"
+          },
+          {
+            "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+            "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+            "source": "The Hacker News",
+            "blurb": "Alibaba Cloud CLI sent prompts for local data—ensure AI agents are not granted sensitive access",
+            "published": "2026-12-04T11:36:14+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github_trending",
+      "title": "Trending GitHub repos",
+      "emoji": "⭐",
+      "description": "AI projects on GitHub that are picking up stars fastest right now.",
+      "schedule": "Daily · 07:15 IST",
+      "bit": 2,
+      "report": {
+        "created_at": "2026-12-05T07:15:18+05:30",
+        "headline": "TradingAgents library gains attention with over 125k stars for finance AI",
+        "summary": "The TypeScript repo helps developers build AI-driven trading bots. It’s trending after gaining 503 stars, reaching 125,131 total.",
+        "items": [
+          {
+            "title": "TauricResearch/TradingAgents",
+            "url": "https://github.com/TauricResearch/TradingAgents",
+            "source": "GitHub Trending",
+            "blurb": "TradingAgents library enables AI-powered trading bots for finance developers; gained 503 stars, now 125,131 total",
+            "published": "2026-12-04T19:03:17+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deep_dive",
+      "title": "Deep dive",
+      "emoji": "🔬",
+      "description": "One AI subject a weekday, explained simply with the latest papers.",
+      "schedule": "Mon–Fri · 07:30 IST",
+      "bit": 3,
+      "report": {
+        "created_at": "2026-12-04T07:30:04+05:30",
+        "headline": "New benchmarks reveal how evaluation methods dramatically reshape AI performance rankings",
+        "summary": "Today's items show that the way we test AI—through new benchmarks and varied evaluation methods—can dramatically alter perceived performance and safety across fields from cybersecurity to medicine.",
+        "items": [
+          {
+            "title": "Cisco Unveils Sec-ACE Benchmark for Cybersecurity AI",
+            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZmpaOVZzQTdOWnZHQXBKdkFLMDhjMUtjaWx3dlRCQTlianFhWkVmeEQzZVZvWXhiX1hLNmtWWUllRUd1NFhzMHZWN0JoTjRFWkRBRkIwRHNPc0tfNHdRT2hBYnlqaWc?oc=5",
+            "source": "www.thelec.net",
+            "blurb": "Cisco launches Sec-ACE benchmark to test cybersecurity AI performance.",
+            "published": "2026-12-04T01:20:13+00:00"
+          },
+          {
+            "title": "Medical AI Performance Rankings Shift by Evaluation Method",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUdKell6Vi1EeDhJT3lmdUhaNE8xbTVDOW5Yemxva1lPYXNmZS1BMXF0TzYtVF9XQW9lQTMxWnlPZURURkdGYzh0dmZMV2hzVkZmbUhmc090Vl9PNVlFelk5dEp6Xy1oU2cwSTB0WUtpTk03RnlsV1lRVEI2QllLX3p4YXVQbUw0ZlYyRjlhSy10YUhwakw0VS1Ib0FDQTNCX2liQXJB?oc=5",
+            "source": "Telehealth.org",
+            "blurb": "Medical AI rankings change when different evaluation methods are used.",
+            "published": "2026-12-03T19:05:00+00:00"
+          },
+          {
+            "title": "Scale and CSIS release nuclear-policy AI benchmark, warning against single-run tests",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1JBcnBZcjdYOTY4M055V1hZbnRvbUZORXU4UDV6WkltSFpiVU9aQlRqdmduSk5vRTNXa0RXaGlRTl9ud2dmQ0NqRUtpVlZXNWlZRnRoQS1qMDNMZm9ucXlTMjZKTnF2eUFiT0lCQnNMWFEtWDdKOUhXMU1TcVNYZk01cVZaUGFTQlRMT1hnVzdMbF9DTUZ2ZjlyeGIzUWk5VGZCVEJkRUotMnRmdXVVbVFjOFhlMlV5?oc=5",
+            "source": "Superpower Daily",
+            "blurb": "Scale and CSIS issue nuclear-policy AI benchmark, warning against single-run tests.",
+            "published": "2026-12-03T17:59:17+00:00"
+          },
+          {
+            "title": "Grounded Policy Learning for Computer Use Agents",
+            "url": "https://arxiv.org/abs/2612.04357v1",
+            "source": "arXiv evaluation",
+            "blurb": "Grounded Policy Learning aims to keep computer-use agents' actions tied to screenshots.",
+            "published": "2026-12-02T18:59:45+00:00"
+          },
+          {
+            "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
+            "url": "https://arxiv.org/abs/2612.04338v1",
+            "source": "arXiv evaluation",
+            "blurb": "SpatialDarwin adds hand‑designed steps to improve spatial reasoning in vision‑language models.",
+            "published": "2026-12-02T18:55:16+00:00"
+          },
+          {
+            "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
+            "url": "https://arxiv.org/abs/2612.04309v1",
+            "source": "arXiv evaluation",
+            "blurb": "Multi Surface Attack shows LLM agents have many vulnerable points beyond single prompts.",
+            "published": "2026-12-02T18:40:59+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "research_papers",
+      "title": "AI research papers",
+      "emoji": "📄",
+      "description": "Today's notable AI papers, each boiled down to its key idea.",
+      "schedule": "Daily · 07:45 IST",
+      "bit": 4,
+      "report": {
+        "created_at": "2026-12-05T07:45:04+05:30",
+        "headline": "New AI papers boost video generation speed and 3‑D perception",
+        "summary": "Researchers propose methods to speed up diffusion models for video and 3‑D tasks, including faster training, memory‑efficient caching, and improved tool‑using agents. Results claim reduced compute and better performance.",
+        "items": [
+          {
+            "title": "Agentic Geometric Perception",
+            "url": "https://huggingface.co/papers/2612.06322",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Agentic Geometric Perception lets AI agents dynamically combine tools to reconstruct 3D scenes.",
+            "published": "2026-12-02T19:00:00+00:00"
+          },
+          {
+            "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+            "url": "https://huggingface.co/papers/2612.05524",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "AnyFlow 2.0 distills video diffusion models, preserving motion diversity while cutting inference steps.",
+            "published": "2026-12-02T19:00:00+00:00"
+          },
+          {
+            "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
+            "url": "https://arxiv.org/abs/2612.06318v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "LiteCa caches intermediate diffusion features, reducing memory use and speeding up video generation.",
+            "published": "2026-12-03T18:59:52+00:00"
+          },
+          {
+            "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+            "url": "https://huggingface.co/papers/2612.06310",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Divide and Accelerate exploits source‑target asymmetry to edit videos with far less compute.",
+            "published": "2026-12-02T19:00:00+00:00"
+          },
+          {
+            "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+            "url": "https://arxiv.org/abs/2612.06312v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Authors train expressive video diffusion world models from scratch in under 50 GPU hours.",
+            "published": "2026-12-03T18:59:23+00:00"
+          },
+          {
+            "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+            "url": "https://huggingface.co/papers/2612.05163",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "From Visual Questions to Execution teaches embodied agents when to use visual tools for reliable actions.",
+            "published": "2026-12-02T19:00:00+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "startups",
+      "title": "Startup & product launches",
+      "emoji": "🚀",
+      "description": "New products and startup funding news — what it is and who it's for.",
+      "schedule": "Daily · 08:00 IST",
+      "bit": 5,
+      "report": {
+        "created_at": "2026-12-05T08:00:06+05:30",
+        "headline": "New AI‑powered tools and major funding reshape startup landscape",
+        "summary": "Product Hunt highlights AI app builders Propello and Loupe, while big investors Palantir and T. Rowe Price pour billions into defense and late‑stage startups.",
+        "items": [
+          {
+            "title": "Propello",
+            "url": "https://www.producthunt.com/products/propello-2",
+            "source": "Product Hunt",
+            "blurb": "Propello lets developers turn Claude or Codex models into an app builder.",
+            "published": "2026-12-04T07:39:28+00:00"
+          },
+          {
+            "title": "Loupe",
+            "url": "https://www.producthunt.com/products/loupe-7",
+            "source": "Product Hunt",
+            "blurb": "Loupe lets Mac users point at a misbehaving app, then an agent repairs it.",
+            "published": "2026-12-04T02:31:31+00:00"
+          },
+          {
+            "title": "Experiential Observability",
+            "url": "https://www.producthunt.com/products/experiential-labs",
+            "source": "Product Hunt",
+            "blurb": "Experiential Observability offers an agent‑first tool for monitoring software behavior.",
+            "published": "2026-12-04T05:39:33+00:00"
+          },
+          {
+            "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+            "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+            "source": "TechCrunch Startups",
+            "blurb": "Tech Zity Vilnius opens two buildings in a former textile factory, creating a European tech campus.",
+            "published": "2026-12-04T08:50:43+00:00"
+          },
+          {
+            "title": "Palantir to lead $1 billion funding round for Ukrainian defense startup",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHJWMUtkVUFNRFpaZGZkeElWNDFfVEFaMlVVLVNUSXdiSmVqYmRxSTNDN0kwR19RTmdyWkxveklISml1V0pybkRCNDJDaDVMeFBjRTJITHI1aU15QXhvS2hYNWFTVjBWck9VWFJOYkYzc0drY2Q5WXhuSW5DSkRZQ2VneFZlZ3VzWFpWU3Y0TQ?oc=5",
+            "source": "Traders Union",
+            "blurb": "Palantir leads $1 billion round for Ukrainian defense startup Traders Union.",
+            "published": "2026-12-04T16:41:48+00:00"
+          },
+          {
+            "title": "T. Rowe Price raises $880M for late-stage startups",
+            "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+            "source": "TechCrunch Startups",
+            "blurb": "T. Rowe Price raises $880 million to invest in late‑stage startups like Anthropic.",
+            "published": "2026-12-04T00:38:56+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai_models",
+      "title": "New open-source AI models",
+      "emoji": "🤖",
+      "description": "Open models trending on Hugging Face, with what they're good for.",
+      "schedule": "Daily · 08:15 IST",
+      "bit": 6,
+      "report": {
+        "created_at": "2026-12-05T08:15:06+05:30",
+        "headline": "New open-source models, including a 35B image‑text model, are gaining traction",
+        "summary": "The Hugging Face blog highlights Ash for edge AI, while the trending Qwen4‑35B model sees millions of downloads for image‑text tasks. Inkling‑Mini lacks details.",
+        "items": [
+          {
+            "title": "unsloth/Qwen4-35B-A3B-GGUF",
+            "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+            "source": "Hugging Face Trending",
+            "blurb": "Qwen4‑35B‑A3B‑GGUF handles image‑to‑text, already downloaded 3.5 M times.",
+            "published": "2026-12-03T04:11:31+00:00"
+          },
+          {
+            "title": "Ash: a leading Physical AI model built for the edge",
+            "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+            "source": "Hugging Face Blog",
+            "blurb": "Ash targets physical AI on edge devices, promising low‑latency processing.",
+            "published": "2026-12-04T15:30:06+00:00"
+          },
+          {
+            "title": "poseljacob/Inkling-2-Mini-tweet-v5",
+            "url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5",
+            "source": "Hugging Face Trending",
+            "blurb": "Inkling‑2‑Mini‑tweet‑v5 listed without description, purpose unclear.",
+            "published": "2026-11-30T18:02:07+00:00"
+          }
+        ]
+      }
+    }
+  ],
+  "signup": "open"
+}
