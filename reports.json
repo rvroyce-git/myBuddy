@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:45:04+05:30",
+  "generated_at": "2026-12-06T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -189,51 +189,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-05T08:00:06+05:30",
-        "headline": "New AI‑powered tools and major funding reshape startup landscape",
-        "summary": "Product Hunt highlights AI app builders Propello and Loupe, while big investors Palantir and T. Rowe Price pour billions into defense and late‑stage startups.",
+        "created_at": "2026-12-06T08:00:05+05:30",
+        "headline": "New dev tools debut and multiple startups raise fresh capital this week",
+        "summary": "Product Hunt saw launches of Naksa, Quantum Guard, Lineage, AsoX and Personae, targeting creators, Mac security, researchers, indie app developers, and AI users. Funding rounds also highlighted Astrobase, Ripik.ai…",
         "items": [
           {
-            "title": "Propello",
-            "url": "https://www.producthunt.com/products/propello-2",
+            "title": "Naksa",
+            "url": "https://www.producthunt.com/products/naksa",
             "source": "Product Hunt",
-            "blurb": "Propello lets developers turn Claude or Codex models into an app builder.",
-            "published": "2026-12-04T07:39:28+00:00"
+            "blurb": "Naksa offers free self‑hosted PDF signing, whiteboard and diagram studio for creators.",
+            "published": "2026-12-04T16:08:04+00:00"
           },
           {
-            "title": "Loupe",
-            "url": "https://www.producthunt.com/products/loupe-7",
+            "title": "Quantum Guard for Mac",
+            "url": "https://www.producthunt.com/products/quantum-guard-for-mac",
             "source": "Product Hunt",
-            "blurb": "Loupe lets Mac users point at a misbehaving app, then an agent repairs it.",
-            "published": "2026-12-04T02:31:31+00:00"
+            "blurb": "Quantum Guard patches post‑quantum security gaps on Macs, protecting users from future attacks.",
+            "published": "2026-12-04T15:41:15+00:00"
           },
           {
-            "title": "Experiential Observability",
-            "url": "https://www.producthunt.com/products/experiential-labs",
+            "title": "Lineage",
+            "url": "https://www.producthunt.com/products/lineage-4",
             "source": "Product Hunt",
-            "blurb": "Experiential Observability offers an agent‑first tool for monitoring software behavior.",
-            "published": "2026-12-04T05:39:33+00:00"
+            "blurb": "Lineage visualizes research paper citations like git logs, aiding scholars in tracking ideas.",
+            "published": "2026-12-04T14:42:08+00:00"
           },
           {
-            "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-            "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
-            "source": "TechCrunch Startups",
-            "blurb": "Tech Zity Vilnius opens two buildings in a former textile factory, creating a European tech campus.",
-            "published": "2026-12-04T08:50:43+00:00"
+            "title": "AsoX",
+            "url": "https://www.producthunt.com/products/asox",
+            "source": "Product Hunt",
+            "blurb": "AsoX provides ASO insights using Apple Ads data for indie iOS and Android developers.",
+            "published": "2026-12-04T10:20:40+00:00"
           },
           {
-            "title": "Palantir to lead $1 billion funding round for Ukrainian defense startup",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOHJWMUtkVUFNRFpaZGZkeElWNDFfVEFaMlVVLVNUSXdiSmVqYmRxSTNDN0kwR19RTmdyWkxveklISml1V0pybkRCNDJDaDVMeFBjRTJITHI1aU15QXhvS2hYNWFTVjBWck9VWFJOYkYzc0drY2Q5WXhuSW5DSkRZQ2VneFZlZ3VzWFpWU3Y0TQ?oc=5",
-            "source": "Traders Union",
-            "blurb": "Palantir leads $1 billion round for Ukrainian defense startup Traders Union.",
-            "published": "2026-12-04T16:41:48+00:00"
+            "title": "Personae",
+            "url": "https://www.producthunt.com/products/personae-4",
+            "source": "Product Hunt",
+            "blurb": "Personae lets users run multiple Claude AI accounts simultaneously, streamlining AI workflow.",
+            "published": "2026-12-04T07:59:49+00:00"
           },
           {
-            "title": "T. Rowe Price raises $880M for late-stage startups",
-            "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-            "source": "TechCrunch Startups",
-            "blurb": "T. Rowe Price raises $880 million to invest in late‑stage startups like Anthropic.",
-            "published": "2026-12-04T00:38:56+00:00"
+            "title": "Funding Wrap: Astrobase, Ripik.ai, NeuralGarage raise fresh capital",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc1Y4OXQxVGFHak5JZU1oY21weHRtRkVOSkJiWXFDQVBnZ2ZLdlJlMm1mMUtZbG5lWFU0d01sUl9WTFBJaXBmWVI3RmRYaFNvcnZXSEhYdG5sTjFkWEU5djdVVUhXM3BnTWtTdGNubEN2YjFOOXRiQXUtUl81WE5zTVhnYWpLYlpCYXdQOEZhQjhQZWZEckZoOTZhN29NRmhpRTg1aTRxNHMxMEc3aUNJSHoyNUZKc0NQTDlXTlljVVdOY1c2Tm5PM3BRY1p6OG1Uenl30gHYAUFVX3lxTE9JSEEwMEtfbHFyZjMyc1B1OHZsNFVWaHp4dk5HTTJMLTNJdVpoYVVOeFBIMnFQbUNrZWJKVGFpV00tOWZIZGUwRm52bGFRZ3RGeWx0Q3Q0R2RVU0lYSXhsVzhGZWc0V2NjM0lKczlCN1lvUzAtRWI3M0Yzb3JycUN4YkNzbjVVd093bHB4aW9obEdtSVU5Rm5vSmhickotTGNla3ZaVGw0VDVCUUhoQmtmQ0xBbFl5MjdYN2g1UElydlFqNzVGTWxwUUdVQklXSXhQZ1VIV2dYRg?oc=5",
+            "source": "ET Entrepreneur",
+            "blurb": "Astrobase, Ripik.ai and NeuralGarage each secured new capital, fueling growth.",
+            "published": "2026-12-05T08:15:20+00:00"
           }
         ]
       }
