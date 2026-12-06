@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:00:08+05:30",
+  "generated_at": "2026-12-06T07:15:22+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -88,16 +88,16 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-05T07:15:18+05:30",
-        "headline": "TradingAgents library gains attention with over 125k stars for finance AI",
-        "summary": "The TypeScript repo helps developers build AI-driven trading bots. It’s trending after gaining 503 stars, reaching 125,131 total.",
+        "created_at": "2026-12-06T07:15:20+05:30",
+        "headline": "Unslo th UI for LLMs and diffusion models gains 343 stars",
+        "summary": "The unsloth repository offers a local interface to run and train large language and diffusion models, supporting many popular architectures. Its recent 343-star jump pushes it to over 81k stars.",
         "items": [
           {
-            "title": "TauricResearch/TradingAgents",
-            "url": "https://github.com/TauricResearch/TradingAgents",
+            "title": "unslothai/unsloth",
+            "url": "https://github.com/unslothai/unsloth",
             "source": "GitHub Trending",
-            "blurb": "TradingAgents library enables AI-powered trading bots for finance developers; gained 503 stars, now 125,131 total",
-            "published": "2026-12-04T19:03:17+00:00"
+            "blurb": "Local UI lets users run and train LLMs and diffusion models, easing AI experiments.",
+            "published": "2026-12-06T01:44:39+00:00"
           }
         ]
       }
