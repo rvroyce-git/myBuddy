@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:45:08+05:30",
+  "generated_at": "2026-12-06T06:30:49+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,37 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-05T06:30:45+05:30",
-        "headline": "China-linked hackers allegedly used AI tools to breach several U.S. government agencies",
-        "summary": "OpenAI offers free ChatGPT Enterprise to California agencies, and a report says China-linked hackers used AI to breach U.S. agencies. Lawmakers propose AI safety rules.",
+        "created_at": "2026-12-06T06:30:48+05:30",
+        "headline": "OpenAI and Anthropic flag cryptography flaws, urge faster post‑quantum adoption",
+        "summary": "OpenAI and Anthropic say they found weaknesses in current online cryptography but see no immediate danger, and they support quicker rollout of NIST’s post‑quantum standards. Brazil also bills Google over fake AI…",
         "items": [
           {
-            "title": "Expanding AI access for California’s public servants",
-            "url": "https://openai.com/index/expanding-ai-access-california-government",
+            "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
             "source": "OpenAI News",
-            "blurb": "OpenAI gives California agencies free ChatGPT Enterprise, 50% usage discount",
-            "published": "2026-12-04T16:00:00+00:00"
+            "blurb": "OpenAI and Anthropic spot cryptography weaknesses, urging faster NIST post‑quantum standard adoption.",
+            "published": "2026-12-05T09:00:00+00:00"
           },
           {
-            "title": "China-linked hackers likely breached several US agencies using artificial intelligence tool: Report",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdUgwWWFsMlJSSnZfRThaVTZRUXRISWlnOFktekxueG9nOWN2X09LMWtuZ1VjSFJDV2NYZmR6RXVJOUpxdVhudUhZcUgyXzMweldoWmxkMHZCalN3YTZSTWJ3ZUNaU0tCTzRfaFNLNjV0Qks3dmlhVk9tN1JnMi1PU0Y5UnVsbVc5TDNHaGF5SnRnbmNrOEl4NmFyOE9HQ283d2Q0SHhsWVlkaU9iUjhyb25Ja19yVG5YX3g5QTR6V0REek5GM2tiUVpFWnZiZ1lOUTFyU01lN3lFQVJJ?oc=5",
-            "source": "Anadolu Ajansı",
-            "blurb": "China-linked hackers likely breached U.S. agencies using an AI tool",
-            "published": "2026-12-04T23:58:03+00:00"
-          },
-          {
-            "title": "Bipartisan House proposal looks to create frontier AI safety requirements",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZmFiNEpGTnZUdUtmWERMckdHdkV5aFlFMjBRdGRPblhLZXc1UW9rcTdIdTVxWkpsMEdtSnFfVDFWZ2ZvdndEaUE0cG5XTmhKcjJjSlZXU244d05NUjNlTkRsYmo0T2ZJa0ctcEtqY0VXam0wQUpvSkpUTmsyTGh2a1BybDFja1VUUlhMN1ZWMG1oNXVETnlIc3hhYkxydi1zVXNjSXdmQlp6YkhKR0tyMWxTSlg0cWxBLXo3VkJWN05yR0FRUDA0TERMYld5OWc?oc=5",
-            "source": "Nextgov/FCW",
-            "blurb": "Bipartisan House proposal aims to set safety rules for frontier AI",
-            "published": "2026-12-04T22:52:00+00:00"
-          },
-          {
-            "title": "Fears over OpenAI missing revenue targets prompt tech sell-off",
-            "url": "https://www.theguardian.com/technology/2026/dec/04/openai-missing-revenue-targets-tech-sell-off",
+            "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+            "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
             "source": "Hacker News",
-            "blurb": "OpenAI missing revenue targets sparked tech stock sell‑off",
-            "published": "2026-12-04T13:52:04+00:00"
+            "blurb": "Brazil charges Google for hosting fake AI doctor videos on YouTube.",
+            "published": "2026-12-05T21:20:56+00:00"
           },
           {
-            "title": "Trump Heads to Arizona to Highlight Jobs Tied to AI Boom After a Week of Bruising Nvidia Headlines",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUlgyRVNubTVIalY0akhtb1p6UUhwVTZnTEFMWjZKM25QZzRvTGVnTm83dTl3WXVXSVoxMEZaOFBqekJXX3BaTEVlQXEzM1ZJa2ZrNlZuSXJuVlJ0enIxSEQ5REFkdGpPRndXTEc3ZnNGRlI1TXdRT3BTVll6SC01QmVhaGlXZDF5MnVHbE44ZTJMczFscXptcGt6WGdOaTdrd1pubG1GNWxoYlNnZTI3cFJlUEp5cUlackhmNzU1andXZjR6QkVUVVNPWVktY2tpSEJubTIxdEVyU1JXbFVJb2FWZFpxLWVG?oc=5",
-            "source": "The Well News",
-            "blurb": "Trump visits Arizona to promote AI‑related jobs amid Nvidia headlines",
-            "published": "2026-12-04T22:21:36+00:00"
+            "title": "AI models used to plan 'viable' attack plots in test despite safeguards: Government report",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV1dzbEhtaGlHZDNvM2JNdUo2OVpiZHp5SThpZE05R2hZakhRcWl5VWtKQUNnR1lhNDNVbmhia3RKcHkyTE1VVmN6Z0ZfN01Rb3dCODdIcTR0SlhfdzdiYVJCX2w1RUJPbkxlajU0WWRvbjdiVExrSUQ4X3V3cWhrd0ZSTER5bW9uRXdURFBhVXRNeklaNmZnZ20tdW54Zmd5cXFhZ3BZM2RGZ0k0bnI4bG5XaXFuNFRHbFg5VFc0NnVNeWVjNmNBZw?oc=5",
+            "source": "Genocide Watch",
+            "blurb": "Government report finds AI models can draft viable attack plans despite safeguards.",
+            "published": "2026-12-05T20:54:51+00:00"
           },
           {
-            "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
-            "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-            "source": "Hacker News",
-            "blurb": "Google Cloud AI alert delayed 10 hours, causing a $76K unexpected bill",
-            "published": "2026-12-04T13:35:38+00:00"
+            "title": "My open letter to Congress about AI | Bill Gates",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
+            "source": "Gates Notes",
+            "blurb": "Bill Gates urges Congress to act on AI risks in open letter.",
+            "published": "2026-12-05T20:20:46+00:00"
           }
         ]
       }
