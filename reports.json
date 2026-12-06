@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:15:22+05:30",
+  "generated_at": "2026-12-06T07:45:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -167,50 +167,15 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-05T07:45:04+05:30",
-        "headline": "New AI papers boost video generation speed and 3‑D perception",
-        "summary": "Researchers propose methods to speed up diffusion models for video and 3‑D tasks, including faster training, memory‑efficient caching, and improved tool‑using agents. Results claim reduced compute and better performance.",
+        "created_at": "2026-12-06T07:45:02+05:30",
+        "headline": "SpecWAM speeds up video action models using cheap draft decoding",
+        "summary": "World action models are slow because each action chunk needs many denoising steps. The authors use speculative decoding, letting a fast draft suggest chunks and then correcting them, achieving real‑time performance in…",
         "items": [
           {
-            "title": "Agentic Geometric Perception",
-            "url": "https://huggingface.co/papers/2612.06322",
+            "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
+            "url": "https://huggingface.co/papers/2612.05210",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Agentic Geometric Perception lets AI agents dynamically combine tools to reconstruct 3D scenes.",
-            "published": "2026-12-02T19:00:00+00:00"
-          },
-          {
-            "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-            "url": "https://huggingface.co/papers/2612.05524",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "AnyFlow 2.0 distills video diffusion models, preserving motion diversity while cutting inference steps.",
-            "published": "2026-12-02T19:00:00+00:00"
-          },
-          {
-            "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-            "url": "https://arxiv.org/abs/2612.06318v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "LiteCa caches intermediate diffusion features, reducing memory use and speeding up video generation.",
-            "published": "2026-12-03T18:59:52+00:00"
-          },
-          {
-            "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-            "url": "https://huggingface.co/papers/2612.06310",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Divide and Accelerate exploits source‑target asymmetry to edit videos with far less compute.",
-            "published": "2026-12-02T19:00:00+00:00"
-          },
-          {
-            "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
-            "url": "https://arxiv.org/abs/2612.06312v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Authors train expressive video diffusion world models from scratch in under 50 GPU hours.",
-            "published": "2026-12-03T18:59:23+00:00"
-          },
-          {
-            "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-            "url": "https://huggingface.co/papers/2612.05163",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "From Visual Questions to Execution teaches embodied agents when to use visual tools for reliable actions.",
+            "blurb": "Speculative decoding cuts inference time by using a cheap draft then correcting it",
             "published": "2026-12-02T19:00:00+00:00"
           }
         ]
