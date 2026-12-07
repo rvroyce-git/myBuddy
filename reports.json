@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:45:06+05:30",
+  "generated_at": "2026-12-07T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -252,51 +252,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-06T08:00:05+05:30",
-        "headline": "New dev tools debut and multiple startups raise fresh capital this week",
-        "summary": "Product Hunt saw launches of Naksa, Quantum Guard, Lineage, AsoX and Personae, targeting creators, Mac security, researchers, indie app developers, and AI users. Funding rounds also highlighted Astrobase, Ripik.ai…",
+        "created_at": "2026-12-07T08:00:05+05:30",
+        "headline": "New AI tools and funding boost startup ecosystem this week",
+        "summary": "Spyfolio launches competitor‑analysis SaaS, while Rex, PandaProbe and Qwen4‑35B‑A3B debut new developer and agent tools. Meanwhile Coram AI, Ziina and Trella secure major funding.",
         "items": [
           {
-            "title": "Naksa",
-            "url": "https://www.producthunt.com/products/naksa",
+            "title": "Spyfolio",
+            "url": "https://www.producthunt.com/products/spyfolio",
             "source": "Product Hunt",
-            "blurb": "Naksa offers free self‑hosted PDF signing, whiteboard and diagram studio for creators.",
-            "published": "2026-12-04T16:08:04+00:00"
+            "blurb": "Spyfolio offers SaaS competitor analysis with 48‑hour email updates for marketers.",
+            "published": "2026-12-05T21:10:38+00:00"
           },
           {
-            "title": "Quantum Guard for Mac",
-            "url": "https://www.producthunt.com/products/quantum-guard-for-mac",
+            "title": "Rex by Superlogical",
+            "url": "https://www.producthunt.com/products/superlogical",
             "source": "Product Hunt",
-            "blurb": "Quantum Guard patches post‑quantum security gaps on Macs, protecting users from future attacks.",
-            "published": "2026-12-04T15:41:15+00:00"
+            "blurb": "Rex provides a modern terminal interface, speeding up developers’ command‑line workflows.",
+            "published": "2026-12-04T09:54:34+00:00"
           },
           {
-            "title": "Lineage",
-            "url": "https://www.producthunt.com/products/lineage-4",
+            "title": "PandaProbe",
+            "url": "https://www.producthunt.com/products/pandaprobe",
             "source": "Product Hunt",
-            "blurb": "Lineage visualizes research paper citations like git logs, aiding scholars in tracking ideas.",
-            "published": "2026-12-04T14:42:08+00:00"
+            "blurb": "PandaProbe helps customer‑service agents reduce mistakes, improving support quality.",
+            "published": "2026-12-04T09:02:33+00:00"
           },
           {
-            "title": "AsoX",
-            "url": "https://www.producthunt.com/products/asox",
+            "title": "Qwen4-35B-A3B",
+            "url": "https://www.producthunt.com/products/qwen3",
             "source": "Product Hunt",
-            "blurb": "AsoX provides ASO insights using Apple Ads data for indie iOS and Android developers.",
-            "published": "2026-12-04T10:20:40+00:00"
+            "blurb": "Qwen4‑35B‑A3B is an open‑weight AI model for local deployments, enabling private inference.",
+            "published": "2026-12-04T04:34:02+00:00"
           },
           {
-            "title": "Personae",
-            "url": "https://www.producthunt.com/products/personae-4",
-            "source": "Product Hunt",
-            "blurb": "Personae lets users run multiple Claude AI accounts simultaneously, streamlining AI workflow.",
-            "published": "2026-12-04T07:59:49+00:00"
+            "title": "Coram AI secures USD 66 million in total funding for security software",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnIwZk9ZM2g4M2RsVy1hSEgzU09JRG1RajBhdW1sR2x0MC13bTJ4UlJIeGtDX2NCbmpCNjBYZDVNWkZRVTkzei0zaWJnWmdsQkt3dWZrMW1CMDE4VjVkS2RXTFZ5MFhKUWdmT3F1R2I1cjVwbEl3aUpsbkFWamIyenIwYnc5RXhmNGJMaE05MGpTcW1pdmIwOEhGRG10dFJURUktcTJOVGlUQ3hOU2hIYkstdVhSOG5sZWdkS2x6MVRpel9sTXBEa0Ribk80ekQwYjR2eGpzdHNaOFU2aFZyNDU5b3pSYzlVZE9DREp0V3dIenVXaHA40gHAAUFVX3lxTFBGLV9DZ1d6YmJqbDNmcm9HWXZzbW5uVFpjWThBcGUzN2NDbUxmMWJWMUdMWFpOVmZUaUFPTnBMUEhiVlR3aWlzcVhscHN6TzRNa3lqbFR1MGc1bjQxa3Q3eUdKVFJERGxFQ2FoUEVEWmFtdlNiOUs3VHhtWmpUcHo3RVNjNDFheFpFY0h6amxQNWM1Sl82ZlBURXl2c0JsZzVuNVZ0Z0dzM0Y0UkpOT2VUWVdMbGNjbTB2eDUwTVRJUA?oc=5",
+            "source": "TechGig",
+            "blurb": "Coram AI raised $66 million to develop security software protecting enterprises.",
+            "published": "2026-12-07T00:50:34+00:00"
           },
           {
-            "title": "Funding Wrap: Astrobase, Ripik.ai, NeuralGarage raise fresh capital",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPc1Y4OXQxVGFHak5JZU1oY21weHRtRkVOSkJiWXFDQVBnZ2ZLdlJlMm1mMUtZbG5lWFU0d01sUl9WTFBJaXBmWVI3RmRYaFNvcnZXSEhYdG5sTjFkWEU5djdVVUhXM3BnTWtTdGNubEN2YjFOOXRiQXUtUl81WE5zTVhnYWpLYlpCYXdQOEZhQjhQZWZEckZoOTZhN29NRmhpRTg1aTRxNHMxMEc3aUNJSHoyNUZKc0NQTDlXTlljVVdOY1c2Tm5PM3BRY1p6OG1Uenl30gHYAUFVX3lxTE9JSEEwMEtfbHFyZjMyc1B1OHZsNFVWaHp4dk5HTTJMLTNJdVpoYVVOeFBIMnFQbUNrZWJKVGFpV00tOWZIZGUwRm52bGFRZ3RGeWx0Q3Q0R2RVU0lYSXhsVzhGZWc0V2NjM0lKczlCN1lvUzAtRWI3M0Yzb3JycUN4YkNzbjVVd093bHB4aW9obEdtSVU5Rm5vSmhickotTGNla3ZaVGw0VDVCUUhoQmtmQ0xBbFl5MjdYN2g1UElydlFqNzVGTWxwUUdVQklXSXhQZ1VIV2dYRg?oc=5",
-            "source": "ET Entrepreneur",
-            "blurb": "Astrobase, Ripik.ai and NeuralGarage each secured new capital, fueling growth.",
-            "published": "2026-12-05T08:15:20+00:00"
+            "title": "MENA Startup Funding This Week: Ziina Raises $52 Million, Trella $22 Million",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zbGFjT18wX18zNkJfdWpzYmw3Uld1QURoT1ZIaG9nX0FBZmFSaWJMWjNJams2OW1mWld5ZXJ2akpXUFpnUTItS3d6RnczMWc2eF9pTmpGWTdFRU00b0k1LTF2ME1kS1NZejhKSGhZZHNaRXZoQTVQbw?oc=5",
+            "source": "Digital Boom",
+            "blurb": "Ziina secured $52 million, boosting its fintech platform for MENA users.",
+            "published": "2026-12-06T06:57:29+00:00"
           }
         ]
       }
