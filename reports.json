@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:30:50+05:30",
+  "generated_at": "2026-12-07T07:00:09+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,30 +66,44 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-06T07:00:06+05:30",
-        "headline": "Critical flaws in PingIDM, Azure API Management and Veeam are being actively exploited",
-        "summary": "CISA flags critical, actively exploited bugs in PingIDM and Azure API Management; Veeam and OpenEMR also face active attacks. Users should patch immediately and monitor accounts.",
+        "created_at": "2026-12-07T07:00:07+05:30",
+        "headline": "Recent data breaches hit insurers, finance and health firms, prompting phishing alerts",
+        "summary": "Liberty Mutual, Principal Financial and Monash IVF reported breaches; watch for suspicious emails and monitor accounts.",
         "items": [
           {
-            "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
-            "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
-            "source": "The Hacker News",
-            "blurb": "Critical, actively exploited flaws in PingIDM and Azure API Management; patch immediately.",
-            "published": "2026-12-05T05:51:09+00:00"
-          },
-          {
-            "title": "Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-            "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
-            "source": "The Hacker News",
-            "blurb": "Hackers exploit 10 Veeam and OpenEMR vulnerabilities – active attacks; update to patched version.",
-            "published": "2026-12-05T11:04:59+00:00"
-          },
-          {
-            "title": "Mixpanel discloses new security breach impacting customers",
-            "url": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+            "title": "Liberty Mutual investigates data breach after hackers email customers",
+            "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
             "source": "BleepingComputer",
-            "blurb": "Mixpanel breach via third‑party software vulnerability; monitor accounts for suspicious activity.",
-            "published": "2026-12-05T20:33:30+00:00"
+            "blurb": "Liberty Mutual breach; attackers emailed customers claiming stolen data—be wary of phishing emails.",
+            "published": "2026-12-06T21:01:30+00:00"
+          },
+          {
+            "title": "Principal Financial Group hit by cyberattack, takes systems offline",
+            "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+            "source": "BleepingComputer",
+            "blurb": "Principal Financial Group cyberattack forced system shutdown—monitor your accounts for unauthorized activity.",
+            "published": "2026-12-06T18:36:49+00:00"
+          },
+          {
+            "title": "Monash IVF data breach exposes fertility, patient data",
+            "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+            "source": "BleepingComputer",
+            "blurb": "Monash IVF network breach exposed patient fertility records—watch for identity theft signs.",
+            "published": "2026-12-06T15:13:25+00:00"
+          },
+          {
+            "title": "FBI urges automated defenses against AI-powered cyberattacks",
+            "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+            "source": "BleepingComputer",
+            "blurb": "FBI warns AI-driven attacks are accelerating; consider automating your incident response.",
+            "published": "2026-12-06T17:23:14+00:00"
+          },
+          {
+            "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
+            "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+            "source": "BleepingComputer",
+            "blurb": "ArtexPot honeypot can exploit ARTEX AI flaws to counter attackers—use with caution.",
+            "published": "2026-12-06T21:27:55+00:00"
           }
         ]
       }
