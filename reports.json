@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:30:05+05:30",
+  "generated_at": "2026-12-07T07:45:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -195,16 +195,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-06T07:45:02+05:30",
-        "headline": "SpecWAM speeds up video action models using cheap draft decoding",
-        "summary": "World action models are slow because each action chunk needs many denoising steps. The authors use speculative decoding, letting a fast draft suggest chunks and then correcting them, achieving real‑time performance in…",
+        "created_at": "2026-12-07T07:45:05+05:30",
+        "headline": "New AI methods boost model reliability, adaptability, and real‑world usefulness",
+        "summary": "Researchers introduce techniques to keep language models up‑to‑date, rank disease genes without training data, adapt agents to changing environments, and model brain circuits more realistically, while highlighting…",
         "items": [
           {
-            "title": "SpecWAM: Unlocking Real-Time World Action Models in One GPU-Hour with Draft-and-Correct Decoding",
-            "url": "https://huggingface.co/papers/2612.05210",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Speculative decoding cuts inference time by using a cheap draft then correcting it",
-            "published": "2026-12-02T19:00:00+00:00"
+            "title": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
+            "url": "https://arxiv.org/abs/2612.06917v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Stage‑specific refinement reduces LLM rollback when prompts mention outdated facts, authors report.",
+            "published": "2026-12-04T05:59:09+00:00"
+          },
+          {
+            "title": "NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization",
+            "url": "https://arxiv.org/abs/2612.06905v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Cross‑attention model ranks disease‑gene links zero‑shot, authors claim improved prioritization.",
+            "published": "2026-12-04T05:42:17+00:00"
+          },
+          {
+            "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+            "url": "https://arxiv.org/abs/2612.06903v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Test‑time paired action attribution helps world‑model agents adapt to changed dynamics, authors show.",
+            "published": "2026-12-04T05:41:43+00:00"
+          },
+          {
+            "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
+            "url": "https://arxiv.org/abs/2612.06896v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "NeuroLoom uses spiking networks to simulate cortical microcircuits, authors demonstrate realistic behavior.",
+            "published": "2026-12-04T05:33:03+00:00"
+          },
+          {
+            "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+            "url": "https://arxiv.org/abs/2612.06911v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Harness Sensitivity Audit reveals agent benchmark scores shift with harness design choices.",
+            "published": "2026-12-04T05:54:21+00:00"
+          },
+          {
+            "title": "Revisiting the Dimension Dependence of Zeroth-Order Optimization under Hessian Trace-Norm Conditions",
+            "url": "https://arxiv.org/abs/2612.06907v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "New analysis gives tighter zeroth‑order optimization bounds under Hessian trace‑norm conditions.",
+            "published": "2026-12-04T05:43:48+00:00"
           }
         ]
       }
