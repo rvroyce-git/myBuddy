@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T09:45:07+05:30",
+  "generated_at": "2026-12-07T06:30:50+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,37 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-06T06:30:48+05:30",
-        "headline": "OpenAI and Anthropic flag cryptography flaws, urge faster post‑quantum adoption",
-        "summary": "OpenAI and Anthropic say they found weaknesses in current online cryptography but see no immediate danger, and they support quicker rollout of NIST’s post‑quantum standards. Brazil also bills Google over fake AI…",
+        "created_at": "2026-12-07T06:30:45+05:30",
+        "headline": "AI moves from research to markets, prompting funding, pricing shifts and security concerns",
+        "summary": "Governments and companies are scaling AI with new funds, pricing models, and market focus, while security and regulatory worries rise.",
         "items": [
           {
-            "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-            "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-            "source": "OpenAI News",
-            "blurb": "OpenAI and Anthropic spot cryptography weaknesses, urging faster NIST post‑quantum standard adoption.",
-            "published": "2026-12-05T09:00:00+00:00"
+            "title": "Exclusive: HCLTech plans to set up $500 million fund for AI, deeptech startups: sources",
+            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVXc0bHNvclk1eXNUUTIyalZ4Tm1CRjZON0xqQWpWOENoQUEybVhQNUdZMTBOQURxaEpEUzMzamZXOFBUMDVPaS1RWEUxeU81SDBqUDJNSW9MQkd1Ykttd3VJb2ZRbktXMTh0Q0FtRl9XYXhuZHlOQm8teFViRW8yajVkZXdkSnFBTk5CaEF6MzF4RS1FUE92Y0pMNjFEUWxJSmN4ZWRaX2hXX0twbU5RSThpbEdFeGtTOV84QWY0aXJZMnJSVi1oMUNVV2NRSGQycTlSdHg5TXYwdFdWcVNKUThUMlNiSVJoU0FVRWtlN2ZJY0dpOFNOQnZB0gH_AUFVX3lxTE9BMkM2LWM2ekF6di05cml6NG8wUDFBU0dNR0taMUNYMTc4WkJyMVVrMGxCOGszTjBNRGlOWnd4eThoT3JHT0NzTU1URFZVTldLRzRzV09UT3F4T3p1bzFkZnZ2Zk4yT3A5bTFSei1OemlySGl6UkxLdFFnaGhHSm11MmJoTkNKUGdSblNpVWo2eFdTM2tlamFxRzI3czhBd0V0WG16VTRYOHE0d0lLTzI5LThUTnNidElGX1FFQlJiRTc5SkFaWF9FQ3B4OXdCbzhNNjZrdlRCaWZrNWJ6dFNtOVJCVXRSdnM0Wk1OVVBsZDlxRkRKQWd3eWdudkw2Zw?oc=5",
+            "source": "The Economic Times",
+            "blurb": "HCLTech launches $500 million fund to back AI and deep‑tech startups, boosting Indian ecosystem.",
+            "published": "2026-12-07T00:30:00+00:00"
           },
           {
-            "title": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
-            "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-            "source": "Hacker News",
-            "blurb": "Brazil charges Google for hosting fake AI doctor videos on YouTube.",
-            "published": "2026-12-05T21:20:56+00:00"
+            "title": "AWS moves beyond per-employee licences to agent-based AI pricing",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmp2Ymk3ekVCVXloWl83NFBFWXhQOEVnTGdoSnMzdHZ3SGJRaGxBZ0JUQVZhbXNGMXdFbm1vYUVlbllqTGdDZ0xJZG42WXF0emVYbUFDUHBrSzA3dkVpT2J1eWtkNDg0OVV2NnpLcXVTeXJSM0VPR1VxZm9JWkxWMzZDMmMzZGVvOGZBUkt4Mnp1eEw0eTVkaEFVelJLcWYtSXJ2M2FWcTZscFNndEtCdnZJZV9jcEJDZUtRanF6d1plRUp0dXZJZmNfX3JpZ3FxNndEd3BsZm9HOElZR3otbg?oc=5",
+            "source": "The Economic Times",
+            "blurb": "AWS shifts to agent‑based AI pricing, moving beyond per‑employee licences for flexible cost management.",
+            "published": "2026-12-07T00:30:00+00:00"
           },
           {
-            "title": "AI models used to plan 'viable' attack plots in test despite safeguards: Government report",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQV1dzbEhtaGlHZDNvM2JNdUo2OVpiZHp5SThpZE05R2hZakhRcWl5VWtKQUNnR1lhNDNVbmhia3RKcHkyTE1VVmN6Z0ZfN01Rb3dCODdIcTR0SlhfdzdiYVJCX2w1RUJPbkxlajU0WWRvbjdiVExrSUQ4X3V3cWhrd0ZSTER5bW9uRXdURFBhVXRNeklaNmZnZ20tdW54Zmd5cXFhZ3BZM2RGZ0k0bnI4bG5XaXFuNFRHbFg5VFc0NnVNeWVjNmNBZw?oc=5",
-            "source": "Genocide Watch",
-            "blurb": "Government report finds AI models can draft viable attack plans despite safeguards.",
-            "published": "2026-12-05T20:54:51+00:00"
+            "title": "India’s AI funding moves from models to markets",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUt3S1c1VWZwZ1lfMnUtN2VDeHl0d0pRaEZzX0lfVTczOE1PbHVVMDlWa3ctM25nVUhCc2Vld3YyalBIWWY4OXktRlRXQ2VKTElSTnNhTTMyVm9jeWFwc0x6MXp6Mm9sM1NXUkhYeXhKOExtdHl5dENVcV83alZzV2pRQmdOaVZjdGQzVGo2M0cyY3FEUXMwbE9ad2RNUEZLbGxrc1JWa20tUdIBsAFBVV95cUxOS1l1V1JDckIteXctLV94RmdBRXY1dHJ1RHBUUm9yWFp3dHdlT01OOTNPSjIybEF5UUtxSVVOQ1lmN1lXNTBTbjlobGZVVHNKbDk4VlFsM2Z0UGVPMDE5clVyVFUtRjU0ZEpHSzFoS2t3dzFXZ09fS2p4NXN3aTdvY1BpUUstb3ZObnJVUDFDOXZldUlvY216dkZJOHdQX0d0alZ6MGIwbFB3UG9TYTd0SA?oc=5",
+            "source": "The Financial Express",
+            "blurb": "India’s AI investment focus moves from building models to commercial market applications.",
+            "published": "2026-12-07T00:48:54+00:00"
           },
           {
-            "title": "My open letter to Congress about AI | Bill Gates",
-            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yeC03dlBIN0h3YlNuWEFKc2REVlBrNUlpVkVFcEN1bVZrQVpkanlyaHdRUTZaYWlFMUxwVzhxNGUxZ1lLVHlQNFc3ZXd4Uk9VemJGZlJySkl3dVhBRHJuQS1NWQ?oc=5",
-            "source": "Gates Notes",
-            "blurb": "Bill Gates urges Congress to act on AI risks in open letter.",
-            "published": "2026-12-05T20:20:46+00:00"
+            "title": "MI6 chief warns artificial intelligence could accelerate weapon development and cyber attacks",
+            "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSEpZb3p6ZG1GWlo4NWgxdWFRcGhyV0dsT0RfUDcteTdvbmVOWTBxejYwT1VKRkdVcENmNUNHeHpNRnRNR0RyZkNJM2xBYTVLX2duSDFtVUVXa3hUelp2SnItS19uWTJFNW9CeUxFWXR6Szl1RmVBSzVSeWJ6bGVhRDMtRTVWeDdQTm5vbTEtZDRsMUpMOHBnZzNKdTdwVG1qNnhEanNXRnpmOGowRktlQnZIakx2aGJ3YWZlYVNYX1dQMXZGREltVl8zQzVRNVpaNW55c1MxZmpwcDlQYVJTTnRZYVVsaGNUMVI1VWppaGlidk5WOWY3dHNNZ1gxd21GZ2lSbEZCcFVwN0UwS3dRb0gzV0Rxdm8tdTQ40gHkAUFVX3lxTE91Y1dLdjJtcldCVURUbjdvOWZCRGNlZEJzT0xKVndQOVVYU2dsMEJlakl2c2lFeUJTLVNOc3JVeUFHd1FVVW1lUTZFRHVrd01kSnJobHN3eUNwUWFEemlwTkMwSWNHWXZCbVBIdmttVnZ4UHdUdFZSR3VjVDllRVdZUmVtbmlJdkFoQ293eGRxRGh4OFpNQy1lMklWQldTZzRGcm9rUl9UbUpQejFXWHdkUGpqUTl5dTE0RWtDem83bjlDN1RJUHluTlI4Y1pTbEhpbXlMSDRoRFo0N0VwdTVlWDZIVA?oc=5",
+            "source": "TechGig",
+            "blurb": "MI6 chief warns AI could speed weapon development and cyber‑attacks, raising security alarms.",
+            "published": "2026-12-07T00:50:35+00:00"
+          },
+          {
+            "title": "AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdGZXUXAwWl9WRF9hUVJ0c05UUWZ6VktSUFhQYm5vcWZJMHNjOUZfRXJWQ1ZTOVZZTERWUjdHck1BdGp1TXlmZkpfa3M1MWVfaHJpXzRqN0RUTFhFM3FyMUpsTGx5cWhmcFpaLTJFekJkcnQ3ODM1bFVLdXJ6LUtHNFYwSjZBdUFnN19lQkJnV0o2ZjU1X1QyOWcwdFktcVFGV19qMVlhOW9QZmJzUFExOHBMcWUxUQ?oc=5",
+            "source": "WSJ",
+            "blurb": "New forecast predicts AI will lift ad revenue 11% by 2026, exceeding expectations.",
+            "published": "2026-12-07T00:01:00+00:00"
+          },
+          {
+            "title": "OpenAI's Altman says US government to oversee cryptography",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVlJSXQtLXNYT25LbmFUWTZmYzFuSWFubHhOWXBqVnBsX0F5TUZkcGU1WUk3cHdNcFlRbkc5VzVfMXA0aks5Y0NIVnhQaWNCTHR0bjlOSUFJOWxHMTNWOWVpZzNzYmJGTG16VFhGaGR3NWI5NDZzcXE3ZE5WUHhpVi1WNXVGWFl3QUN6cWxRaWdQRjdCWGJhcWlubUpOQmozNzRFcS1icHc?oc=5",
+            "source": "France 24",
+            "blurb": "OpenAI’s Altman says US will oversee cryptography, hinting at tighter AI‑related regulation.",
+            "published": "2026-12-07T00:27:20+00:00"
           }
         ]
       }
