@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:00:06+05:30",
+  "generated_at": "2026-12-07T08:15:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -309,16 +309,30 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-06T08:15:03+05:30",
-        "headline": "AtomicChat releases 35B image-to-text model, quickly gaining popularity",
-        "summary": "The Qwen4-35B-A3B-Uncensored model converts images into text and has amassed hundreds of thousands of downloads.",
+        "created_at": "2026-12-07T08:15:04+05:30",
+        "headline": "Two new multimodal models outpace a text generator on Hugging Face trends",
+        "summary": "Qwen4-35B-FP8 and MedGemma-2-26B add image-to-text capabilities, while ISTA‑DASLab releases a 35B text generator. All are trending on Hugging Face.",
         "items": [
           {
-            "title": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-            "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+            "title": "Qwen/Qwen4-35B-A3B-FP8",
+            "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
             "source": "Hugging Face Trending",
-            "blurb": "35B image-to-text model from AtomicChat, trending with 472k downloads, enabling uncensored visual captioning",
-            "published": "2026-12-04T06:23:33+00:00"
+            "blurb": "Qwen4-35B-FP8 handles image‑to‑text, popular with 62k downloads.",
+            "published": "2026-12-03T02:46:44+00:00"
+          },
+          {
+            "title": "google/medgemma-2-26B-A4B-it",
+            "url": "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+            "source": "Hugging Face Trending",
+            "blurb": "MedGemma-2-26B adds image‑text conversion, 5.4k downloads, from Google.",
+            "published": "2026-12-01T10:30:53+00:00"
+          },
+          {
+            "title": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+            "source": "Hugging Face Trending",
+            "blurb": "ISTA‑DASLab Qwen4-35B is a text‑generation model, currently no downloads.",
+            "published": "2026-12-05T18:27:15+00:00"
           }
         ]
       }
