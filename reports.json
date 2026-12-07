@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T07:00:09+05:30",
+  "generated_at": "2026-12-07T07:30:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -138,51 +138,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-04T07:30:04+05:30",
-        "headline": "New benchmarks reveal how evaluation methods dramatically reshape AI performance rankings",
-        "summary": "Today's items show that the way we test AI—through new benchmarks and varied evaluation methods—can dramatically alter perceived performance and safety across fields from cybersecurity to medicine.",
+        "created_at": "2026-12-07T07:30:04+05:30",
+        "headline": "RAG advances boost AI reliability across education, medicine, and privacy",
+        "summary": "Retrieval‑augmented generation combines external data with language models to improve accuracy and control. New work shows campus AI services, medical report tools, knowledge‑graph integration, multilingual tweaks…",
         "items": [
           {
-            "title": "Cisco Unveils Sec-ACE Benchmark for Cybersecurity AI",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kZmpaOVZzQTdOWnZHQXBKdkFLMDhjMUtjaWx3dlRCQTlianFhWkVmeEQzZVZvWXhiX1hLNmtWWUllRUd1NFhzMHZWN0JoTjRFWkRBRkIwRHNPc0tfNHdRT2hBYnlqaWc?oc=5",
-            "source": "www.thelec.net",
-            "blurb": "Cisco launches Sec-ACE benchmark to test cybersecurity AI performance.",
-            "published": "2026-12-04T01:20:13+00:00"
+            "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+            "url": "https://arxiv.org/abs/2612.06141v1",
+            "source": "arXiv RAG",
+            "blurb": "USC AIHub offers a campus‑hosted RAG service integrating multiple open‑source models to meet university AI demand.",
+            "published": "2026-12-03T17:39:34+00:00"
           },
           {
-            "title": "Medical AI Performance Rankings Shift by Evaluation Method",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQUdKell6Vi1EeDhJT3lmdUhaNE8xbTVDOW5Yemxva1lPYXNmZS1BMXF0TzYtVF9XQW9lQTMxWnlPZURURkdGYzh0dmZMV2hzVkZmbUhmc090Vl9PNVlFelk5dEp6Xy1oU2cwSTB0WUtpTk03RnlsV1lRVEI2QllLX3p4YXVQbUw0ZlYyRjlhSy10YUhwakw0VS1Ib0FDQTNCX2liQXJB?oc=5",
-            "source": "Telehealth.org",
-            "blurb": "Medical AI rankings change when different evaluation methods are used.",
-            "published": "2026-12-03T19:05:00+00:00"
+            "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+            "url": "https://arxiv.org/abs/2612.05509v1",
+            "source": "arXiv RAG",
+            "blurb": "PharmkGPT adds a biomedical knowledge graph to RAG, aiming for reliable answers on Alzheimer’s and delirium.",
+            "published": "2026-12-03T11:30:53+00:00"
           },
           {
-            "title": "Scale and CSIS release nuclear-policy AI benchmark, warning against single-run tests",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd1JBcnBZcjdYOTY4M055V1hZbnRvbUZORXU4UDV6WkltSFpiVU9aQlRqdmduSk5vRTNXa0RXaGlRTl9ud2dmQ0NqRUtpVlZXNWlZRnRoQS1qMDNMZm9ucXlTMjZKTnF2eUFiT0lCQnNMWFEtWDdKOUhXMU1TcVNYZk01cVZaUGFTQlRMT1hnVzdMbF9DTUZ2ZjlyeGIzUWk5VGZCVEJkRUotMnRmdXVVbVFjOFhlMlV5?oc=5",
-            "source": "Superpower Daily",
-            "blurb": "Scale and CSIS issue nuclear-policy AI benchmark, warning against single-run tests.",
-            "published": "2026-12-03T17:59:17+00:00"
+            "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+            "url": "https://arxiv.org/abs/2612.05414v1",
+            "source": "arXiv RAG",
+            "blurb": "Ontology‑RAG builds zero‑LLM index ontologies for multi‑hop reasoning, reducing retrieval cost while keeping accuracy.",
+            "published": "2026-12-03T10:18:10+00:00"
           },
           {
-            "title": "Grounded Policy Learning for Computer Use Agents",
-            "url": "https://arxiv.org/abs/2612.04357v1",
-            "source": "arXiv evaluation",
-            "blurb": "Grounded Policy Learning aims to keep computer-use agents' actions tied to screenshots.",
-            "published": "2026-12-02T18:59:45+00:00"
+            "title": "Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation",
+            "url": "https://arxiv.org/abs/2612.05132v1",
+            "source": "arXiv RAG",
+            "blurb": "A training‑free method injects translation‑instruction tokens to improve Indonesian embeddings for RAG without costly…",
+            "published": "2026-12-03T07:15:18+00:00"
           },
           {
-            "title": "SpatialDarwin: Harness Evolution for Spatial Reasoning",
-            "url": "https://arxiv.org/abs/2612.04338v1",
-            "source": "arXiv evaluation",
-            "blurb": "SpatialDarwin adds hand‑designed steps to improve spatial reasoning in vision‑language models.",
-            "published": "2026-12-02T18:55:16+00:00"
+            "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
+            "url": "https://arxiv.org/abs/2612.04567v1",
+            "source": "arXiv RAG",
+            "blurb": "SPRINT introduces private vector search with indexed neighbor trees, protecting query data in RAG pipelines.",
+            "published": "2026-12-02T19:48:18+00:00"
           },
           {
-            "title": "Multi Surface Attack: An Agent Is Only as Safe as Its Weakest Surface",
-            "url": "https://arxiv.org/abs/2612.04309v1",
-            "source": "arXiv evaluation",
-            "blurb": "Multi Surface Attack shows LLM agents have many vulnerable points beyond single prompts.",
-            "published": "2026-12-02T18:40:59+00:00"
+            "title": "CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation",
+            "url": "https://arxiv.org/abs/2612.05878v1",
+            "source": "arXiv RAG",
+            "blurb": "CARE uses clinically aligned retrieval to generate radiology reports, reducing factual errors and repetitive text.",
+            "published": "2026-12-03T15:10:44+00:00"
           }
         ]
       }
