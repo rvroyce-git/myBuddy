@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:30:47+05:30",
+  "generated_at": "2026-12-08T07:00:08+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,44 +66,44 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-07T07:00:07+05:30",
-        "headline": "Recent data breaches hit insurers, finance and health firms, prompting phishing alerts",
-        "summary": "Liberty Mutual, Principal Financial and Monash IVF reported breaches; watch for suspicious emails and monitor accounts.",
+        "created_at": "2026-12-08T07:00:06+05:30",
+        "headline": "Critical flaws hit Exchange, TeamViewer, NVIDIA drivers and fake Windows apps",
+        "summary": "Active exploits target Microsoft Exchange, TeamViewer, NVIDIA GPU drivers, and malicious Windows app repos; update software and verify downloads.",
         "items": [
           {
-            "title": "Liberty Mutual investigates data breach after hackers email customers",
-            "url": "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
-            "source": "BleepingComputer",
-            "blurb": "Liberty Mutual breach; attackers emailed customers claiming stolen data—be wary of phishing emails.",
-            "published": "2026-12-06T21:01:30+00:00"
+            "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+            "source": "CISA Advisories",
+            "blurb": "Microsoft Exchange Server CVE‑2026‑145693 XSS actively exploited; apply Microsoft’s patch now.",
+            "published": "2026-12-07T12:00:00+00:00"
           },
           {
-            "title": "Principal Financial Group hit by cyberattack, takes systems offline",
-            "url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
-            "source": "BleepingComputer",
-            "blurb": "Principal Financial Group cyberattack forced system shutdown—monitor your accounts for unauthorized activity.",
-            "published": "2026-12-06T18:36:49+00:00"
+            "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+            "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+            "source": "The Hacker News",
+            "blurb": "TeamViewer CVE‑2026‑125690 remote‑code execution flaw; install latest update immediately.",
+            "published": "2026-12-07T12:56:26+00:00"
           },
           {
-            "title": "Monash IVF data breach exposes fertility, patient data",
-            "url": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+            "title": "Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
             "source": "BleepingComputer",
-            "blurb": "Monash IVF network breach exposed patient fertility records—watch for identity theft signs.",
-            "published": "2026-12-06T15:13:25+00:00"
+            "blurb": "NVIDIA GPU driver flaws used in NHN Cloud breach; update drivers to latest version.",
+            "published": "2026-12-07T22:15:18+00:00"
           },
           {
-            "title": "FBI urges automated defenses against AI-powered cyberattacks",
-            "url": "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+            "title": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
             "source": "BleepingComputer",
-            "blurb": "FBI warns AI-driven attacks are accelerating; consider automating your incident response.",
-            "published": "2026-12-06T17:23:14+00:00"
+            "blurb": "Fake Windows app repos on GitHub spread infostealers; download only from trusted sources.",
+            "published": "2026-12-07T22:32:02+00:00"
           },
           {
-            "title": "ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers",
-            "url": "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-            "source": "BleepingComputer",
-            "blurb": "ArtexPot honeypot can exploit ARTEX AI flaws to counter attackers—use with caution.",
-            "published": "2026-12-06T21:27:55+00:00"
+            "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+            "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+            "source": "The Hacker News",
+            "blurb": "Apereo CAS servers compromised, 9,000 MFA secrets stolen; reset MFA credentials.",
+            "published": "2026-12-07T17:50:04+00:00"
           }
         ]
       }
