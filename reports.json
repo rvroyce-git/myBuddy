@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:00:01+05:30",
+  "generated_at": "2026-12-08T06:30:47+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-07T06:30:45+05:30",
-        "headline": "AI moves from research to markets, prompting funding, pricing shifts and security concerns",
-        "summary": "Governments and companies are scaling AI with new funds, pricing models, and market focus, while security and regulatory worries rise.",
+        "created_at": "2026-12-08T06:30:46+05:30",
+        "headline": "Japan sets AI policy, banks embed cards in agents, and Google launches evaluation program",
+        "summary": "Japan will draft AI reform principles, JPMorgan Chase is looking to embed its cards in AI agents, and Google/Kaggle start an AI Evaluation Intensive; Netwrix adds security for AI agents.",
         "items": [
           {
-            "title": "Exclusive: HCLTech plans to set up $500 million fund for AI, deeptech startups: sources",
-            "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVXc0bHNvclk1eXNUUTIyalZ4Tm1CRjZON0xqQWpWOENoQUEybVhQNUdZMTBOQURxaEpEUzMzamZXOFBUMDVPaS1RWEUxeU81SDBqUDJNSW9MQkd1Ykttd3VJb2ZRbktXMTh0Q0FtRl9XYXhuZHlOQm8teFViRW8yajVkZXdkSnFBTk5CaEF6MzF4RS1FUE92Y0pMNjFEUWxJSmN4ZWRaX2hXX0twbU5RSThpbEdFeGtTOV84QWY0aXJZMnJSVi1oMUNVV2NRSGQycTlSdHg5TXYwdFdWcVNKUThUMlNiSVJoU0FVRWtlN2ZJY0dpOFNOQnZB0gH_AUFVX3lxTE9BMkM2LWM2ekF6di05cml6NG8wUDFBU0dNR0taMUNYMTc4WkJyMVVrMGxCOGszTjBNRGlOWnd4eThoT3JHT0NzTU1URFZVTldLRzRzV09UT3F4T3p1bzFkZnZ2Zk4yT3A5bTFSei1OemlySGl6UkxLdFFnaGhHSm11MmJoTkNKUGdSblNpVWo2eFdTM2tlamFxRzI3czhBd0V0WG16VTRYOHE0d0lLTzI5LThUTnNidElGX1FFQlJiRTc5SkFaWF9FQ3B4OXdCbzhNNjZrdlRCaWZrNWJ6dFNtOVJCVXRSdnM0Wk1OVVBsZDlxRkRKQWd3eWdudkw2Zw?oc=5",
-            "source": "The Economic Times",
-            "blurb": "HCLTech launches $500 million fund to back AI and deep‑tech startups, boosting Indian ecosystem.",
-            "published": "2026-12-07T00:30:00+00:00"
+            "title": "Japan Govt to Draw Up AI, Digital Reform Principles",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvZUozTEFHdXdsZm1mMmpfbjhISldteXpBQjQ1eU9tdFlpbkhxcjVSdTYtUzg1OEpTVlFxX1pLdVEyd3loOFJVbjMwZ3FFY0cwdU52QQ?oc=5",
+            "source": "Nippon.com",
+            "blurb": "Japan will draft AI and digital reform principles, guiding national AI use.",
+            "published": "2026-12-08T00:23:19+00:00"
           },
           {
-            "title": "AWS moves beyond per-employee licences to agent-based AI pricing",
-            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcmp2Ymk3ekVCVXloWl83NFBFWXhQOEVnTGdoSnMzdHZ3SGJRaGxBZ0JUQVZhbXNGMXdFbm1vYUVlbllqTGdDZ0xJZG42WXF0emVYbUFDUHBrSzA3dkVpT2J1eWtkNDg0OVV2NnpLcXVTeXJSM0VPR1VxZm9JWkxWMzZDMmMzZGVvOGZBUkt4Mnp1eEw0eTVkaEFVelJLcWYtSXJ2M2FWcTZscFNndEtCdnZJZV9jcEJDZUtRanF6d1plRUp0dXZJZmNfX3JpZ3FxNndEd3BsZm9HOElZR3otbg?oc=5",
-            "source": "The Economic Times",
-            "blurb": "AWS shifts to agent‑based AI pricing, moving beyond per‑employee licences for flexible cost management.",
-            "published": "2026-12-07T00:30:00+00:00"
+            "title": "JPMorganChase Talks With Tech Firms to Embed Chase Cards in AI Agents",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmlnS214enFJSDFFd3VKWmhSTV9HZTRhTmdZX252ck84a3J5OFVUbE5mb0pFOWhaOHAycmF0SWZJNXJVUG81MDNwVEEyUU5DTTluYlMtd25wTk5KRTdfNzZiVlp2N0FEc0ZKMTdPWWdMVFdHcEc0YnJYLVd1YUpnRGlDYllGb25xMjdGVFNFUVpydWVZb29SYWdaclJNZEs4eldJcHV6cHZVcm5TSVJaczVISW1BejMybWs0Tk5lb0ZaQVE1aWc?oc=5",
+            "source": "PYMNTS.com",
+            "blurb": "JPMorgan Chase talks with tech firms to embed its cards into AI agents.",
+            "published": "2026-12-08T00:00:00+00:00"
           },
           {
-            "title": "India’s AI funding moves from models to markets",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPRUt3S1c1VWZwZ1lfMnUtN2VDeHl0d0pRaEZzX0lfVTczOE1PbHVVMDlWa3ctM25nVUhCc2Vld3YyalBIWWY4OXktRlRXQ2VKTElSTnNhTTMyVm9jeWFwc0x6MXp6Mm9sM1NXUkhYeXhKOExtdHl5dENVcV83alZzV2pRQmdOaVZjdGQzVGo2M0cyY3FEUXMwbE9ad2RNUEZLbGxrc1JWa20tUdIBsAFBVV95cUxOS1l1V1JDckIteXctLV94RmdBRXY1dHJ1RHBUUm9yWFp3dHdlT01OOTNPSjIybEF5UUtxSVVOQ1lmN1lXNTBTbjlobGZVVHNKbDk4VlFsM2Z0UGVPMDE5clVyVFUtRjU0ZEpHSzFoS2t3dzFXZ09fS2p4NXN3aTdvY1BpUUstb3ZObnJVUDFDOXZldUlvY216dkZJOHdQX0d0alZ6MGIwbFB3UG9TYTd0SA?oc=5",
-            "source": "The Financial Express",
-            "blurb": "India’s AI investment focus moves from building models to commercial market applications.",
-            "published": "2026-12-07T00:48:54+00:00"
+            "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+            "source": "Google AI Blog",
+            "blurb": "Google and Kaggle launch an AI Evaluation Intensive to benchmark models.",
+            "published": "2026-12-07T18:00:00+00:00"
           },
           {
-            "title": "MI6 chief warns artificial intelligence could accelerate weapon development and cyber attacks",
-            "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQSEpZb3p6ZG1GWlo4NWgxdWFRcGhyV0dsT0RfUDcteTdvbmVOWTBxejYwT1VKRkdVcENmNUNHeHpNRnRNR0RyZkNJM2xBYTVLX2duSDFtVUVXa3hUelp2SnItS19uWTJFNW9CeUxFWXR6Szl1RmVBSzVSeWJ6bGVhRDMtRTVWeDdQTm5vbTEtZDRsMUpMOHBnZzNKdTdwVG1qNnhEanNXRnpmOGowRktlQnZIakx2aGJ3YWZlYVNYX1dQMXZGREltVl8zQzVRNVpaNW55c1MxZmpwcDlQYVJTTnRZYVVsaGNUMVI1VWppaGlidk5WOWY3dHNNZ1gxd21GZ2lSbEZCcFVwN0UwS3dRb0gzV0Rxdm8tdTQ40gHkAUFVX3lxTE91Y1dLdjJtcldCVURUbjdvOWZCRGNlZEJzT0xKVndQOVVYU2dsMEJlakl2c2lFeUJTLVNOc3JVeUFHd1FVVW1lUTZFRHVrd01kSnJobHN3eUNwUWFEemlwTkMwSWNHWXZCbVBIdmttVnZ4UHdUdFZSR3VjVDllRVdZUmVtbmlJdkFoQ293eGRxRGh4OFpNQy1lMklWQldTZzRGcm9rUl9UbUpQejFXWHdkUGpqUTl5dTE0RWtDem83bjlDN1RJUHluTlI4Y1pTbEhpbXlMSDRoRFo0N0VwdTVlWDZIVA?oc=5",
-            "source": "TechGig",
-            "blurb": "MI6 chief warns AI could speed weapon development and cyber‑attacks, raising security alarms.",
-            "published": "2026-12-07T00:50:35+00:00"
+            "title": "Netwrix adds security features for artificial intelligence agents",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0FodVhyeTM2OGZIdUFRSkNwOFNnekxMdGdfaW5EY2s3eWxpZF81bVdFNE5wSWpIVXNvM1YwSmFFdmxtUGRYSkMxVmNaQmh4UUVLVTlXclZwUUxhX01MZTVWeTNYSXpFbTRHMF95bmxETWlyUm1HNjFSUlBrUldKS1N5ckNibnduRTNaYkVLcGRZV01nR3BWMThNUQ?oc=5",
+            "source": "SC Media",
+            "blurb": "Netwrix adds security features designed for artificial‑intelligence agents.",
+            "published": "2026-12-08T00:46:05+00:00"
           },
           {
-            "title": "AI Helps Spur Ad Growth to Higher-Than-Expected 11% in 2026, New Forecast Says",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdGZXUXAwWl9WRF9hUVJ0c05UUWZ6VktSUFhQYm5vcWZJMHNjOUZfRXJWQ1ZTOVZZTERWUjdHck1BdGp1TXlmZkpfa3M1MWVfaHJpXzRqN0RUTFhFM3FyMUpsTGx5cWhmcFpaLTJFekJkcnQ3ODM1bFVLdXJ6LUtHNFYwSjZBdUFnN19lQkJnV0o2ZjU1X1QyOWcwdFktcVFGV19qMVlhOW9QZmJzUFExOHBMcWUxUQ?oc=5",
-            "source": "WSJ",
-            "blurb": "New forecast predicts AI will lift ad revenue 11% by 2026, exceeding expectations.",
-            "published": "2026-12-07T00:01:00+00:00"
+            "title": "Anthropic gets a bruising ESG rating",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHpna3pqYzFJTVFETWNHR1NranBZNGd1OTRCZmI5X1ZSZDItQWo3T1Q0WnNTeThlSG9TMGZYR3VQcExTaXZmSTcxUGdJVzU5dWZkUXZzUnduTmhyX0hYY1RLM1ZvbUdFRnZ3RlNiMTBpT3R1VGVfcUY3NEJqbk1JdWVLaU1pQUlCLUdnand5T2lFVVYx?oc=5",
+            "source": "Corporate Knights",
+            "blurb": "Anthropic receives a tough ESG rating, highlighting environmental and governance concerns.",
+            "published": "2026-12-07T22:49:13+00:00"
           },
           {
-            "title": "OpenAI's Altman says US government to oversee cryptography",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVlJSXQtLXNYT25LbmFUWTZmYzFuSWFubHhOWXBqVnBsX0F5TUZkcGU1WUk3cHdNcFlRbkc5VzVfMXA0aks5Y0NIVnhQaWNCTHR0bjlOSUFJOWxHMTNWOWVpZzNzYmJGTG16VFhGaGR3NWI5NDZzcXE3ZE5WUHhpVi1WNXVGWFl3QUN6cWxRaWdQRjdCWGJhcWlubUpOQmozNzRFcS1icHc?oc=5",
-            "source": "France 24",
-            "blurb": "OpenAI’s Altman says US will oversee cryptography, hinting at tighter AI‑related regulation.",
-            "published": "2026-12-07T00:27:20+00:00"
+            "title": "Anastasis Kratsios is building guardrails for artificial intelligence",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjFxRS1BOUxiMl9yeWNzRHNORE92X2lnNS0xZEh2QzBnT3loUXd4YnZkWHRuWTljUFF3bDhEWDI1akl2N3Z4UWt1VWpfcXQ5NkxCbTFvaXltcVhQd1pDVXRocjczZTZYWXZOdUExRWY1MFA1WGNYNFllR1U5bG5yRmc5M1VLSnNOTDZIQ05XNW91VnpuQmVEaV8wVQ?oc=5",
+            "source": "McMaster News",
+            "blurb": "Anastasis Kratsios works on building guardrails to keep AI systems safe.",
+            "published": "2026-12-07T22:44:32+00:00"
           }
         ]
       }
