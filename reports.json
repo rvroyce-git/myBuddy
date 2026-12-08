@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:45:07+05:30",
+  "generated_at": "2026-12-08T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -252,51 +252,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-07T08:00:05+05:30",
-        "headline": "New AI tools and funding boost startup ecosystem this week",
-        "summary": "Spyfolio launches competitor‑analysis SaaS, while Rex, PandaProbe and Qwen4‑35B‑A3B debut new developer and agent tools. Meanwhile Coram AI, Ziina and Trella secure major funding.",
+        "created_at": "2026-12-08T08:00:04+05:30",
+        "headline": "AI startups secure big funding while new tools reshape video, coding, and knowledge work",
+        "summary": "Viktor raised $100 M, valuing it at $2 B, and a missile startup hit a $4 B valuation. Meanwhile, Centaur Video, Ante, HippO and Tuner launch AI‑powered products.",
         "items": [
           {
-            "title": "Spyfolio",
-            "url": "https://www.producthunt.com/products/spyfolio",
+            "title": "AI employee startup Viktor bags $100M in fresh funding",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjRkMHBldWpHYTF6eVF6T05uamozNkV3Q1JNU0FuWC1VenlaUWZkVmE2SWxsMS0yWDUwM1U3d3U5NDVLODFrM0RlclJ4ckZhdWxSYTFmMzc4SW1uTzhWQjBVa0otMUV6a3E5bFBIakdwaGVSVk9vOWQ2VUVaZW5UUUJPandXSU9RdmVLbmlyMWZiLUw1?oc=5",
+            "source": "SiliconANGLE",
+            "blurb": "Viktor secured $100 M Series B, valuing the AI employee platform at $2 B.",
+            "published": "2026-12-07T23:15:00+00:00"
+          },
+          {
+            "title": "Missile startup with Grand Prairie plant hits $4 billion valuation with latest funding round",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVE9sXzBUVGZiaG1tajdwamJHa2l5UzgzSnZRMGlEWjE2NlR0S3RzZTkyY3I3N1hmY0Y5OUI5WEdRdkdBRHJaNm1uMDNydHZ3MTlURmVKRXZTNVZRcmRjV0RPY1FNUVp4Y0ZudWRIUE54c3JaQmVwSjJYRm1pM3pfelZMVzFaLVM1dm5CV3hoRUJPYWhfZllzSHlsN0JNUQ?oc=5",
+            "source": "The Business Journals",
+            "blurb": "Missile startup’s Grand Prairie plant funding lifts valuation to $4 B.",
+            "published": "2026-12-08T01:32:00+00:00"
+          },
+          {
+            "title": "Tuner Raises $1.5 Million in Seed Funding Round to Develop Reliability of Voice Agents",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTE9iYnE3ZnhadDh4aTlGb29kSnhVMzEzT0VFQTNNU0h3cUllZ3h3YlVMT0tNejZtMlFOQ290NmY2Rnlfa2JKWGF3QXRnS1JXSG9RQlpCeUw5TWRoNjRsLXJJUGo1TnkzY2NSRHZGVUt5YVhCNTVLejZKWjl2d0R1RjRzYkYzdVFKTE5ZZ1dHdkJuX0N4X28yd0tSNlN0UGU1X01GREJ4NE4?oc=5",
+            "source": "entARABI",
+            "blurb": "Tuner raised $1.5 M seed to improve voice‑assistant reliability.",
+            "published": "2026-12-07T15:46:55+00:00"
+          },
+          {
+            "title": "Centaur Video",
+            "url": "https://www.producthunt.com/products/centaur-video",
             "source": "Product Hunt",
-            "blurb": "Spyfolio offers SaaS competitor analysis with 48‑hour email updates for marketers.",
-            "published": "2026-12-05T21:10:38+00:00"
+            "blurb": "Centaur Video offers AI‑assisted tool for creating more human‑like videos.",
+            "published": "2026-12-07T07:55:28+00:00"
           },
           {
-            "title": "Rex by Superlogical",
-            "url": "https://www.producthunt.com/products/superlogical",
+            "title": "Ante",
+            "url": "https://www.producthunt.com/products/ante-3",
             "source": "Product Hunt",
-            "blurb": "Rex provides a modern terminal interface, speeding up developers’ command‑line workflows.",
-            "published": "2026-12-04T09:54:34+00:00"
+            "blurb": "Ante provides an AI‑era knowledge base for teams to organize information.",
+            "published": "2026-12-07T07:22:25+00:00"
           },
           {
-            "title": "PandaProbe",
-            "url": "https://www.producthunt.com/products/pandaprobe",
+            "title": "HippO",
+            "url": "https://www.producthunt.com/products/hippo-3",
             "source": "Product Hunt",
-            "blurb": "PandaProbe helps customer‑service agents reduce mistakes, improving support quality.",
-            "published": "2026-12-04T09:02:33+00:00"
-          },
-          {
-            "title": "Qwen4-35B-A3B",
-            "url": "https://www.producthunt.com/products/qwen3",
-            "source": "Product Hunt",
-            "blurb": "Qwen4‑35B‑A3B is an open‑weight AI model for local deployments, enabling private inference.",
-            "published": "2026-12-04T04:34:02+00:00"
-          },
-          {
-            "title": "Coram AI secures USD 66 million in total funding for security software",
-            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnIwZk9ZM2g4M2RsVy1hSEgzU09JRG1RajBhdW1sR2x0MC13bTJ4UlJIeGtDX2NCbmpCNjBYZDVNWkZRVTkzei0zaWJnWmdsQkt3dWZrMW1CMDE4VjVkS2RXTFZ5MFhKUWdmT3F1R2I1cjVwbEl3aUpsbkFWamIyenIwYnc5RXhmNGJMaE05MGpTcW1pdmIwOEhGRG10dFJURUktcTJOVGlUQ3hOU2hIYkstdVhSOG5sZWdkS2x6MVRpel9sTXBEa0Ribk80ekQwYjR2eGpzdHNaOFU2aFZyNDU5b3pSYzlVZE9DREp0V3dIenVXaHA40gHAAUFVX3lxTFBGLV9DZ1d6YmJqbDNmcm9HWXZzbW5uVFpjWThBcGUzN2NDbUxmMWJWMUdMWFpOVmZUaUFPTnBMUEhiVlR3aWlzcVhscHN6TzRNa3lqbFR1MGc1bjQxa3Q3eUdKVFJERGxFQ2FoUEVEWmFtdlNiOUs3VHhtWmpUcHo3RVNjNDFheFpFY0h6amxQNWM1Sl82ZlBURXl2c0JsZzVuNVZ0Z0dzM0Y0UkpOT2VUWVdMbGNjbTB2eDUwTVRJUA?oc=5",
-            "source": "TechGig",
-            "blurb": "Coram AI raised $66 million to develop security software protecting enterprises.",
-            "published": "2026-12-07T00:50:34+00:00"
-          },
-          {
-            "title": "MENA Startup Funding This Week: Ziina Raises $52 Million, Trella $22 Million",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8zbGFjT18wX18zNkJfdWpzYmw3Uld1QURoT1ZIaG9nX0FBZmFSaWJMWjNJams2OW1mWld5ZXJ2akpXUFpnUTItS3d6RnczMWc2eF9pTmpGWTdFRU00b0k1LTF2ME1kS1NZejhKSGhZZHNaRXZoQTVQbw?oc=5",
-            "source": "Digital Boom",
-            "blurb": "Ziina secured $52 million, boosting its fintech platform for MENA users.",
-            "published": "2026-12-06T06:57:29+00:00"
+            "blurb": "HippO delivers pocket‑sized AI coding agents to boost workstation productivity.",
+            "published": "2026-12-07T06:03:43+00:00"
           }
         ]
       }
