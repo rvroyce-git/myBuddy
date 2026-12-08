@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:30:09+05:30",
+  "generated_at": "2026-12-08T07:45:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -195,51 +195,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-07T07:45:05+05:30",
-        "headline": "New AI methods boost model reliability, adaptability, and real‑world usefulness",
-        "summary": "Researchers introduce techniques to keep language models up‑to‑date, rank disease genes without training data, adapt agents to changing environments, and model brain circuits more realistically, while highlighting…",
+        "created_at": "2026-12-08T07:45:06+05:30",
+        "headline": "Today's top items from Hugging Face Daily Papers, arXiv AI/CL/LG",
+        "summary": "AI summary unavailable today; here are the top items as published.",
         "items": [
           {
-            "title": "RSR-Edit: Suppressing Contextual Knowledge Rollback via Stage-Specific Refinement",
-            "url": "https://arxiv.org/abs/2612.06917v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Stage‑specific refinement reduces LLM rollback when prompts mention outdated facts, authors report.",
-            "published": "2026-12-04T05:59:09+00:00"
+            "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+            "url": "https://huggingface.co/papers/2612.07395",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not…",
+            "published": "2026-12-03T19:00:00+00:00"
           },
           {
-            "title": "NovaRank: A Cross-Attention Model for Zero-Shot Disease-Gene Prioritization",
-            "url": "https://arxiv.org/abs/2612.06905v1",
+            "title": "When FLOP-based Latency Rankings Reverse Across Accelerator Generations",
+            "url": "https://arxiv.org/abs/2612.08656v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Cross‑attention model ranks disease‑gene links zero‑shot, authors claim improved prioritization.",
-            "published": "2026-12-04T05:42:17+00:00"
+            "blurb": "FLOP counts are widely used as a hardware-independent proxy for inference cost, but execution latency depends on both…",
+            "published": "2026-12-05T07:32:52+00:00"
           },
           {
-            "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
-            "url": "https://arxiv.org/abs/2612.06903v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Test‑time paired action attribution helps world‑model agents adapt to changed dynamics, authors show.",
-            "published": "2026-12-04T05:41:43+00:00"
+            "title": "CodeV: Taming Video Generation via Agentic Coding",
+            "url": "https://huggingface.co/papers/2612.07890",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained…",
+            "published": "2026-12-03T19:00:00+00:00"
           },
           {
-            "title": "NeuroLoom: Modeling Cortical Microcircuits with Spiking Neural Networks",
-            "url": "https://arxiv.org/abs/2612.06896v1",
+            "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
+            "url": "https://arxiv.org/abs/2612.08648v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "NeuroLoom uses spiking networks to simulate cortical microcircuits, authors demonstrate realistic behavior.",
-            "published": "2026-12-04T05:33:03+00:00"
+            "blurb": "Agent harnesses typically keep a failed tool call and its error message in the conversation, assuming that the error…",
+            "published": "2026-12-05T07:27:30+00:00"
           },
           {
-            "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
-            "url": "https://arxiv.org/abs/2612.06911v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Harness Sensitivity Audit reveals agent benchmark scores shift with harness design choices.",
-            "published": "2026-12-04T05:54:21+00:00"
+            "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
+            "url": "https://huggingface.co/papers/2612.07628",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with…",
+            "published": "2026-12-03T19:00:00+00:00"
           },
           {
-            "title": "Revisiting the Dimension Dependence of Zeroth-Order Optimization under Hessian Trace-Norm Conditions",
-            "url": "https://arxiv.org/abs/2612.06907v1",
+            "title": "Ad-Hoc Teamwork from Human Demonstrations",
+            "url": "https://arxiv.org/abs/2612.08646v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "New analysis gives tighter zeroth‑order optimization bounds under Hessian trace‑norm conditions.",
-            "published": "2026-12-04T05:43:48+00:00"
+            "blurb": "Human players in cooperative games often rely on conventions: reusable patterns of play that coordinate well when used…",
+            "published": "2026-12-05T07:26:25+00:00"
           }
         ]
       }
