@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T07:00:08+05:30",
+  "generated_at": "2026-12-08T07:30:09+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -138,51 +138,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-07T07:30:04+05:30",
-        "headline": "RAG advances boost AI reliability across education, medicine, and privacy",
-        "summary": "Retrieval‑augmented generation combines external data with language models to improve accuracy and control. New work shows campus AI services, medical report tools, knowledge‑graph integration, multilingual tweaks…",
+        "created_at": "2026-12-08T07:30:07+05:30",
+        "headline": "AI agents expand into video, robotics, cloud, and finance, prompting new frameworks and safeguards",
+        "summary": "Researchers unveil unified agents for streaming video and real‑time robot control, while cloud giants and Apple push AI agents into services. Regulators warn banks to set clear limits.",
         "items": [
           {
-            "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
-            "url": "https://arxiv.org/abs/2612.06141v1",
-            "source": "arXiv RAG",
-            "blurb": "USC AIHub offers a campus‑hosted RAG service integrating multiple open‑source models to meet university AI demand.",
-            "published": "2026-12-03T17:39:34+00:00"
+            "title": "PIVOT: A Unified Agentic Framework for Streaming Long-Video Understanding",
+            "url": "https://arxiv.org/abs/2612.07981v1",
+            "source": "arXiv agents",
+            "blurb": "Unified framework lets agents answer questions on continuously streaming long videos.",
+            "published": "2026-12-04T18:59:46+00:00"
           },
           {
-            "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
-            "url": "https://arxiv.org/abs/2612.05509v1",
-            "source": "arXiv RAG",
-            "blurb": "PharmkGPT adds a biomedical knowledge graph to RAG, aiming for reliable answers on Alzheimer’s and delirium.",
-            "published": "2026-12-03T11:30:53+00:00"
+            "title": "Cléo: From Robot-Use To Robot-Dev Agents",
+            "url": "https://arxiv.org/abs/2612.07934v1",
+            "source": "arXiv agents",
+            "blurb": "Robot‑dev agents combine fast low‑level control with high‑level reasoning for real‑time tasks.",
+            "published": "2026-12-04T18:34:49+00:00"
           },
           {
-            "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
-            "url": "https://arxiv.org/abs/2612.05414v1",
-            "source": "arXiv RAG",
-            "blurb": "Ontology‑RAG builds zero‑LLM index ontologies for multi‑hop reasoning, reducing retrieval cost while keeping accuracy.",
-            "published": "2026-12-03T10:18:10+00:00"
+            "title": "Amazon Web Services pivots to AI agents amid security concerns and industry scrutiny",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeFpZT3lBWWUzNlJfQTR6Sm56cEJ6aUhsckZkUGk4NFRfdlBfSG12M05RZlVuRkMwTlotV0kyUF9RMVc5OUttS2pKWG1VcU5UYTREOHhxUGd5QnA5Mk14clRFUEl0VXNiclVDdHZDWDVQOVpMVFZCM0g2UGhDQXEyRWNVUWRiREV4Wkt2MVVhcEE4enk5VjZ5V28yNkh2TkJyR3NLWE1nVHB2VVBMU1F0aG5URGI?oc=5",
+            "source": "SC Media",
+            "blurb": "AWS shifts focus to AI agents, addressing security worries and market demand.",
+            "published": "2026-12-08T01:14:15+00:00"
           },
           {
-            "title": "Training-Free Improvement with Translation-Instruction Soft-Token Injection for Indonesian Retrieval Augmented Generation",
-            "url": "https://arxiv.org/abs/2612.05132v1",
-            "source": "arXiv RAG",
-            "blurb": "A training‑free method injects translation‑instruction tokens to improve Indonesian embeddings for RAG without costly…",
-            "published": "2026-12-03T07:15:18+00:00"
+            "title": "Apple weighs app store for AI agents as Siri expands",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPRnpkZWJVWFNJdlVnY3RLZktkMWR1YTdOQTRXZUVPemRVVkdvYXp4Q0VONldyVkxLNk9reFVOTEdvTmhoN05fWUpFMVBCZTgwTzAtNE9UaUVmd0JUdkxJVElxQVRqWEU4ZHpiODhXRFZaQzRXV1B3QWV0a1lOMDFlTTZoNA?oc=5",
+            "source": "Tech in Asia",
+            "blurb": "Apple explores an app store for third‑party AI agents as Siri grows.",
+            "published": "2026-12-08T01:35:00+00:00"
           },
           {
-            "title": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
-            "url": "https://arxiv.org/abs/2612.04567v1",
-            "source": "arXiv RAG",
-            "blurb": "SPRINT introduces private vector search with indexed neighbor trees, protecting query data in RAG pipelines.",
-            "published": "2026-12-02T19:48:18+00:00"
+            "title": "Kora Security launches with $20 million to deploy enterprise AI agents",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR0VvTEN0MHR0emJvWjZLZF95cjRJZVdaV1djYzViNXBDdWVELXpDZkR5cl93ellvT3o3bDRJNkNXeWttRDMzbG4zRi0xek5NTThQU012SFRFNGhLcm5fb1pPZ2xqMzRka0h5NGxGaHRZZzdYbERxMUplVjFLWUUteHd6Wnkzc1lneklvaW9fdEtkWGtYYjRkT0ZsVVJNU0FGRU1jcWJIbVdWQnM?oc=5",
+            "source": "SC Media",
+            "blurb": "Kora Security raises $20 M to launch enterprise AI agents for cyber protection.",
+            "published": "2026-12-08T01:20:23+00:00"
           },
           {
-            "title": "CARE: Clinically Aligned Retrieval Evidence for Consistent Radiology Report Generation",
-            "url": "https://arxiv.org/abs/2612.05878v1",
-            "source": "arXiv RAG",
-            "blurb": "CARE uses clinically aligned retrieval to generate radiology reports, reducing factual errors and repetitive text.",
-            "published": "2026-12-03T15:10:44+00:00"
+            "title": "Financial institutions need to enforce boundaries for AI agents: RBI Deputy Governor Swaminathan J",
+            "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZWVTNlpiTnVOZzVrZ0NzSE03MUNjMGVsTkprcTNPbmw2ZF9meVBFLVJqUERQOUxicURNdk1DUnRPbkkwRnM1S3J2bTVqTFNQQ0RvdHVvR2ZKUTZGVk9vRGFTUzBNLVBUOFNqdnAzUnlkRXZLZ3dXM1VORW9PTGdoMU5uSmFqelhFZ19yNEE2WEtTMzRIQTNiMHRXbmw4emdrYjV4b28tMVUyTzNIUnRHeDFUYzdkMUxkY1hkN0FXMkpJOW5MRm5kT2JuNmZmOFRQd2xGSUE3M1lHSVRLRWhobUdwZmJBeEVKZmE1ZjZFd9IB9AFBVV95cUxOTXVkS2VLWTlNaE5yUHM0VWp0MzUtb0JaWFhsajJ1OE1jYkZ0NnZDQ1E0aXRjNXFZZVlDcG1nU2thTnJESmxNRTJIZF9lbEVxdkZjRHZ6c2xYb3ZGSTZoRXVEWldieEdKNUMxc3huVUZUZ1VTZmpGaklDNEZvSnlTd3gwaWJsRDNmSE9xYkNVUTlodGZQVmg1bVUxSE8tRDRhZWlReG5rOG1KcVdMcWRmVVRFVi1uOHo4eElEWTV3OTY0RUtmVXQwWFpmajlwMTVTZFpMckk4cmJXcnh2WXZQQXRPVUJHSzdhbGhnaTNCaVpPWGRK?oc=5",
+            "source": "bfsi.economictimes.indiatimes.com",
+            "blurb": "RBI deputy warns banks to set strict boundaries on AI agent use.",
+            "published": "2026-12-08T01:48:29+00:00"
           }
         ]
       }
