@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:45:07+05:30",
+  "generated_at": "2026-12-09T06:30:48+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-08T06:30:46+05:30",
-        "headline": "Japan sets AI policy, banks embed cards in agents, and Google launches evaluation program",
-        "summary": "Japan will draft AI reform principles, JPMorgan Chase is looking to embed its cards in AI agents, and Google/Kaggle start an AI Evaluation Intensive; Netwrix adds security for AI agents.",
+        "created_at": "2026-12-09T06:30:47+05:30",
+        "headline": "Today's top items from OpenAI News, Google AI Blog, CRN Asia and more",
+        "summary": "AI summary unavailable today; here are the top items as published.",
         "items": [
           {
-            "title": "Japan Govt to Draw Up AI, Digital Reform Principles",
-            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBvZUozTEFHdXdsZm1mMmpfbjhISldteXpBQjQ1eU9tdFlpbkhxcjVSdTYtUzg1OEpTVlFxX1pLdVEyd3loOFJVbjMwZ3FFY0cwdU52QQ?oc=5",
-            "source": "Nippon.com",
-            "blurb": "Japan will draft AI and digital reform principles, guiding national AI use.",
-            "published": "2026-12-08T00:23:19+00:00"
+            "title": "Scaling a coordinated response to critical vulnerabilities",
+            "url": "https://openai.com/index/vulnerability-response-with-ai",
+            "source": "OpenAI News",
+            "blurb": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test…",
+            "published": "2026-12-08T18:00:00+00:00"
           },
           {
-            "title": "JPMorganChase Talks With Tech Firms to Embed Chase Cards in AI Agents",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTmlnS214enFJSDFFd3VKWmhSTV9HZTRhTmdZX252ck84a3J5OFVUbE5mb0pFOWhaOHAycmF0SWZJNXJVUG81MDNwVEEyUU5DTTluYlMtd25wTk5KRTdfNzZiVlp2N0FEc0ZKMTdPWWdMVFdHcEc0YnJYLVd1YUpnRGlDYllGb25xMjdGVFNFUVpydWVZb29SYWdaclJNZEs4eldJcHV6cHZVcm5TSVJaczVISW1BejMybWs0Tk5lb0ZaQVE1aWc?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "JPMorgan Chase talks with tech firms to embed its cards into AI agents.",
-            "published": "2026-12-08T00:00:00+00:00"
-          },
-          {
-            "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+            "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+            "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
             "source": "Google AI Blog",
-            "blurb": "Google and Kaggle launch an AI Evaluation Intensive to benchmark models.",
-            "published": "2026-12-07T18:00:00+00:00"
+            "blurb": "Create and edit images in Google Search with Nano Banana 3.",
+            "published": "2026-12-08T17:00:00+00:00"
           },
           {
-            "title": "Netwrix adds security features for artificial intelligence agents",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0FodVhyeTM2OGZIdUFRSkNwOFNnekxMdGdfaW5EY2s3eWxpZF81bVdFNE5wSWpIVXNvM1YwSmFFdmxtUGRYSkMxVmNaQmh4UUVLVTlXclZwUUxhX01MZTVWeTNYSXpFbTRHMF95bmxETWlyUm1HNjFSUlBrUldKS1N5ckNibnduRTNaYkVLcGRZV01nR3BWMThNUQ?oc=5",
-            "source": "SC Media",
-            "blurb": "Netwrix adds security features designed for artificial‑intelligence agents.",
-            "published": "2026-12-08T00:46:05+00:00"
+            "title": "Dell outlines AI agent governance priorities for 2027",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXNCd2V4LWZoTUNHMXI5NXVHanVidnpPVUNhY0RIeC02dTlGNUU3bzFOSjAtN1hzbWpiZmZYbjcxWDRMVnhzeC1kUVVmaE9pWGNpdEdENWdfTXktdmNnQW1RRWlLM0xOVWhVenRHX01YajBNTUZTUVlqblV1UEtJcXUwenVJeXpjemF4OUJ0NXFqOEdMbE03bEVNME9iX243Q2pDb1UwaTFpbmpjNFdIZw?oc=5",
+            "source": "CRN Asia",
+            "blurb": "Dell outlines AI agent governance priorities for 2027 CRN Asia",
+            "published": "2026-12-09T00:50:51+00:00"
           },
           {
-            "title": "Anthropic gets a bruising ESG rating",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSHpna3pqYzFJTVFETWNHR1NranBZNGd1OTRCZmI5X1ZSZDItQWo3T1Q0WnNTeThlSG9TMGZYR3VQcExTaXZmSTcxUGdJVzU5dWZkUXZzUnduTmhyX0hYY1RLM1ZvbUdFRnZ3RlNiMTBpT3R1VGVfcUY3NEJqbk1JdWVLaU1pQUlCLUdnand5T2lFVVYx?oc=5",
-            "source": "Corporate Knights",
-            "blurb": "Anthropic receives a tough ESG rating, highlighting environmental and governance concerns.",
-            "published": "2026-12-07T22:49:13+00:00"
+            "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+            "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+            "source": "Hacker News",
+            "blurb": "",
+            "published": "2026-12-08T19:57:30+00:00"
           },
           {
-            "title": "Anastasis Kratsios is building guardrails for artificial intelligence",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcjFxRS1BOUxiMl9yeWNzRHNORE92X2lnNS0xZEh2QzBnT3loUXd4YnZkWHRuWTljUFF3bDhEWDI1akl2N3Z4UWt1VWpfcXQ5NkxCbTFvaXltcVhQd1pDVXRocjczZTZYWXZOdUExRWY1MFA1WGNYNFllR1U5bG5yRmc5M1VLSnNOTDZIQ05XNW91VnpuQmVEaV8wVQ?oc=5",
-            "source": "McMaster News",
-            "blurb": "Anastasis Kratsios works on building guardrails to keep AI systems safe.",
-            "published": "2026-12-07T22:44:32+00:00"
+            "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+            "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+            "source": "OpenAI News",
+            "blurb": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software…",
+            "published": "2026-12-08T08:00:00+00:00"
+          },
+          {
+            "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+            "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+            "source": "Google AI Blog",
+            "blurb": "Review your 2026 results with Ask Advisor in Google Analytics.",
+            "published": "2026-12-08T17:00:00+00:00"
           }
         ]
       }
