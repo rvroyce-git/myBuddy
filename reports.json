@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T08:00:06+05:30",
+  "generated_at": "2026-12-09T08:15:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -309,30 +309,30 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-08T08:15:03+05:30",
-        "headline": "New open-source models gain traction on Hugging Face",
-        "summary": "Two new text-generation models appear on Hugging Face Trending, while a blog highlights universal adapters.",
+        "created_at": "2026-12-09T08:15:03+05:30",
+        "headline": "New open-source models boost scientific search, speech transcription, and versatile AI tasks",
+        "summary": "SPECTER3 offers embeddings for research and patents, Cohere‑Transcribe 2.0 adds speech‑to‑text, and Google’s MedGemma expands any‑to‑any capabilities.",
         "items": [
           {
-            "title": "openbmb/MiniCPM5-15B-A2.5B",
-            "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
-            "source": "Hugging Face Trending",
-            "blurb": "MiniCPM5-15B-A2.5B: text-generation model, 16,940 downloads, 990 likes.",
-            "published": "2026-11-18T12:49:58+00:00"
-          },
-          {
-            "title": "sliderforthewin/Looped-Qwen4-35B-A3B",
-            "url": "https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B",
-            "source": "Hugging Face Trending",
-            "blurb": "Looped-Qwen4-35B-A3B: model with 332 likes, no downloads yet.",
-            "published": "2026-12-05T00:03:40+00:00"
-          },
-          {
-            "title": "Harness Adapters for All, Now!",
-            "url": "https://huggingface.co/blog/harness-adapters-for-all",
+            "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+            "url": "https://huggingface.co/blog/allenai/specter3",
             "source": "Hugging Face Blog",
-            "blurb": "Blog post promotes universal adapters for all models.",
-            "published": "2026-12-07T00:00:00+00:00"
+            "blurb": "SPECTER3 provides scientific and patent search embeddings, improving discovery of research content.",
+            "published": "2026-12-08T20:06:21+00:00"
+          },
+          {
+            "title": "CohereLabs/cohere-transcribe-2.0",
+            "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+            "source": "Hugging Face Trending",
+            "blurb": "CohereLabs' cohere-transcribe-2.0 performs automatic speech recognition, turning audio into text.",
+            "published": "2026-12-04T16:26:20+00:00"
+          },
+          {
+            "title": "google/medgemma-2-E4B-it",
+            "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+            "source": "Hugging Face Trending",
+            "blurb": "Google's medgemma-2-E4B-it supports any-to-any tasks, a versatile open-source model.",
+            "published": "2026-12-01T10:29:45+00:00"
           }
         ]
       }
