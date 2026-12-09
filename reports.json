@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:30:09+05:30",
+  "generated_at": "2026-12-09T07:45:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -195,51 +195,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-08T07:45:06+05:30",
-        "headline": "Today's top items from Hugging Face Daily Papers, arXiv AI/CL/LG",
-        "summary": "AI summary unavailable today; here are the top items as published.",
+        "created_at": "2026-12-09T07:45:05+05:30",
+        "headline": "Recent AI papers boost model speed, expand benchmarks, and improve robot learning",
+        "summary": "Researchers propose speculative decoding to cut latency in compact looped Transformers, introduce real‑world code and robot benchmarks, and present methods for zero‑shot robot skill transfer and smarter web‑search…",
         "items": [
           {
-            "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-            "url": "https://huggingface.co/papers/2612.07395",
+            "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+            "url": "https://huggingface.co/papers/2612.11533",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not…",
-            "published": "2026-12-03T19:00:00+00:00"
+            "blurb": "LoopMax uses aggressive speculative decoding to reduce latency of compact looped Transformers.",
+            "published": "2026-12-06T19:00:00+00:00"
           },
           {
-            "title": "When FLOP-based Latency Rankings Reverse Across Accelerator Generations",
-            "url": "https://arxiv.org/abs/2612.08656v1",
+            "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+            "url": "https://arxiv.org/abs/2612.12374v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "FLOP counts are widely used as a hardware-independent proxy for inference cost, but execution latency depends on both…",
-            "published": "2026-12-05T07:32:52+00:00"
+            "blurb": "GeoCodeBench provides a real‑world dataset to evaluate LLM code generation on geospatial tasks.",
+            "published": "2026-12-08T03:10:07+00:00"
           },
           {
-            "title": "CodeV: Taming Video Generation via Agentic Coding",
-            "url": "https://huggingface.co/papers/2612.07890",
+            "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
+            "url": "https://huggingface.co/papers/2612.11007",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained…",
-            "published": "2026-12-03T19:00:00+00:00"
+            "blurb": "ReEmbody enables zero‑shot transfer of robot data across different embodiments, easing new robot training.",
+            "published": "2026-12-06T19:00:00+00:00"
           },
           {
-            "title": "Retry, Repeat or Quit: What Small Local Agents Do After a Tool Call Fails",
-            "url": "https://arxiv.org/abs/2612.08648v1",
+            "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+            "url": "https://arxiv.org/abs/2612.12367v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Agent harnesses typically keep a failed tool call and its error message in the conversation, assuming that the error…",
-            "published": "2026-12-05T07:27:30+00:00"
+            "blurb": "MaxSail builds an agentic search system that continuously gathers evidence from the open web.",
+            "published": "2026-12-08T02:57:45+00:00"
           },
           {
-            "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-            "url": "https://huggingface.co/papers/2612.07628",
+            "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+            "url": "https://huggingface.co/papers/2612.10884",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with…",
-            "published": "2026-12-03T19:00:00+00:00"
+            "blurb": "DejaVuBench tests whether agents retain experience over ultra‑long horizons across diverse tasks.",
+            "published": "2026-12-06T19:00:00+00:00"
           },
           {
-            "title": "Ad-Hoc Teamwork from Human Demonstrations",
-            "url": "https://arxiv.org/abs/2612.08646v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Human players in cooperative games often rely on conventions: reusable patterns of play that coordinate well when used…",
-            "published": "2026-12-05T07:26:25+00:00"
+            "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+            "url": "https://huggingface.co/papers/2612.02290",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "GigaEvo‑Robotics uses evolutionary agents to turn failed robot rollouts into reusable long‑horizon skills.",
+            "published": "2026-12-06T19:00:00+00:00"
           }
         ]
       }
