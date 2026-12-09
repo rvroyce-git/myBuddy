@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T07:45:06+05:30",
+  "generated_at": "2026-12-09T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -252,51 +252,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-08T08:00:04+05:30",
-        "headline": "AI startups secure big funding while new tools reshape video, coding, and knowledge work",
-        "summary": "Viktor raised $100 M, valuing it at $2 B, and a missile startup hit a $4 B valuation. Meanwhile, Centaur Video, Ante, HippO and Tuner launch AI‑powered products.",
+        "created_at": "2026-12-09T08:00:04+05:30",
+        "headline": "AI‑focused startups raise over $300M in new funding and launch tools",
+        "summary": "Major AI and mobility startups announced big funding rounds while new developer and verification tools hit the market.",
         "items": [
           {
-            "title": "AI employee startup Viktor bags $100M in fresh funding",
-            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRjRkMHBldWpHYTF6eVF6T05uamozNkV3Q1JNU0FuWC1VenlaUWZkVmE2SWxsMS0yWDUwM1U3d3U5NDVLODFrM0RlclJ4ckZhdWxSYTFmMzc4SW1uTzhWQjBVa0otMUV6a3E5bFBIakdwaGVSVk9vOWQ2VUVaZW5UUUJPandXSU9RdmVLbmlyMWZiLUw1?oc=5",
-            "source": "SiliconANGLE",
-            "blurb": "Viktor secured $100 M Series B, valuing the AI employee platform at $2 B.",
-            "published": "2026-12-07T23:15:00+00:00"
+            "title": "Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round",
+            "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+            "source": "TechCrunch Startups",
+            "blurb": "Mecka raises $126M to sell robot‑training data, helping AI labs build better robot models.",
+            "published": "2026-12-08T22:54:27+00:00"
           },
           {
-            "title": "Missile startup with Grand Prairie plant hits $4 billion valuation with latest funding round",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVE9sXzBUVGZiaG1tajdwamJHa2l5UzgzSnZRMGlEWjE2NlR0S3RzZTkyY3I3N1hmY0Y5OUI5WEdRdkdBRHJaNm1uMDNydHZ3MTlURmVKRXZTNVZRcmRjV0RPY1FNUVp4Y0ZudWRIUE54c3JaQmVwSjJYRm1pM3pfelZMVzFaLVM1dm5CV3hoRUJPYWhfZllzSHlsN0JNUQ?oc=5",
-            "source": "The Business Journals",
-            "blurb": "Missile startup’s Grand Prairie plant funding lifts valuation to $4 B.",
-            "published": "2026-12-08T01:32:00+00:00"
+            "title": "Uber backs Brazil’s newest unicorn Mottu in $125M deal",
+            "url": "https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/",
+            "source": "TechCrunch Startups",
+            "blurb": "Mottu, Brazil’s motorcycle rental platform, gets $125M Uber backing, scaling urban transport.",
+            "published": "2026-12-08T18:00:00+00:00"
           },
           {
-            "title": "Tuner Raises $1.5 Million in Seed Funding Round to Develop Reliability of Voice Agents",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTE9iYnE3ZnhadDh4aTlGb29kSnhVMzEzT0VFQTNNU0h3cUllZ3h3YlVMT0tNejZtMlFOQ290NmY2Rnlfa2JKWGF3QXRnS1JXSG9RQlpCeUw5TWRoNjRsLXJJUGo1TnkzY2NSRHZGVUt5YVhCNTVLejZKWjl2d0R1RjRzYkYzdVFKTE5ZZ1dHdkJuX0N4X28yd0tSNlN0UGU1X01GREJ4NE4?oc=5",
-            "source": "entARABI",
-            "blurb": "Tuner raised $1.5 M seed to improve voice‑assistant reliability.",
-            "published": "2026-12-07T15:46:55+00:00"
+            "title": "A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem",
+            "url": "https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/",
+            "source": "TechCrunch Startups",
+            "blurb": "Formal raises $35M to restrict AI agents at the network layer, boosting cybersecurity.",
+            "published": "2026-12-08T16:41:00+00:00"
           },
           {
-            "title": "Centaur Video",
-            "url": "https://www.producthunt.com/products/centaur-video",
+            "title": "Exaflop by Luminal",
+            "url": "https://www.producthunt.com/products/exaflop-by-luminal",
             "source": "Product Hunt",
-            "blurb": "Centaur Video offers AI‑assisted tool for creating more human‑like videos.",
-            "published": "2026-12-07T07:55:28+00:00"
+            "blurb": "Exaflop launches a swarm of coding agents that auto‑check their work for developers.",
+            "published": "2026-12-08T04:56:14+00:00"
           },
           {
-            "title": "Ante",
-            "url": "https://www.producthunt.com/products/ante-3",
-            "source": "Product Hunt",
-            "blurb": "Ante provides an AI‑era knowledge base for teams to organize information.",
-            "published": "2026-12-07T07:22:25+00:00"
+            "title": "Verification Platform Dotfile Raises $12 Million in Series A Funding",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYnRaTUJ0RkphMHRJSlpSTUF4ZmZscFJ4UGFoRWVYSHB2Zy14ZGQ4dGNLUy1wNzV5blozX1pYcVZuY2ZvNGRsUEVoU3ZVdFBDc3Z1a3JlQkVTUTEzWW5mbS1Da0hybmthcDJpZ2JFaGJndWdFb3RWSTY5U3FzdGRTQm5QVWNUNm5kanNsdUpUcklGUUE?oc=5",
+            "source": "Finovate",
+            "blurb": "Dotfile secures $12M Series A for its verification platform, easing identity checks.",
+            "published": "2026-12-08T23:01:27+00:00"
           },
           {
-            "title": "HippO",
-            "url": "https://www.producthunt.com/products/hippo-3",
+            "title": "Reflex Workflows",
+            "url": "https://www.producthunt.com/products/reflex-5",
             "source": "Product Hunt",
-            "blurb": "HippO delivers pocket‑sized AI coding agents to boost workstation productivity.",
-            "published": "2026-12-07T06:03:43+00:00"
+            "blurb": "Reflex Workflows lets businesses embed AI steps directly into their software operations.",
+            "published": "2026-12-08T00:01:36+00:00"
           }
         ]
       }
