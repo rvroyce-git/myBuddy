@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:15:20+05:30",
+  "generated_at": "2026-12-10T07:30:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -145,51 +145,44 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-09T07:30:08+05:30",
-        "headline": "Fine-tuning and post-training techniques are reshaping how large models learn and adapt",
-        "summary": "Researchers explore new ways to adjust AI models after pre-training, from cheap parameter updates to self-correction loops, while also probing training-free methods and the limits of consistency.",
+        "created_at": "2026-12-10T07:30:04+05:30",
+        "headline": "New tools boost precise, real‑time control over AI‑generated video",
+        "summary": "Researchers are adding tighter spatial and timing control to video generators, making outputs more predictable and usable in real‑time apps. Recent papers introduce visual program vocabularies, digital‑twin state…",
         "items": [
           {
-            "title": "Post-training LLMs could have parameter updates with power-law decayed spectra under Hadamard division",
-            "url": "https://arxiv.org/abs/2612.11315v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Post‑training LLMs can update parameters using power‑law decayed spectra via Hadamard division, reducing cost.",
-            "published": "2026-12-07T15:34:04+00:00"
+            "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+            "url": "https://arxiv.org/abs/2612.13678v1",
+            "source": "arXiv audio & video",
+            "blurb": "Program2Video lets creators script object motion and timing, fixing vague text prompts.",
+            "published": "2026-12-08T18:55:21+00:00"
           },
           {
-            "title": "Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs",
-            "url": "https://arxiv.org/abs/2612.11435v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Latent Depth Recursion shows frozen LLMs can self‑correct by re‑executing internal layers.",
-            "published": "2026-12-07T16:36:41+00:00"
+            "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+            "url": "https://arxiv.org/abs/2612.13701v1",
+            "source": "arXiv audio & video",
+            "blurb": "Twin-in-the-Loop keeps object states consistent across viewers in multi‑agent video worlds.",
+            "published": "2026-12-08T18:59:59+00:00"
           },
           {
-            "title": "OSG: Training-Free Objectness, Semantics, and Geometry Fusion for Zero-Shot Referring Expression Comprehension",
-            "url": "https://arxiv.org/abs/2612.11259v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Training‑free OSG fuses objectness, semantics, geometry for zero‑shot referring expression comprehension.",
-            "published": "2026-12-07T15:08:50+00:00"
+            "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+            "url": "https://arxiv.org/abs/2612.13637v1",
+            "source": "arXiv audio & video",
+            "blurb": "FORGE-Bench adds industrial task accuracy checks to video generation benchmarks.",
+            "published": "2026-12-08T18:24:07+00:00"
           },
           {
-            "title": "Consistency Is Not Correctness: Measuring Surface-Form Sensitivity and Misgeneralization in Language Models",
-            "url": "https://arxiv.org/abs/2612.11105v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Consistency does not guarantee correctness; models can be consistently wrong on paraphrased inputs.",
-            "published": "2026-12-07T13:50:57+00:00"
+            "title": "Apple Unveils FastFrames AI For Real-time Interactive Video",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaVpYLUZPZ0RrS0EtMUZoNkg5UU5YTEwzYkFMNzlNYjNIa3Rua0Vndkp3djd3QkZlbmxGbG5oTzVDSWRHQ1ZkMFBadFBDbXp2QlJ1Y2F5NnBHYzJHd1dJOC1wMm1Ta1VfX3BFY2ZYVWZVSmpzc015cHV5cF82WkhKWEY1MEJ6bHoxVG1EWlJrS1FXVUQ2Q1FReVVR?oc=5",
+            "source": "Dataconomy",
+            "blurb": "Apple’s FastFrames AI enables real‑time interactive video with low latency.",
+            "published": "2026-12-09T16:18:43+00:00"
           },
           {
-            "title": "Code Any Shape: Feedforward 3D Program Generation from a Single Image",
-            "url": "https://arxiv.org/abs/2612.11712v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Code Any Shape generates 3D programs from a single image, enabling editable shape creation.",
-            "published": "2026-12-07T18:59:32+00:00"
-          },
-          {
-            "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-            "url": "https://arxiv.org/abs/2612.11687v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "MedNav uses guideline graphs to ground surgical note coding in evidence, improving CPT accuracy.",
-            "published": "2026-12-07T18:53:35+00:00"
+            "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+            "url": "https://arxiv.org/abs/2612.13428v1",
+            "source": "arXiv audio & video",
+            "blurb": "Hybrid attention improves speed of autoregressive video models while keeping quality.",
+            "published": "2026-12-08T16:05:38+00:00"
           }
         ]
       }
