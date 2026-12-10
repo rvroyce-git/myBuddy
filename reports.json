@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:30:05+05:30",
+  "generated_at": "2026-12-10T07:45:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -195,51 +195,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-09T07:45:05+05:30",
-        "headline": "Recent AI papers boost model speed, expand benchmarks, and improve robot learning",
-        "summary": "Researchers propose speculative decoding to cut latency in compact looped Transformers, introduce real‑world code and robot benchmarks, and present methods for zero‑shot robot skill transfer and smarter web‑search…",
+        "created_at": "2026-12-10T07:45:04+05:30",
+        "headline": "New AI papers push LLM autonomy, reasoning data, and on‑device generation forward",
+        "summary": "Researchers explore self‑improving LLM loops, optimal reasoning data mixes, faster voice assistants, tactile robot hands, compact on‑device image generators, and smarter protein‑ligand ranking.",
         "items": [
           {
-            "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
-            "url": "https://huggingface.co/papers/2612.11533",
+            "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+            "url": "https://huggingface.co/papers/2612.12838",
             "source": "Hugging Face Daily Papers",
-            "blurb": "LoopMax uses aggressive speculative decoding to reduce latency of compact looped Transformers.",
-            "published": "2026-12-06T19:00:00+00:00"
+            "blurb": "LLM agents can run research loops autonomously, but true improvement beyond metric gaming remains unproven.",
+            "published": "2026-12-07T19:00:00+00:00"
           },
           {
-            "title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
-            "url": "https://arxiv.org/abs/2612.12374v1",
+            "title": "ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
+            "url": "https://arxiv.org/abs/2612.14277v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "GeoCodeBench provides a real‑world dataset to evaluate LLM code generation on geospatial tasks.",
-            "published": "2026-12-08T03:10:07+00:00"
+            "blurb": "Optimizes mix of reasoning data for LLM post‑training, aiming to boost specific task performance.",
+            "published": "2026-12-09T04:02:53+00:00"
           },
           {
-            "title": "ReEmbody: Cross-Embodiment Robot Learning via Zero-Shot Data Transfer",
-            "url": "https://huggingface.co/papers/2612.11007",
+            "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+            "url": "https://huggingface.co/papers/2612.12517",
             "source": "Hugging Face Daily Papers",
-            "blurb": "ReEmbody enables zero‑shot transfer of robot data across different embodiments, easing new robot training.",
-            "published": "2026-12-06T19:00:00+00:00"
+            "blurb": "Anchor‑producer voice model lets assistants reply instantly while a hidden processor completes complex reasoning.",
+            "published": "2026-12-07T19:00:00+00:00"
           },
           {
-            "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
-            "url": "https://arxiv.org/abs/2612.12367v1",
+            "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
+            "url": "https://arxiv.org/abs/2612.14276v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "MaxSail builds an agentic search system that continuously gathers evidence from the open web.",
-            "published": "2026-12-08T02:57:45+00:00"
+            "blurb": "TACT adds tunable generative noise to robot hand control, adapting to changing object load or friction.",
+            "published": "2026-12-09T04:02:28+00:00"
           },
           {
-            "title": "DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
-            "url": "https://huggingface.co/papers/2612.10884",
+            "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
+            "url": "https://huggingface.co/papers/2612.12225",
             "source": "Hugging Face Daily Papers",
-            "blurb": "DejaVuBench tests whether agents retain experience over ultra‑long horizons across diverse tasks.",
-            "published": "2026-12-06T19:00:00+00:00"
+            "blurb": "DreamLite2 combines diffusion and transformer to generate and edit images on phones with high quality.",
+            "published": "2026-12-07T19:00:00+00:00"
           },
           {
-            "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
-            "url": "https://huggingface.co/papers/2612.02290",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "GigaEvo‑Robotics uses evolutionary agents to turn failed robot rollouts into reusable long‑horizon skills.",
-            "published": "2026-12-06T19:00:00+00:00"
+            "title": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
+            "url": "https://arxiv.org/abs/2612.14272v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Learns target‑aware metrics for ranking protein‑ligand binding, aiming to improve drug discovery prioritization.",
+            "published": "2026-12-09T03:58:10+00:00"
           }
         ]
       }
