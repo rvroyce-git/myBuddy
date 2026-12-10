@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:00:06+05:30",
+  "generated_at": "2026-12-10T08:15:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -309,30 +309,30 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-09T08:15:03+05:30",
-        "headline": "New open-source models boost scientific search, speech transcription, and versatile AI tasks",
-        "summary": "SPECTER3 offers embeddings for research and patents, Cohere‑Transcribe 2.0 adds speech‑to‑text, and Google’s MedGemma expands any‑to‑any capabilities.",
+        "created_at": "2026-12-10T08:15:03+05:30",
+        "headline": "New open-source AI tools explore small models, agents, and memory evaluation",
+        "summary": "Recent Hugging Face posts highlight rapid prototyping with compact language models, novel agent interaction methods, and a benchmark for testing agent memory recall.",
         "items": [
           {
-            "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-            "url": "https://huggingface.co/blog/allenai/specter3",
+            "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+            "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
             "source": "Hugging Face Blog",
-            "blurb": "SPECTER3 provides scientific and patent search embeddings, improving discovery of research content.",
-            "published": "2026-12-08T20:06:21+00:00"
+            "blurb": "Shows projects built in a day using small language models on a Lenovo ThinkStation",
+            "published": "2026-12-09T19:14:53+00:00"
           },
           {
-            "title": "CohereLabs/cohere-transcribe-2.0",
-            "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
-            "source": "Hugging Face Trending",
-            "blurb": "CohereLabs' cohere-transcribe-2.0 performs automatic speech recognition, turning audio into text.",
-            "published": "2026-12-04T16:26:20+00:00"
+            "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+            "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+            "source": "Hugging Face Blog",
+            "blurb": "Describes CUGA agents that listen, act, and report back, illustrating interactive AI",
+            "published": "2026-12-09T17:04:49+00:00"
           },
           {
-            "title": "google/medgemma-2-E4B-it",
-            "url": "https://huggingface.co/google/medgemma-2-E4B-it",
-            "source": "Hugging Face Trending",
-            "blurb": "Google's medgemma-2-E4B-it supports any-to-any tasks, a versatile open-source model.",
-            "published": "2026-12-01T10:29:45+00:00"
+            "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+            "url": "https://huggingface.co/blog/recall-eval",
+            "source": "Hugging Face Blog",
+            "blurb": "Introduces recall-eval, a benchmark testing whether an agent's memory can retrieve answers",
+            "published": "2026-12-09T00:00:00+00:00"
           }
         ]
       }
