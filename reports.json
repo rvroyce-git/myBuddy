@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:00:01+05:30",
+  "generated_at": "2026-12-10T06:30:51+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-09T06:30:47+05:30",
-        "headline": "Today's top items from OpenAI News, Google AI Blog, CRN Asia and more",
-        "summary": "AI summary unavailable today; here are the top items as published.",
+        "created_at": "2026-12-10T06:30:49+05:30",
+        "headline": "OpenAI adds safety warnings, Google expands Gemini, and more AI tools debut",
+        "summary": "OpenAI adds early violence safeguards to ChatGPT, Google rolls out Gemini 4 in coding agents, Mazda partners with OpenAI on car‑design AI, and Anthropic moves to block Claude misuse.",
         "items": [
           {
-            "title": "Scaling a coordinated response to critical vulnerabilities",
-            "url": "https://openai.com/index/vulnerability-response-with-ai",
+            "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+            "url": "https://openai.com/index/violence-interventions-in-chatgpt",
             "source": "OpenAI News",
-            "blurb": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test…",
-            "published": "2026-12-08T18:00:00+00:00"
+            "blurb": "OpenAI and Moonshot add in‑chat warnings and temporary pauses to curb violence.",
+            "published": "2026-12-09T18:00:00+00:00"
           },
           {
-            "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-            "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+            "title": "Try your Google AI Ultra plan in eligible coding agents",
+            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
             "source": "Google AI Blog",
-            "blurb": "Create and edit images in Google Search with Nano Banana 3.",
-            "published": "2026-12-08T17:00:00+00:00"
+            "blurb": "Google lets users try Gemini 4 directly in supported coding agents via AI Ultra plan.",
+            "published": "2026-12-09T22:30:00+00:00"
           },
           {
-            "title": "Dell outlines AI agent governance priorities for 2027",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTXNCd2V4LWZoTUNHMXI5NXVHanVidnpPVUNhY0RIeC02dTlGNUU3bzFOSjAtN1hzbWpiZmZYbjcxWDRMVnhzeC1kUVVmaE9pWGNpdEdENWdfTXktdmNnQW1RRWlLM0xOVWhVenRHX01YajBNTUZTUVlqblV1UEtJcXUwenVJeXpjemF4OUJ0NXFqOEdMbE03bEVNME9iX243Q2pDb1UwaTFpbmpjNFdIZw?oc=5",
-            "source": "CRN Asia",
-            "blurb": "Dell outlines AI agent governance priorities for 2027 CRN Asia",
-            "published": "2026-12-09T00:50:51+00:00"
+            "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+            "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+            "source": "OpenAI News",
+            "blurb": "Mazda and OpenAI use AI agents to simulate crash parts and improve car aerodynamics.",
+            "published": "2026-12-09T16:00:00+00:00"
           },
           {
-            "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-            "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+            "title": "We’re co-designing an AI research assistant for policymakers.",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+            "source": "Google AI Blog",
+            "blurb": "Google co‑designs Policy Compass, an AI assistant to test draft policies in South Africa.",
+            "published": "2026-12-09T17:00:00+00:00"
+          },
+          {
+            "title": "Anthropic tries to block Claude from being used to crack security systems",
+            "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
             "source": "Hacker News",
-            "blurb": "",
-            "published": "2026-12-08T19:57:30+00:00"
+            "blurb": "Anthropic attempts to block Claude from being used to crack security systems.",
+            "published": "2026-12-09T17:06:21+00:00"
           },
           {
-            "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-            "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-            "source": "OpenAI News",
-            "blurb": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software…",
-            "published": "2026-12-08T08:00:00+00:00"
-          },
-          {
-            "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-            "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-            "source": "Google AI Blog",
-            "blurb": "Review your 2026 results with Ask Advisor in Google Analytics.",
-            "published": "2026-12-08T17:00:00+00:00"
+            "title": "Theta – A foundation model trained on neural network weights directly",
+            "url": "https://weightspacelabs.ai/theta/",
+            "source": "Hacker News",
+            "blurb": "Theta introduces a foundation model trained directly on neural network weights.",
+            "published": "2026-12-09T14:59:58+00:00"
           }
         ]
       }
