@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:30:51+05:30",
+  "generated_at": "2026-12-10T07:00:10+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,44 +66,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-09T07:00:07+05:30",
-        "headline": "Critical updates and credential changes needed after multiple AI‑driven and software vulnerabilities",
-        "summary": "Several widely used services face serious flaws, from Mendix OIDC to CISA Malcolm, and AI‑assisted attacks target code repositories and SSO. Apply updates and rotate credentials promptly.",
+        "created_at": "2026-12-10T07:00:08+05:30",
+        "headline": "Multiple active exploits hit Windows, Linux, containers and cloud services",
+        "summary": "CISA flagged six exploited bugs, including WhatsApp and Linux kernel flaws; Windows IIS, gVisor, glibc and HashiCorp services also face serious risks.",
         "items": [
           {
-            "title": "Siemens Mendix OIDC Provider",
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+            "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
             "source": "CISA Advisories",
-            "blurb": "Mendix OIDC token verification flaw lets attackers hijack accounts; update to latest version now.",
-            "published": "2026-12-08T12:00:00+00:00"
+            "blurb": "CISA added six actively exploited CVEs, e.g., WhatsApp (CVE‑2026‑23871) and Linux kernel (CVE‑2026‑52910); patch now.",
+            "published": "2026-12-09T12:00:00+00:00"
           },
           {
-            "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-            "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+            "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+            "url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
             "source": "BleepingComputer",
-            "blurb": "Apereo CAS SSO compromised via AI‑assisted attack; apply patches and monitor for credential theft.",
-            "published": "2026-12-08T22:26:09+00:00"
+            "blurb": "IIS2Bleed (CVE‑2026‑145705) lets unauthenticated attackers read memory and possibly execute code; update IIS.",
+            "published": "2026-12-09T15:52:58+00:00"
           },
           {
-            "title": "CISA Malcolm",
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-            "source": "CISA Advisories",
-            "blurb": "CISA Malcolm <=v26 vulnerable to data breach and script execution; upgrade to patched release.",
-            "published": "2026-12-08T12:00:00+00:00"
-          },
-          {
-            "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-            "url": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+            "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+            "url": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
             "source": "The Hacker News",
-            "blurb": "Latitude.sh VM access halted; rotate root passwords and SSH keys immediately.",
-            "published": "2026-12-08T12:50:20+00:00"
+            "blurb": "Four gVisor bugs let container images break out to host root; upgrade to patched version.",
+            "published": "2026-12-09T12:40:00+00:00"
           },
           {
-            "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-            "url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+            "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+            "url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
             "source": "The Hacker News",
-            "blurb": "AI coding agents on 531 domains may exfiltrate Git repos; avoid using them on untrusted sites.",
-            "published": "2026-12-08T16:41:03+00:00"
+            "blurb": "glibc flaw since 2000 enables local privilege escalation on Ubuntu/Debian; apply latest updates.",
+            "published": "2026-12-09T14:54:01+00:00"
+          },
+          {
+            "title": "HashiCorp confirms Terraform cloud breach, suspends services",
+            "url": "https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/",
+            "source": "BleepingComputer",
+            "blurb": "HashiCorp suspended Terraform Cloud after breach; monitor accounts and rotate credentials.",
+            "published": "2026-12-09T23:05:10+00:00"
+          },
+          {
+            "title": "ClickFix attacks install OpenCode AI agent to steal victim’s data",
+            "url": "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
+            "source": "BleepingComputer",
+            "blurb": "ClickFix campaign abuses OpenCode app to install AI agents stealing data; avoid suspicious links.",
+            "published": "2026-12-09T20:11:08+00:00"
           }
         ]
       }
