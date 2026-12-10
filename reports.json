@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T07:00:10+05:30",
+  "generated_at": "2026-12-10T07:15:20+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -123,16 +123,16 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-06T07:15:20+05:30",
-        "headline": "Unslo th UI for LLMs and diffusion models gains 343 stars",
-        "summary": "The unsloth repository offers a local interface to run and train large language and diffusion models, supporting many popular architectures. Its recent 343-star jump pushes it to over 81k stars.",
+        "created_at": "2026-12-10T07:15:18+05:30",
+        "headline": "Ruflo AI agent harness tops GitHub trending with 393 new stars",
+        "summary": "Ruflo lets developers deploy multi‑player AI swarms and build conversational systems. Its adaptive memory and vector search features drive interest, reflected in 393 stars added.",
         "items": [
           {
-            "title": "unslothai/unsloth",
-            "url": "https://github.com/unslothai/unsloth",
+            "title": "ruvnet/ruflo",
+            "url": "https://github.com/ruvnet/ruflo",
             "source": "GitHub Trending",
-            "blurb": "Local UI lets users run and train LLMs and diffusion models, easing AI experiments.",
-            "published": "2026-12-06T01:44:39+00:00"
+            "blurb": "AI agent platform enabling swarm workflows; popular with developers building conversational assistants, gaining 393…",
+            "published": "2026-12-10T01:38:17+00:00"
           }
         ]
       }
