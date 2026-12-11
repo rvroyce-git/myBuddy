@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:45:06+05:30",
+  "generated_at": "2026-12-11T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -259,51 +259,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-10T08:00:04+05:30",
-        "headline": "AI and funding drive a wave of new startup tools",
-        "summary": "Big funding rounds boost AI search, custom app builders, and niche tools, while Canva launches its AI project creator.",
+        "created_at": "2026-12-11T08:00:05+05:30",
+        "headline": "AI tools launch and major funding rounds reshape the startup scene",
+        "summary": "Runlayer and Rogo secured massive investments, while new AI-powered products like Writesonic’s Search Console, TakTakBeam, Programmable Tooltip and Dicta hit the market, targeting developers, creators and finance…",
         "items": [
           {
-            "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
-            "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+            "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+            "url": "https://techcrunch.com/2026/12/10/runlayer-nabs-90m-from-iconiq-satya-nadella-and-mustafa-suleyman/",
             "source": "TechCrunch Startups",
-            "blurb": "Exa raises $500M, valuing it at $7B to power AI agent search.",
-            "published": "2026-12-09T19:11:23+00:00"
+            "blurb": "Runlayer raises $90M, total $132M, to scale its platform.",
+            "published": "2026-12-10T22:26:15+00:00"
           },
           {
-            "title": "Cora by Canva",
-            "url": "https://www.producthunt.com/products/canva",
+            "title": "AI fintech Rogo hits $3.75B valuation 8 months after its last mega-raise",
+            "url": "https://techcrunch.com/2026/12/10/ai-fintech-rogo-hits-3-75b-valuation-8-months-after-its-last-mega-raise/",
+            "source": "TechCrunch Startups",
+            "blurb": "Rogo secures $400M Series E, valued at $3.75B, offering AI finance tools.",
+            "published": "2026-12-10T21:09:57+00:00"
+          },
+          {
+            "title": "AI Search Console by Writesonic",
+            "url": "https://www.producthunt.com/products/writesonic-2",
             "source": "Product Hunt",
-            "blurb": "Canva launches Cora, an AI agent that builds fully editable design projects.",
-            "published": "2026-12-08T21:09:47+00:00"
+            "blurb": "Writesonic launches AI Search Console, turning ChatGPT mentions into conversions.",
+            "published": "2026-12-10T06:01:27+00:00"
           },
           {
-            "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-            "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-            "source": "TechCrunch Startups",
-            "blurb": "Hercules secures $41M to let businesses replace off‑the‑shelf software with AI‑generated apps.",
-            "published": "2026-12-09T17:00:00+00:00"
-          },
-          {
-            "title": "Karta raises $50M Series B to help rich foreigners use American credit cards",
-            "url": "https://techcrunch.com/2026/12/09/karta-raises-50m-series-b-to-help-rich-foreigners-use-american-credit-cards/",
-            "source": "TechCrunch Startups",
-            "blurb": "Karta raises $50M Series B to enable wealthy foreigners to obtain U.S. credit cards.",
-            "published": "2026-12-09T16:44:28+00:00"
-          },
-          {
-            "title": "OpenAI's former COO is in talks to raise about $300 million for a data center energy startup",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOenVLNThYd2hxV2VEbmF6TTNXSDQyLWNORnIzRldGWHRUTkliT2c0QjE1N0lXWHB2NGZDTm53Qk8tWUs3U1cxVTR5Sm9GYzQ5c0s3N2p4cmUzeDJVOWNEemdTdXRZMjF6MFVyVlRWQTdldTg1Rko3aUxKTnRfMFZwNHlXRUdNVVBHRFE?oc=5",
-            "source": "Quartz",
-            "blurb": "Former OpenAI COO seeks $300M for a startup cutting data‑center energy use.",
-            "published": "2026-12-09T13:50:23+00:00"
-          },
-          {
-            "title": "ForeverLink",
-            "url": "https://www.producthunt.com/products/foreverlink",
+            "title": "TakTakBeam",
+            "url": "https://www.producthunt.com/products/taktakbeam",
             "source": "Product Hunt",
-            "blurb": "ForeverLink offers a World of Warcraft character management tool for players.",
-            "published": "2026-12-08T20:46:17+00:00"
+            "blurb": "TakTakBeam enables iPhone‑to‑Android file transfer using light.",
+            "published": "2026-12-10T07:38:56+00:00"
+          },
+          {
+            "title": "Programmable Tooltip for Mac",
+            "url": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+            "source": "Product Hunt",
+            "blurb": "Programmable Tooltip for Mac lets selected text trigger custom actions instantly.",
+            "published": "2026-12-10T02:41:47+00:00"
+          },
+          {
+            "title": "Dicta",
+            "url": "https://www.producthunt.com/products/dicta-2",
+            "source": "Product Hunt",
+            "blurb": "Dicta offers local voice‑triggered dictation for custom actions on Mac.",
+            "published": "2026-12-09T22:36:49+00:00"
           }
         ]
       }
