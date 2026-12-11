@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:15:20+05:30",
+  "generated_at": "2026-12-11T07:30:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -145,44 +145,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-10T07:30:04+05:30",
-        "headline": "New tools boost precise, real‑time control over AI‑generated video",
-        "summary": "Researchers are adding tighter spatial and timing control to video generators, making outputs more predictable and usable in real‑time apps. Recent papers introduce visual program vocabularies, digital‑twin state…",
+        "created_at": "2026-12-11T07:30:05+05:30",
+        "headline": "New benchmarks push AI evaluation across vision, robotics, and safety",
+        "summary": "Today's papers introduce diverse benchmarks that test AI on audio‑visual understanding, hardware resilience, robot autonomy, safety manipulation, industrial anomaly detection, and device performance, highlighting…",
         "items": [
           {
-            "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
-            "url": "https://arxiv.org/abs/2612.13678v1",
-            "source": "arXiv audio & video",
-            "blurb": "Program2Video lets creators script object motion and timing, fixing vague text prompts.",
-            "published": "2026-12-08T18:55:21+00:00"
+            "title": "SpectroBench: Can Vision-Language Models Read and Draw Voice?",
+            "url": "https://arxiv.org/abs/2612.15377v1",
+            "source": "arXiv evaluation",
+            "blurb": "SpectroBench tests if vision‑language models can turn audio into images, expanding multimodal evaluation.",
+            "published": "2026-12-09T17:51:22+00:00"
           },
           {
-            "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
-            "url": "https://arxiv.org/abs/2612.13701v1",
-            "source": "arXiv audio & video",
-            "blurb": "Twin-in-the-Loop keeps object states consistent across viewers in multi‑agent video worlds.",
-            "published": "2026-12-08T18:59:59+00:00"
+            "title": "Vessl AI releases GPU cluster failure response benchmark",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQM19GOW55X1pXYm5sVlZMaW9oWU9JdVM5V2h1OVA1UDZoUGFiem5vUWx4TlUyVnRYYklkRm1QVFBvUDJmMGptQ0pzaGlHZlNMOHNXRzA5T29FLWJLTjJJZGdNb2JELUFjMTU5eUllY2JPUjV2dk1nNXk3OGFRa0YzeEhIelFUc0VOdnFhODNhempENzFoS1pEcnB5aFNYNTdyNTk3Tw?oc=5",
+            "source": "디지털투데이",
+            "blurb": "Vessl AI releases a benchmark measuring GPU cluster recovery speed after failures.",
+            "published": "2026-12-10T23:50:05+00:00"
           },
           {
-            "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
-            "url": "https://arxiv.org/abs/2612.13637v1",
-            "source": "arXiv audio & video",
-            "blurb": "FORGE-Bench adds industrial task accuracy checks to video generation benchmarks.",
-            "published": "2026-12-08T18:24:07+00:00"
+            "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+            "url": "https://arxiv.org/abs/2612.15352v1",
+            "source": "arXiv evaluation",
+            "blurb": "Robot Daily Exam benchmarks self‑improving robot agents across days, emphasizing continual interaction.",
+            "published": "2026-12-09T17:36:59+00:00"
           },
           {
-            "title": "Apple Unveils FastFrames AI For Real-time Interactive Video",
-            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaVpYLUZPZ0RrS0EtMUZoNkg5UU5YTEwzYkFMNzlNYjNIa3Rua0Vndkp3djd3QkZlbmxGbG5oTzVDSWRHQ1ZkMFBadFBDbXp2QlJ1Y2F5NnBHYzJHd1dJOC1wMm1Ta1VfX3BFY2ZYVWZVSmpzc015cHV5cF82WkhKWEY1MEJ6bHoxVG1EWlJrS1FXVUQ2Q1FReVVR?oc=5",
-            "source": "Dataconomy",
-            "blurb": "Apple’s FastFrames AI enables real‑time interactive video with low latency.",
-            "published": "2026-12-09T16:18:43+00:00"
+            "title": "Hugging Face Publishes Open Standardized Run Logs for 16 EU AI Office Harmful Manipulation Benchmarks",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdzZ5ZTAxT2xTaFdMVUhMU2ZGVWkyT1prZk1sUm0xaGxhb0xGZFVXOFZQUmtLcWRTODNnV3VJdS1rQmRHcDFtSktrbWtONGNHWFJ0bzZ4eWtaYzk1VmE2Z0FVWkdmMldEZklIVUpyVUFpd1cxd1cwWVVhak90T0pVVjBPdm1zcTB5Y3dnUlprdjhpRjF5UGQ1dUMyS2hhYk9HVE51R0Y4VTNIdk9pUjJqUGdMd0RCOF9nQlRSWFV2aw?oc=5",
+            "source": "MLQ.ai",
+            "blurb": "Hugging Face shares run logs for 16 EU AI Office harmful‑manipulation benchmarks, improving transparency.",
+            "published": "2026-12-10T17:27:27+00:00"
           },
           {
-            "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
-            "url": "https://arxiv.org/abs/2612.13428v1",
-            "source": "arXiv audio & video",
-            "blurb": "Hybrid attention improves speed of autoregressive video models while keeping quality.",
-            "published": "2026-12-08T16:05:38+00:00"
+            "title": "FORGIS Releases CAFE Benchmark as 20M-Parameter Saturn Outperforms Mistral AI’s Timestral-209M in Industrial Anomaly Detection + Video",
+            "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE95al9FTXBOWXB6T1ZMajJwX2hMWkNsR2t5N1lfS0dkMVdxeUhtMkxleXdXeGI0MThLTnNv?oc=5",
+            "source": "Howl.Link",
+            "blurb": "CAFE Benchmark shows Saturn model outperforms Timestral in industrial anomaly detection video tasks.",
+            "published": "2026-12-10T08:16:24+00:00"
+          },
+          {
+            "title": "Meta says its brain AI leads five device benchmarks in a 74-task evaluation",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdzgxU3BCcElPNWFUY0ZZWWpyZkVnRzFmYjQtTzNFdnJFQXNzQzAtQS0zamJHRGVDT1dYd2FlaERLcVc3WklxNFpxUk12Q3FyV0dOUEJiRS10ZEEzTldZNGhrNXVnYUlhRzR2ZzZKbFl1SUYtYnYwZ1ZQT2l3UHNpS1owMmt1UHY1U2R2MkdiMlBlRXhHMWFRUHJpY2J6ckZoYWxkTmhoQW9VdTMxOEE?oc=5",
+            "source": "Superpower Daily",
+            "blurb": "Meta reports its brain AI tops five device benchmarks in a 74‑task evaluation.",
+            "published": "2026-12-10T01:20:00+00:00"
           }
         ]
       }
