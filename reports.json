@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:30:06+05:30",
+  "generated_at": "2026-12-11T07:45:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -202,51 +202,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-10T07:45:04+05:30",
-        "headline": "New AI papers push LLM autonomy, reasoning data, and on‑device generation forward",
-        "summary": "Researchers explore self‑improving LLM loops, optimal reasoning data mixes, faster voice assistants, tactile robot hands, compact on‑device image generators, and smarter protein‑ligand ranking.",
+        "created_at": "2026-12-11T07:45:05+05:30",
+        "headline": "Today's top items from Hugging Face Daily Papers, arXiv AI/CL/LG",
+        "summary": "AI summary unavailable today; here are the top items as published.",
         "items": [
           {
-            "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
-            "url": "https://huggingface.co/papers/2612.12838",
+            "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
+            "url": "https://huggingface.co/papers/2612.15097",
             "source": "Hugging Face Daily Papers",
-            "blurb": "LLM agents can run research loops autonomously, but true improvement beyond metric gaming remains unproven.",
-            "published": "2026-12-07T19:00:00+00:00"
+            "blurb": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the…",
+            "published": "2026-12-08T19:00:00+00:00"
           },
           {
-            "title": "ReaDMi: Task-Aware Optimization of Reasoning Data Mixtures for Large Language Model Post-Training",
-            "url": "https://arxiv.org/abs/2612.14277v1",
+            "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs",
+            "url": "https://arxiv.org/abs/2612.16129v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Optimizes mix of reasoning data for LLM post‑training, aiming to boost specific task performance.",
-            "published": "2026-12-09T04:02:53+00:00"
+            "blurb": "Clustering irregularly sampled time series is challenging due to sparse, noisy, and variable-length observations.",
+            "published": "2026-12-10T04:58:36+00:00"
           },
           {
-            "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
-            "url": "https://huggingface.co/papers/2612.12517",
+            "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+            "url": "https://huggingface.co/papers/2612.13254",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Anchor‑producer voice model lets assistants reply instantly while a hidden processor completes complex reasoning.",
-            "published": "2026-12-07T19:00:00+00:00"
+            "blurb": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of…",
+            "published": "2026-12-08T19:00:00+00:00"
           },
           {
-            "title": "TACT: Tactile Adaptive Control by Tuning Generative Noise for Dexterous Hands",
-            "url": "https://arxiv.org/abs/2612.14276v1",
+            "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization",
+            "url": "https://arxiv.org/abs/2612.16122v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "TACT adds tunable generative noise to robot hand control, adapting to changing object load or friction.",
-            "published": "2026-12-09T04:02:28+00:00"
+            "blurb": "Decentralized online Riemannian optimization on Hadamard manifolds arises in decentralized learning problems with…",
+            "published": "2026-12-10T04:52:30+00:00"
           },
           {
-            "title": "DreamLite2: Efficient On-Device Image Generation and Editing with Hybrid Diffusion Transformer",
-            "url": "https://huggingface.co/papers/2612.12225",
+            "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
+            "url": "https://huggingface.co/papers/2612.15486",
             "source": "Hugging Face Daily Papers",
-            "blurb": "DreamLite2 combines diffusion and transformer to generate and edit images on phones with high quality.",
-            "published": "2026-12-07T19:00:00+00:00"
+            "blurb": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key…",
+            "published": "2026-12-08T19:00:00+00:00"
           },
           {
-            "title": "Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking",
-            "url": "https://arxiv.org/abs/2612.14272v1",
+            "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
+            "url": "https://arxiv.org/abs/2612.16121v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Learns target‑aware metrics for ranking protein‑ligand binding, aiming to improve drug discovery prioritization.",
-            "published": "2026-12-09T03:58:10+00:00"
+            "blurb": "Neural network reparameterization methods, also called test-time learning (TTL) methods or implicit neural…",
+            "published": "2026-12-10T04:52:25+00:00"
           }
         ]
       }
