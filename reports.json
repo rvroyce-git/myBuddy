@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:00:06+05:30",
+  "generated_at": "2026-12-11T08:15:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -316,30 +316,44 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-10T08:15:03+05:30",
-        "headline": "New open-source AI tools explore small models, agents, and memory evaluation",
-        "summary": "Recent Hugging Face posts highlight rapid prototyping with compact language models, novel agent interaction methods, and a benchmark for testing agent memory recall.",
+        "created_at": "2026-12-11T08:15:06+05:30",
+        "headline": "New open‑source models for text, speech, and images emerge this week",
+        "summary": "Ideogram‑4.6‑dev adds image‑to‑image generation, Nanbeige4.3‑3B offers 3‑billion‑parameter text generation, while QVAC TranscribePsy2 and Phonon TTS improve speech tools. Olmo’s next version is also in development.",
         "items": [
           {
-            "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-            "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-            "source": "Hugging Face Blog",
-            "blurb": "Shows projects built in a day using small language models on a Lenovo ThinkStation",
-            "published": "2026-12-09T19:14:53+00:00"
+            "title": "ideogram-ai/Ideogram-4.6-dev",
+            "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev",
+            "source": "Hugging Face Trending",
+            "blurb": "Ideogram‑4.6‑dev is an image‑to‑image model from ideogram‑ai.",
+            "published": "2026-12-01T19:10:20+00:00"
           },
           {
-            "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
-            "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
-            "source": "Hugging Face Blog",
-            "blurb": "Describes CUGA agents that listen, act, and report back, illustrating interactive AI",
-            "published": "2026-12-09T17:04:49+00:00"
+            "title": "Nanbeige/Nanbeige4.3-3B",
+            "url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+            "source": "Hugging Face Trending",
+            "blurb": "Nanbeige4.3‑3B is a text‑generation model released by Nanbeige.",
+            "published": "2026-12-08T01:40:01+00:00"
           },
           {
-            "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-            "url": "https://huggingface.co/blog/recall-eval",
+            "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+            "url": "https://huggingface.co/blog/qvac/transcribepsy2",
             "source": "Hugging Face Blog",
-            "blurb": "Introduces recall-eval, a benchmark testing whether an agent's memory can retrieve answers",
-            "published": "2026-12-09T00:00:00+00:00"
+            "blurb": "QVAC TranscribePsy2, from QVAC, provides multilingual speech‑recognition.",
+            "published": "2026-12-10T09:18:08+00:00"
+          },
+          {
+            "title": "Phonon TTS now speaks 15 languages",
+            "url": "https://huggingface.co/blog/phonon-15-languages",
+            "source": "Hugging Face Blog",
+            "blurb": "Phonon TTS, from Phonon, supports 15 languages for speech synthesis.",
+            "published": "2026-12-10T00:00:00+00:00"
+          },
+          {
+            "title": "Training the next Olmo with Google Cloud TPUs",
+            "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+            "source": "Hugging Face Blog",
+            "blurb": "Next Olmo, trained on Google Cloud TPUs, is a new language model.",
+            "published": "2026-12-10T15:05:52+00:00"
           }
         ]
       }
