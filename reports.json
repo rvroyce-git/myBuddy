@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T07:00:11+05:30",
+  "generated_at": "2026-12-11T07:15:20+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -123,16 +123,16 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-10T07:15:18+05:30",
-        "headline": "Ruflo AI agent harness tops GitHub trending with 393 new stars",
-        "summary": "Ruflo lets developers deploy multi‑player AI swarms and build conversational systems. Its adaptive memory and vector search features drive interest, reflected in 393 stars added.",
+        "created_at": "2026-12-11T07:15:18+05:30",
+        "headline": "FinceptTerminal draws strong interest with thousands of stars",
+        "summary": "FinceptTerminal is a C++ finance platform offering market analytics and research tools for traders. It recently gained 448 stars, totaling 34,669, indicating high community traction.",
         "items": [
           {
-            "title": "ruvnet/ruflo",
-            "url": "https://github.com/ruvnet/ruflo",
+            "title": "Fincept-Corporation/FinceptTerminal",
+            "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
             "source": "GitHub Trending",
-            "blurb": "AI agent platform enabling swarm workflows; popular with developers building conversational assistants, gaining 393…",
-            "published": "2026-12-10T01:38:17+00:00"
+            "blurb": "Modern C++ finance app with market analytics and research tools; useful for traders and analysts.",
+            "published": "2026-12-10T08:09:22+00:00"
           }
         ]
       }
