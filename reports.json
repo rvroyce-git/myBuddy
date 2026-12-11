@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T02:00:01+05:30",
+  "generated_at": "2026-12-11T06:30:44+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-10T06:30:49+05:30",
-        "headline": "OpenAI adds safety warnings, Google expands Gemini, and more AI tools debut",
-        "summary": "OpenAI adds early violence safeguards to ChatGPT, Google rolls out Gemini 4 in coding agents, Mazda partners with OpenAI on car‑design AI, and Anthropic moves to block Claude misuse.",
+        "created_at": "2026-12-11T06:30:42+05:30",
+        "headline": "Google and OpenAI roll out new AI tools and resources",
+        "summary": "Google upgraded its SynthID Detector and added a Verify AI API, while expanding Playground globally. OpenAI released AI safety resources for human‑rights defenders and disclosed privacy details for Australian users.",
         "items": [
           {
-            "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-            "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-            "source": "OpenAI News",
-            "blurb": "OpenAI and Moonshot add in‑chat warnings and temporary pauses to curb violence.",
-            "published": "2026-12-09T18:00:00+00:00"
-          },
-          {
-            "title": "Try your Google AI Ultra plan in eligible coding agents",
-            "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+            "title": "New updates to SynthID Detector",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
             "source": "Google AI Blog",
-            "blurb": "Google lets users try Gemini 4 directly in supported coding agents via AI Ultra plan.",
-            "published": "2026-12-09T22:30:00+00:00"
+            "blurb": "Google updates SynthID Detector, adds Verify AI API for content credential checks.",
+            "published": "2026-12-10T17:00:00+00:00"
           },
           {
-            "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-            "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-            "source": "OpenAI News",
-            "blurb": "Mazda and OpenAI use AI agents to simulate crash parts and improve car aerodynamics.",
-            "published": "2026-12-09T16:00:00+00:00"
-          },
-          {
-            "title": "We’re co-designing an AI research assistant for policymakers.",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+            "title": "Playground is expanding to more countries and languages around the world.",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
             "source": "Google AI Blog",
-            "blurb": "Google co‑designs Policy Compass, an AI assistant to test draft policies in South Africa.",
-            "published": "2026-12-09T17:00:00+00:00"
+            "blurb": "Google Playground now supports 30+ new countries and 40+ languages, widening access.",
+            "published": "2026-12-10T17:00:00+00:00"
           },
           {
-            "title": "Anthropic tries to block Claude from being used to crack security systems",
-            "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-            "source": "Hacker News",
-            "blurb": "Anthropic attempts to block Claude from being used to crack security systems.",
-            "published": "2026-12-09T17:06:21+00:00"
+            "title": "Search Live adds new visual responses for your voice conversations.",
+            "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+            "source": "Google AI Blog",
+            "blurb": "Google Search Live adds visual responses to voice queries, enhancing conversational search.",
+            "published": "2026-12-10T17:00:00+00:00"
           },
           {
-            "title": "Theta – A foundation model trained on neural network weights directly",
-            "url": "https://weightspacelabs.ai/theta/",
-            "source": "Hacker News",
-            "blurb": "Theta introduces a foundation model trained directly on neural network weights.",
-            "published": "2026-12-09T14:59:58+00:00"
+            "title": "Honoring human rights defenders",
+            "url": "https://openai.com/index/honoring-human-rights-defenders",
+            "source": "OpenAI News",
+            "blurb": "OpenAI shares security guides for human‑rights defenders using AI tools.",
+            "published": "2026-12-10T14:00:00+00:00"
+          },
+          {
+            "title": "Additional privacy information for Australian users",
+            "url": "https://openai.com/policies/au-privacy-information",
+            "source": "OpenAI News",
+            "blurb": "OpenAI details personal data use for Australian users, improving transparency.",
+            "published": "2026-12-10T12:00:00+00:00"
+          },
+          {
+            "title": "Investing in San Francisco",
+            "url": "https://openai.com/index/investing-in-san-francisco-housing",
+            "source": "OpenAI News",
+            "blurb": "OpenAI commits up to $100 million in loans to aid San Francisco housing projects.",
+            "published": "2026-12-10T15:00:00+00:00"
           }
         ]
       }
