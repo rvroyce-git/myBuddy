@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T03:00:02+05:30",
+  "generated_at": "2026-12-12T06:30:48+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-11T06:30:42+05:30",
-        "headline": "Google and OpenAI roll out new AI tools and resources",
-        "summary": "Google upgraded its SynthID Detector and added a Verify AI API, while expanding Playground globally. OpenAI released AI safety resources for human‑rights defenders and disclosed privacy details for Australian users.",
+        "created_at": "2026-12-12T06:30:47+05:30",
+        "headline": "OpenAI launches GPT‑6.3 Astra as AI security and cost concerns rise",
+        "summary": "OpenAI unveiled its new GPT‑6.3 Astra model, promising lower task costs. Meanwhile, the U.S. government begins a cybersecurity review over AI threats, and Mozilla reports AI‑found bugs.",
         "items": [
           {
-            "title": "New updates to SynthID Detector",
-            "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-            "source": "Google AI Blog",
-            "blurb": "Google updates SynthID Detector, adds Verify AI API for content credential checks.",
-            "published": "2026-12-10T17:00:00+00:00"
-          },
-          {
-            "title": "Playground is expanding to more countries and languages around the world.",
-            "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-            "source": "Google AI Blog",
-            "blurb": "Google Playground now supports 30+ new countries and 40+ languages, widening access.",
-            "published": "2026-12-10T17:00:00+00:00"
-          },
-          {
-            "title": "Search Live adds new visual responses for your voice conversations.",
-            "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-            "source": "Google AI Blog",
-            "blurb": "Google Search Live adds visual responses to voice queries, enhancing conversational search.",
-            "published": "2026-12-10T17:00:00+00:00"
-          },
-          {
-            "title": "Honoring human rights defenders",
-            "url": "https://openai.com/index/honoring-human-rights-defenders",
+            "title": "Introducing GPT‑6.3 Astra",
+            "url": "https://openai.com/index/introducing-gpt-6-3-astra",
             "source": "OpenAI News",
-            "blurb": "OpenAI shares security guides for human‑rights defenders using AI tools.",
-            "published": "2026-12-10T14:00:00+00:00"
+            "blurb": "OpenAI launches GPT‑6.3 Astra, a new flagship model for demanding tasks.",
+            "published": "2026-12-11T19:00:00+00:00"
           },
           {
-            "title": "Additional privacy information for Australian users",
-            "url": "https://openai.com/policies/au-privacy-information",
+            "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+            "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
             "source": "OpenAI News",
-            "blurb": "OpenAI details personal data use for Australian users, improving transparency.",
-            "published": "2026-12-10T12:00:00+00:00"
+            "blurb": "Mozilla used GPT‑6 Cyber to uncover 146 Firefox bugs, speeding bug‑fix process.",
+            "published": "2026-12-11T00:00:00+00:00"
           },
           {
-            "title": "Investing in San Francisco",
-            "url": "https://openai.com/index/investing-in-san-francisco-housing",
-            "source": "OpenAI News",
-            "blurb": "OpenAI commits up to $100 million in loans to aid San Francisco housing projects.",
-            "published": "2026-12-10T15:00:00+00:00"
+            "title": "Trump launches federal cybersecurity review as artificial intelligence threats target state systems | Hindustan Times",
+            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPbFp4eUpBbWIzQklmbHpNWDQ1U1RWVkp0QTlHLTRfWEJpYUROMnRIWUFvbU1ZN3lOMk4xR2tSVWNTNGlzU0NRdXdZUnNrZlV6WXg1c0VkRjJUN3JSc3BlcXlzRUJiRXVPcTR3cXlBTEw2OW4zcHdYUzRReThWMUU4UTN5anU5WVlxYnVGek5ZeWlqVlJOQ3J4akJfcUFVRUFLS0U4SDZ0Y0RXb1B5ZU5XQkhCSGZkbmI5LXlZU25qUjg0eGpubTBOM25ZR1pKazA2MmlGWnZjV1lCcDg4OWlQek14RVdlN2t4OXh5RFBhYmxaeEpzVXYzbnNGT19ScFXSAYQCQVVfeXFMTnMtV2FRV2hmdTB3bVpVWGl2OEo4bDRFS0Y3ZVF4Tzk4LWFJNVFwbFdsVDg1R2Q4LTM3Zk5BY0JDQ0JTaFpYaHp3SmlfckpBLUlqc0lhTWRVSDJKX0FaZkZvV1J0bDlNOW9RcGtlcEFfRnNmeVBJd2VQSVc3VEJJTGJEN0pkcWV2UGZHellrUHZZd0Q0cXRSZklfXzJOTW05WFV1VlRrSlgxQUV6a0dRYW80VTdpeURIWE1ieFVaZmJialh2cS1zMjdTQURWYzJoaVZaNGpYaUUydTFjR3M2dnNnQ2FsWHloWkhTVzFTeHZNNFJTRHVrTDNjMVo0SmFSR0FDOS0?oc=5",
+            "source": "Hindustan Times",
+            "blurb": "Trump initiates federal cybersecurity review as AI threats target state systems.",
+            "published": "2026-12-12T00:34:41+00:00"
+          },
+          {
+            "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+            "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+            "source": "Hacker News",
+            "blurb": "GPT‑6.3 Astra costs about four times less per task than Claude Fable 5.2.",
+            "published": "2026-12-11T21:12:51+00:00"
+          },
+          {
+            "title": "'Safety needs to catch up': Microsoft president urges action on AI risks",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS3hzUDZyTnBtQk1rMi14V1Z1WjhWNlpZVUt4WVFLYzJBeENqYzIyOUI0N3FQWDNLN1pCb0MzbGw0b3N5NDM3RUdrcHBvVVBHV2RPR2hpTXZKelFETEU1WXZXOTZRQVk2VWxrZlF6aGxCNVFvdnpoZTMzaG51UEx2T0VDLW5OaG1jWWo5ZkNwRlhkejhvWXNXQ1NKSFRGWjYtX29laXd3?oc=5",
+            "source": "PBS",
+            "blurb": "Microsoft president calls for faster AI safety measures amid rising risks.",
+            "published": "2026-12-11T23:50:54+00:00"
+          },
+          {
+            "title": "Market volatility and regulatory scrutiny impact artificial intelligence sector",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUm5aVU9uMGY2YU1VR3BRU1VDMjlNZ2h5X245SFg0bERSaWRTM1NFOExJMGtfYW9QY19LbEV5dUo1YUN6Wm1PcmhJcy1FaFRNa2NYLWc1Q1hmOXVfMDBtUnZZUXZySTNSVU9JOXZTbDYzT1IwQngzWHRqX2t3OG8wZWZRTnlJS2J1QkQyRDJIb29XTFB1eTh3M0pkSHRsaVdjeEUxT1AyU05sNFVZR1E?oc=5",
+            "source": "SC Media",
+            "blurb": "Market volatility and tighter regulation are pressuring the AI sector.",
+            "published": "2026-12-11T23:19:10+00:00"
           }
         ]
       }
