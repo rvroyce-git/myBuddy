@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:00:09+05:30",
+  "generated_at": "2026-12-12T07:45:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -195,51 +195,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-11T07:45:05+05:30",
-        "headline": "Today's top items from Hugging Face Daily Papers, arXiv AI/CL/LG",
-        "summary": "AI summary unavailable today; here are the top items as published.",
+        "created_at": "2026-12-12T07:45:04+05:30",
+        "headline": "New AI papers push 3D coding, latent knowledge, and autonomous research forward",
+        "summary": "Researchers code 3D scenes for editing, examine hidden knowledge in large models, add physics to video generation, predict electron densities, learn robot actions from internet videos, and test agents that train new AI…",
         "items": [
           {
-            "title": "WeMM-Embedding-Omni: Pushing the Embedding Frontier Across Modalities, Tasks, and Scales",
-            "url": "https://huggingface.co/papers/2612.15097",
+            "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+            "url": "https://huggingface.co/papers/2612.17181",
             "source": "Hugging Face Daily Papers",
-            "blurb": "In this report, we present WeMM-Embedding-Omni, a family of universal omnimodal embedding models that advances the…",
-            "published": "2026-12-08T19:00:00+00:00"
+            "blurb": "3D coding treats scenes as programs, enabling easier editing and manufacturing.",
+            "published": "2026-12-09T19:00:00+00:00"
           },
           {
-            "title": "Generative Clustering of Irregularly Sampled Time Series with Latent ODEs",
-            "url": "https://arxiv.org/abs/2612.16129v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Clustering irregularly sampled time series is challenging due to sparse, noisy, and variable-length observations.",
-            "published": "2026-12-10T04:58:36+00:00"
-          },
-          {
-            "title": "Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
-            "url": "https://huggingface.co/papers/2612.13254",
+            "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+            "url": "https://huggingface.co/papers/2612.17246",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Coding agents are increasingly expected to build software from scratch, working from a natural language description of…",
-            "published": "2026-12-08T19:00:00+00:00"
+            "blurb": "Authors reveal large models hide knowledge, defining and measuring this latent knowledge.",
+            "published": "2026-12-09T19:00:00+00:00"
           },
           {
-            "title": "Nearly Optimal Regret for Decentralized Online Riemannian Optimization",
-            "url": "https://arxiv.org/abs/2612.16122v1",
+            "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+            "url": "https://arxiv.org/abs/2612.17344v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Decentralized online Riemannian optimization on Hadamard manifolds arises in decentralized learning problems with…",
-            "published": "2026-12-10T04:52:30+00:00"
+            "blurb": "SoPhy uses self‑distillation to make video diffusion output obey physical motion rules.",
+            "published": "2026-12-10T18:59:55+00:00"
           },
           {
-            "title": "CROSSBOW: Efficient Cross-gated 4D Representation Refinement Built On Frozen Weights for High-Resolution Reconstruction",
-            "url": "https://huggingface.co/papers/2612.15486",
+            "title": "Learning Electron Densities for Quantum-Informed Modeling of Biological Systems",
+            "url": "https://arxiv.org/abs/2612.17340v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "New model predicts electron densities, aiming to speed quantum‑informed biology simulations.",
+            "published": "2026-12-10T18:59:51+00:00"
+          },
+          {
+            "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+            "url": "https://huggingface.co/papers/2612.16918",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Recovering fine geometric detail such as thin structures and sharp object boundaries from videos remains a key…",
-            "published": "2026-12-08T19:00:00+00:00"
+            "blurb": "MiDiVLA learns latent robot actions from unlabeled internet videos, reducing need for teleoperation.",
+            "published": "2026-12-09T19:00:00+00:00"
           },
           {
-            "title": "Understanding Neural Network Reparameterization in Geophysical Inversion from an Optimization Perspective",
-            "url": "https://arxiv.org/abs/2612.16121v1",
+            "title": "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+            "url": "https://arxiv.org/abs/2612.17333v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Neural network reparameterization methods, also called test-time learning (TTL) methods or implicit neural…",
-            "published": "2026-12-10T04:52:25+00:00"
+            "blurb": "Mini‑Frontier‑Lab tests agents that can autonomously train language models from scratch.",
+            "published": "2026-12-10T18:59:30+00:00"
           }
         ]
       }
