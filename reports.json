@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T07:00:08+05:30",
+  "generated_at": "2026-12-13T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -245,51 +245,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-12T08:00:05+05:30",
-        "headline": "AI tools and disaster-fighting startup dominate latest launch and funding news",
-        "summary": "Prime Minute secured $24.5M to deploy autonomous water canisters for early wildfire suppression, while Blue Origin led a $10 billion Series A wave. New AI coding, wallpaper, SQL, and work agents also launched.",
+        "created_at": "2026-12-13T08:00:05+05:30",
+        "headline": "OpenAI launches GPT-6.3 Astra as AI capabilities expand",
+        "summary": "OpenAI unveiled GPT-6.3 Astra, a multimodal AI that sees, hears, and works longer. Meanwhile, Indian drone maker Raphe mPhibr became a defence unicorn, and several AI and fintech startups secured funding.",
         "items": [
           {
-            "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-            "url": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-            "source": "TechCrunch Startups",
-            "blurb": "Prime Minute raised $24.5M to drop self‑steering water/foam canisters, fighting wildfires early.",
-            "published": "2026-12-11T06:13:00+00:00"
-          },
-          {
-            "title": "Blue Origin’s $10 billion Series A leads U.S. startup funding",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdi1NcEc4Rm9pX2RreHNGUGYyM0VaNlpPdks2RC1lbmdQSlZNZTBBdWt4NHQtRnJXcTROTHdyTXVrc3p0NTBJalhTdl9HU3B2cWVNWWRxR0tTWTJLRmpQYzN5NlFIelVqeVpFcXZnUXV4bE11WXZ2cHRxQmstdFd0MVFJMmNSVGFHdWZXUEtyZ09zOUtqdHk2TGkzTWU1Sko4?oc=5",
-            "source": "Traders Union",
-            "blurb": "Blue Origin led a $10 billion Series A, the largest U.S. startup funding round.",
-            "published": "2026-12-11T19:11:48+00:00"
-          },
-          {
-            "title": "Lumo Code",
-            "url": "https://www.producthunt.com/products/proton-2",
+            "title": "GPT-6.3 Astra",
+            "url": "https://www.producthunt.com/products/openai",
             "source": "Product Hunt",
-            "blurb": "Lumo Code offers private AI coding assistance directly in your terminal.",
-            "published": "2026-12-11T07:10:11+00:00"
+            "blurb": "GPT-6.3 Astra: multimodal AI that sees, hears, and runs for hours, expanding toolset.",
+            "published": "2026-12-11T21:25:35+00:00"
           },
           {
-            "title": "Pane",
-            "url": "https://www.producthunt.com/products/pane-3",
-            "source": "Product Hunt",
-            "blurb": "Pane turns your Mac data into living abstract‑art wallpaper.",
-            "published": "2026-12-11T05:13:13+00:00"
+            "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the…",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
+            "source": "Google News Startups",
+            "blurb": "Raphe mPhibr raises Rs 200 crore Series C, valued $2.25B, becoming India’s first defence‑tech unicorn.",
+            "published": "2026-12-12T11:27:02+00:00"
           },
           {
-            "title": "Superintendent",
-            "url": "https://www.producthunt.com/products/superintendent-app",
+            "title": "SoloRiff",
+            "url": "https://www.producthunt.com/products/soloriff",
             "source": "Product Hunt",
-            "blurb": "Superintendent is a desktop SQL app that works with AI for CSVs and databases.",
-            "published": "2026-12-11T03:12:33+00:00"
+            "blurb": "SoloRiff launches proactive AI sales agent that finds leads, runs demos, and closes deals.",
+            "published": "2026-12-11T15:43:21+00:00"
           },
           {
-            "title": "Claude Duet",
-            "url": "https://www.producthunt.com/products/claude",
+            "title": "Corporate banking startup TBX raises $30 million in Series C funding",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFZJb3RTcVVzSEMtZEtUQWtCbWRkcG9rTlVCMzVIRHJNWUJubXBmTXNjWWVreWZFeTdOUy1vbkFSckhLSzJzMzFoR3ptSkUtd1hnU3ZrWEJZTFhCSTdUVXVXQ25uR3dSTklzb19GbDhrbjlZaFRvWWVITGZpcFozTV8wMFlUVFJMeTZYeE1HRFB4QmJSbEZTdXB2Y3pUbUVIdXhjWmVJOVpwb0dpVlE?oc=5",
+            "source": "India News Network",
+            "blurb": "TBX secures $30 million Series C to expand corporate banking platform for businesses.",
+            "published": "2026-12-12T07:35:24+00:00"
+          },
+          {
+            "title": "Roma",
+            "url": "https://www.producthunt.com/products/roma-2",
             "source": "Product Hunt",
-            "blurb": "Claude Duet is a proactive AI agent designed to help with work tasks.",
-            "published": "2026-12-11T00:59:43+00:00"
+            "blurb": "Roma offers AI‑agent to‑do lists, helping manage tasks across multiple agents.",
+            "published": "2026-12-11T15:47:27+00:00"
+          },
+          {
+            "title": "POKO",
+            "url": "https://www.producthunt.com/products/poko",
+            "source": "Product Hunt",
+            "blurb": "POKO presents a pet‑cat themed product with superpower features for fun interaction.",
+            "published": "2026-12-12T07:15:34+00:00"
           }
         ]
       }
