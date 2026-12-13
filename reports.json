@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T08:00:06+05:30",
+  "generated_at": "2026-12-13T08:15:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -302,16 +302,16 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-12T08:15:03+05:30",
-        "headline": "Ideogram-4.6-dev-Comfy emerges as a popular open-source image-to-image model",
-        "summary": "Among recent Hugging Face updates, only Ideogram-4.6-dev-Comfy is a new open-source model, designed for image-to-image generation and already gaining traction.",
+        "created_at": "2026-12-13T08:15:02+05:30",
+        "headline": "New text-to-audio model ACE-Music gains traction",
+        "summary": "ACE-Music-V1-Flash lets users turn text into music and has quickly gathered downloads and likes.",
         "items": [
           {
-            "title": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-            "url": "https://huggingface.co/ideogram-ai/Ideogram-4.6-dev-Comfy",
+            "title": "ACE-Music/ACE-Music-V1-Flash",
+            "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
             "source": "Hugging Face Trending",
-            "blurb": "Ideogram-4.6-dev-Comfy: image-to-image model, trending on Hugging Face with many downloads",
-            "published": "2026-12-07T17:02:52+00:00"
+            "blurb": "Text-to-audio model for generating music from prompts, popular on Hugging Face.",
+            "published": "2026-12-11T04:24:00+00:00"
           }
         ]
       }
