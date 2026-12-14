@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T07:45:06+05:30",
+  "generated_at": "2026-12-14T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -231,51 +231,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-13T08:00:05+05:30",
-        "headline": "OpenAI launches GPT-6.3 Astra as AI capabilities expand",
-        "summary": "OpenAI unveiled GPT-6.3 Astra, a multimodal AI that sees, hears, and works longer. Meanwhile, Indian drone maker Raphe mPhibr became a defence unicorn, and several AI and fintech startups secured funding.",
+        "created_at": "2026-12-14T08:00:04+05:30",
+        "headline": "New AI‑powered tools and Mac apps dominate recent startup launches",
+        "summary": "Several startups unveiled products this week, from voice‑driven postcards to privacy‑focused browsers and AI verification tools. All target niche user needs without requiring subscriptions.",
         "items": [
           {
-            "title": "GPT-6.3 Astra",
-            "url": "https://www.producthunt.com/products/openai",
+            "title": "LittlePost",
+            "url": "https://www.producthunt.com/products/littlepost",
             "source": "Product Hunt",
-            "blurb": "GPT-6.3 Astra: multimodal AI that sees, hears, and runs for hours, expanding toolset.",
-            "published": "2026-12-11T21:25:35+00:00"
+            "blurb": "LittlePost lets you speak to your phone to send a real photo postcard, simplifying mailed greetings.",
+            "published": "2026-12-12T13:58:34+00:00"
           },
           {
-            "title": "Noida-based drone maker Raphe mPhibr has raised Rs 200 crore (about $21.6 million) in its Series C funding round at a valuation of $2.25 billion, making it India's first defencetech unicorn and the…",
-            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9YcC1RYmJ6SDRWcTFCU1M0TXluTnBwVEFRcGNraW9BS1BKTVFmUGRRTkRaUTdFWHEwUUJFZWV4VFlFVTJYSEZGZkVkZjFCUl9YbWc?oc=5",
-            "source": "Google News Startups",
-            "blurb": "Raphe mPhibr raises Rs 200 crore Series C, valued $2.25B, becoming India’s first defence‑tech unicorn.",
-            "published": "2026-12-12T11:27:02+00:00"
-          },
-          {
-            "title": "SoloRiff",
-            "url": "https://www.producthunt.com/products/soloriff",
+            "title": "Kite",
+            "url": "https://www.producthunt.com/products/kite-14",
             "source": "Product Hunt",
-            "blurb": "SoloRiff launches proactive AI sales agent that finds leads, runs demos, and closes deals.",
-            "published": "2026-12-11T15:43:21+00:00"
+            "blurb": "Kite offers a calm, private, sidebar‑first browser for Mac, addressing distractions and data‑privacy concerns.",
+            "published": "2026-12-12T08:28:57+00:00"
           },
           {
-            "title": "Corporate banking startup TBX raises $30 million in Series C funding",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOaFZJb3RTcVVzSEMtZEtUQWtCbWRkcG9rTlVCMzVIRHJNWUJubXBmTXNjWWVreWZFeTdOUy1vbkFSckhLSzJzMzFoR3ptSkUtd1hnU3ZrWEJZTFhCSTdUVXVXQ25uR3dSTklzb19GbDhrbjlZaFRvWWVITGZpcFozTV8wMFlUVFJMeTZYeE1HRFB4QmJSbEZTdXB2Y3pUbUVIdXhjWmVJOVpwb0dpVlE?oc=5",
-            "source": "India News Network",
-            "blurb": "TBX secures $30 million Series C to expand corporate banking platform for businesses.",
-            "published": "2026-12-12T07:35:24+00:00"
-          },
-          {
-            "title": "Roma",
-            "url": "https://www.producthunt.com/products/roma-2",
+            "title": "CabinCRM",
+            "url": "https://www.producthunt.com/products/cabincrm",
             "source": "Product Hunt",
-            "blurb": "Roma offers AI‑agent to‑do lists, helping manage tasks across multiple agents.",
-            "published": "2026-12-11T15:47:27+00:00"
+            "blurb": "CabinCRM is a simple, one‑time‑purchase CRM for Mac users, helping them manage contacts without subscription fees.",
+            "published": "2026-12-12T09:01:27+00:00"
           },
           {
-            "title": "POKO",
-            "url": "https://www.producthunt.com/products/poko",
+            "title": "DocsAlot Support Widget",
+            "url": "https://www.producthunt.com/products/docsalot-2",
             "source": "Product Hunt",
-            "blurb": "POKO presents a pet‑cat themed product with superpower features for fun interaction.",
-            "published": "2026-12-12T07:15:34+00:00"
+            "blurb": "DocsAlot Support Widget adds AI‑generated answers from your documentation directly on your site, improving customer…",
+            "published": "2026-12-11T22:23:47+00:00"
+          },
+          {
+            "title": "Free AI Mastering",
+            "url": "https://www.producthunt.com/products/free-ai-mastering",
+            "source": "Product Hunt",
+            "blurb": "Free AI Mastering runs AI models in the browser, letting users experiment without uploading data.",
+            "published": "2026-12-12T06:51:14+00:00"
+          },
+          {
+            "title": "Aucert",
+            "url": "https://www.producthunt.com/products/aucert",
+            "source": "Product Hunt",
+            "blurb": "Aucert provides AI agents that verify each mobile app release, ensuring compliance and quality before launch.",
+            "published": "2026-12-11T17:21:37+00:00"
           }
         ]
       }
