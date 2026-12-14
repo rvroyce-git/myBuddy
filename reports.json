@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:30:47+05:30",
+  "generated_at": "2026-12-14T07:00:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,44 +66,23 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-13T07:00:06+05:30",
-        "headline": "Ledger flaw and Windows backdoor top urgent threats for personal users",
-        "summary": "A signing flaw in Ledger wallets can expose private keys, and a new Windows backdoor called ShadowWraith runs malicious code in memory. Update devices and watch for suspicious activity.",
+        "created_at": "2026-12-14T07:00:05+05:30",
+        "headline": "Phishing campaign exploits Nepal flood lures; Cloudflare DNS to leave Belgium",
+        "summary": "A China-linked group is sending flood‑related spear‑phishing emails to Tibetan targets, and Cloudflare will end its 1.1.1.1 DNS service in Belgium next year.",
         "items": [
           {
-            "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
-            "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+            "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+            "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
             "source": "The Hacker News",
-            "blurb": "Ledger signing flaw risks private keys; update to app version 2.6.0 and move funds.",
-            "published": "2026-12-12T11:48:35+00:00"
+            "blurb": "Flood‑related phishing emails target Tibetan groups; watch for suspicious links.",
+            "published": "2026-12-13T06:14:43+00:00"
           },
           {
-            "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-            "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-            "source": "The Hacker News",
-            "blurb": "ShadowWraith Windows backdoor compiles C# in memory; ensure OS patches and monitor for anomalies.",
-            "published": "2026-12-12T09:44:28+00:00"
-          },
-          {
-            "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-            "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-            "source": "The Hacker News",
-            "blurb": "NemesIIS flaw lets AI hunt ASP.NET keys; apply Microsoft patches and rotate secrets.",
-            "published": "2026-12-12T10:10:06+00:00"
-          },
-          {
-            "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-            "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
-            "source": "The Hacker News",
-            "blurb": "HashiCorp HCP Terraform breach affected a small customer set; watch for service updates.",
-            "published": "2026-12-12T10:53:27+00:00"
-          },
-          {
-            "title": "EVE Online data breach exposes players' real-world identities",
-            "url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+            "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+            "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
             "source": "BleepingComputer",
-            "blurb": "EVE Online breach links characters to real identities; beware phishing targeting gamers.",
-            "published": "2026-12-12T17:50:56+00:00"
+            "blurb": "Cloudflare will discontinue 1.1.1.1 DNS in Belgium on Jan 2 2027.",
+            "published": "2026-12-13T15:26:13+00:00"
           }
         ]
       }
