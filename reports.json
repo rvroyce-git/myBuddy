@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T09:45:08+05:30",
+  "generated_at": "2026-12-14T06:30:47+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,44 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-13T06:30:43+05:30",
-        "headline": "OpenAI claims math proofs as revenue slows and governments confront AI‑driven cyber threats",
-        "summary": "OpenAI announced tentative proofs for the Extended Riemann Hypothesis and Schanuel’s conjecture, while reporting a revenue slowdown. Australia and Switzerland are addressing rising AI‑enabled cyber threats.",
+        "created_at": "2026-12-14T06:30:45+05:30",
+        "headline": "AI agent cracks HDMI encryption, exposing video security flaw",
+        "summary": "An AI tool broke HDMI’s HDCP 2.x protection, while rising AI demand pushes computer prices up 10.5% and leaders urge firms to address cyber‑threats.",
         "items": [
           {
-            "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-            "url": "https://math.mit.edu/~drew/erh/",
+            "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+            "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
             "source": "Hacker News",
-            "blurb": "OpenAI says its system produced a proof of the Extended Riemann Hypothesis, a major math milestone.",
-            "published": "2026-12-12T22:48:46+00:00"
+            "blurb": "AI agent breaks HDMI HDCP 2.x encryption, exposing vulnerability in video protection.",
+            "published": "2026-12-12T21:18:38+00:00"
           },
           {
-            "title": "OpenAI claims a proof of Schanuel's conjecture [pdf]",
-            "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
+            "title": "Computer Prices Jump 10.5% Amid Rising AI Demand",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0gtb3R0QUM4aVptcjdKWlBZWjBfSW1IRTR1amg0eDRVTEtrLWdjQ2JnWFZFVzhzNnV5NjFMYzc1UUhEN3J2bVpueTBIaHhfLXg1Y3pzcEZ0MWVjRUROTlZFMURVSjA1cm5KQ3RlVnJsVE55M2IxZmQxZTdvQnlRanJ4RHBsZ2RneEd0X3JLVE5YOEZjdVY4aEEzbEEtTzJpM3F2QkM3MERVU0pxZlRXY1RhYw?oc=5",
+            "source": "PYMNTS.com",
+            "blurb": "Computer prices rise 10.5% as AI demand drives hardware shortages.",
+            "published": "2026-12-14T00:17:39+00:00"
+          },
+          {
+            "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2hhUVJYSWh5NTB1bXFqV3dHY0hSWElZSW9OdUJWSERtOXRzUm9VMmxsV3l1NUxNMW9OMU1HaHZ6NnBWbWNfaG1vdU1WVEZCZm1qS2lmNzVHckFPVHZ6LS15bERpLVYxMEtiZDI0eG9GUjFsd2NvWC1TR0xjVWZ6aEI3T3FUWmFjV0lEdkdWQTdZX0E?oc=5",
+            "source": "The Guardian",
+            "blurb": "World leaders press AI firms to provide solutions against cyber‑attacks at G20 summit.",
+            "published": "2026-12-14T00:51:00+00:00"
+          },
+          {
+            "title": "DH Interview | AI agents should be subject to the same security rigour as human users: Santha Subramoni",
+            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc0lST3FSc1UyX3otVllCZW5mUU83UWlpR2NoY3IxMU1OZTdMbmkwVXFoM0J5T3FrYVlPN2kydWs0X042NTBYQl9NTjNtdE14MFpid1RHRmI0ZDdtN0xJaGdfU25STElEczhwcUZLTFg3U0Qya2RxSzJSMFNhLTI4c2dhN3BfOEhXcUJPSDBYZFc1blFIUzNOaVE4eFhIdTlxTGFSX0xxaVNMQ0V6SHJmWGtTOHZBV0tHZ2h1TmZUbVdFRkM0UElLRXFCemdfSjNXTWlSUTdXaDVOSElFdy0temNsUkV0MnBzR0FEcVF0M1kwUExEUXJ0UVR2OXJnMGNhM3c?oc=5",
+            "source": "Deccan Herald",
+            "blurb": "Interview calls for AI agents to face security standards equal to human users.",
+            "published": "2026-12-13T22:54:42+00:00"
+          },
+          {
+            "title": "Geneva Dialogues on Artificial Intelligence and the Environment",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWHMzRWlaNHBGaGxSbHdiU3FxaVBRZkNLc2ZjLVNONW53aWNqNzhSSFE0VDJQcUN0X25mOG9paE9rOUFVUlNkcjA1ZWkwbjRzYnVic0wyN0ROZE92eHgtUm56aTRrc1pzcUl2Z2hEc1FINEY5SU5mZENoclhYelFHZ1AtZnNQT2h2VTBOQlFBb3B1T1hacVZ1Vm1CWWFwRERJcHA0RFQ3S3hCYUxaX0x5SGVvNWMzdlpLSDZVSGJoNno?oc=5",
+            "source": "Geneva Environment Network",
+            "blurb": "Geneva hosts talks on AI’s impact on environment, shaping policy discussions.",
+            "published": "2026-12-13T22:41:47+00:00"
+          },
+          {
+            "title": "AI is writing the equivalent of the public internet every 15 days",
+            "url": "https://www.sid.ai/research/llm-output-vs-human-text",
             "source": "Hacker News",
-            "blurb": "OpenAI also claims a proof of Schanuel’s conjecture, another long‑standing mathematical problem.",
-            "published": "2026-12-12T21:35:37+00:00"
-          },
-          {
-            "title": "OpenAI reportedly sees major revenue slowdown",
-            "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-            "source": "Hacker News",
-            "blurb": "OpenAI reports a significant slowdown in revenue growth, raising concerns for investors.",
-            "published": "2026-12-12T21:00:02+00:00"
-          },
-          {
-            "title": "Australia’s Albanese to Discuss Cyberattacks With AI Leaders",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUjJOZGFqQ2tyc0JIckhqWW9USWhOcUxTdXV2ZXBpLUw0cDdmTm0xWk10Z1VMc0xEY3RLWDdITDhUM3NNQzVBN0Y3bG40UmJhLTRaZDdTSHpSYkczT3lUNXdXeGRYWXdUOU1FemFad3NfR3JMcXlPbGVhRVpCaGRQR3pyTUVnek4wVnFJR3g0Y2Nocng4bVByTHpKV21RWkV2SUxIcEJ4Z2ZFSHVrMFNNWA?oc=5",
-            "source": "Bloomberg",
-            "blurb": "Australian PM Albanese will meet AI leaders to discuss defending against AI‑powered cyberattacks.",
-            "published": "2026-12-13T00:07:00+00:00"
-          },
-          {
-            "title": "Switzerland faces wave of cyberattacks as artificial intelligence boosts hackers’ operations",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXd3N1VZRnJwa0c3dFp3allld1NlVVJ2NXdYWTViV2FzTll3emdDZWdsaWdXdnB4UGRIN2Z3UV85bEtOYjJsM2twM1AxcGZUcEQxMktIVXBjQkEyb1E1WVRJem56Q09scUhoWG1Lc3FrVUJvZU9mN1ZFVE5fSGVIMjBCX3d4S3o3b1VQNFdWbnZDS1VTTzZ6Q1llNE9NNlhfN2VvX2FrS1hEcmVwYmEzc2dLUHQ2X1F5?oc=5",
-            "source": "www.dukagjini.com",
-            "blurb": "Switzerland sees a surge in AI‑enhanced cyberattacks, prompting heightened security alerts.",
-            "published": "2026-12-12T21:00:11+00:00"
+            "blurb": "AI reportedly generates content equal to the public internet every two weeks.",
+            "published": "2026-12-13T19:06:06+00:00"
           }
         ]
       }
