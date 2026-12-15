@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:00:10+05:30",
+  "generated_at": "2026-12-15T07:30:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -145,51 +145,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-14T07:30:04+05:30",
-        "headline": "Retrieval‑Augmented Generation boosts AI knowledge but opens new security and design challenges",
-        "summary": "RAG lets language models pull in up‑to‑date facts from external sources, improving accuracy. Today’s papers show novel architectures, chemistry verification, and emerging security risks.",
+        "created_at": "2026-12-15T07:30:04+05:30",
+        "headline": "AI agents are expanding from robot tasks to economics and scientific discovery",
+        "summary": "Today's papers show agents tackling long‑term robot work, learning from video, internalising social norms, and being benchmarked for economic roles, while also aiding polymer design.",
         "items": [
           {
-            "title": "A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic…",
-            "url": "https://arxiv.org/abs/2612.16054v1",
-            "source": "arXiv RAG",
-            "blurb": "A four‑layer neurosymbolic architecture combines n‑grams, soft cosine, lexical functions, and arithmetic for local RAG.",
-            "published": "2026-12-10T03:47:35+00:00"
+            "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+            "url": "https://arxiv.org/abs/2612.19034v1",
+            "source": "arXiv agents",
+            "blurb": "PLAMI combines vision‑language‑action models with general‑purpose reasoning to improve long‑horizon robot manipulation.",
+            "published": "2026-12-11T18:59:41+00:00"
           },
           {
-            "title": "The Knowledge-Context Protocol for Chemistry",
-            "url": "https://arxiv.org/abs/2612.16751v1",
-            "source": "arXiv RAG",
-            "blurb": "RAG supplies missing chemistry knowledge, enabling verifiable answers beyond model training data.",
-            "published": "2026-12-10T13:28:01+00:00"
+            "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+            "url": "https://arxiv.org/abs/2612.19032v1",
+            "source": "arXiv agents",
+            "blurb": "Visual Thought Action Model grounds video models for closed‑loop robot control, cutting costly demos.",
+            "published": "2026-12-11T18:59:17+00:00"
           },
           {
-            "title": "BadRoute: Content-Agnostic Backdoor Attacks on Vision-Language Retrieval-Augmented Generation",
-            "url": "https://arxiv.org/abs/2612.16247v1",
-            "source": "arXiv RAG",
-            "blurb": "Vision‑language RAG pipelines expose a backdoor attack surface via malicious knowledge bases.",
-            "published": "2026-12-10T07:08:13+00:00"
+            "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
+            "url": "https://arxiv.org/abs/2612.19031v1",
+            "source": "arXiv agents",
+            "blurb": "Research asks if agents can internalise norms, continuing proper behavior after enforcement stops.",
+            "published": "2026-12-11T18:59:07+00:00"
           },
           {
-            "title": "DP-RAG: Dual-Database Document Supply-Chain Poisoning in Retrieval-Augmented Generation",
-            "url": "https://arxiv.org/abs/2612.15364v1",
-            "source": "arXiv RAG",
-            "blurb": "DP‑RAG reveals dual‑database poisoning risks that can corrupt RAG’s document supply chain.",
-            "published": "2026-12-09T17:44:29+00:00"
+            "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
+            "url": "https://arxiv.org/abs/2612.19026v1",
+            "source": "arXiv agents",
+            "blurb": "AτA benchmark evaluates agents in multi‑user economic scenarios, beyond single‑user task tests.",
+            "published": "2026-12-11T18:58:44+00:00"
           },
           {
-            "title": "Coling-UniA at GermEval 2025 Shared Task on Candy Speech Detection: Retrieval Augmented Generation for Identifying Expressions of Positive Attitudes in German YouTube Comments",
-            "url": "https://arxiv.org/abs/2612.17109v1",
-            "source": "arXiv RAG",
-            "blurb": "RAG applied to German YouTube comments identifies positive attitudes, improving candy speech detection.",
-            "published": "2026-12-10T17:02:58+00:00"
+            "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+            "url": "https://arxiv.org/abs/2612.19022v1",
+            "source": "arXiv agents",
+            "blurb": "PolyCoSci uses a recurrent agent to explore polymer designs via molecular dynamics simulations.",
+            "published": "2026-12-11T18:57:36+00:00"
           },
           {
-            "title": "Can Coding Agents Build Search Engines?",
-            "url": "https://arxiv.org/abs/2612.16984v1",
-            "source": "arXiv RAG",
-            "blurb": "Coding agents are benchmarked on building search engines, testing RAG’s autonomous tool creation.",
-            "published": "2026-12-10T15:59:56+00:00"
+            "title": "For personal AI agents, trust and partners matter more than ad spend",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqVUEzbjI1Y0M5SXV3YnhDRmZVZDM1RkF5MkktWHBzVXVMQVV2a3VzNGtyTkswRGluR2JXRDE5REFKdU1odmRaMlNCRUxuN1hZM3I3c1RJbXV2T1o3ajBB?oc=5",
+            "source": "K-EnterTech Hub",
+            "blurb": "Trust and partner relationships matter more than advertising spend for personal AI agents.",
+            "published": "2026-12-15T00:55:55+00:00"
           }
         ]
       }
