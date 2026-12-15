@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:30:49+05:30",
+  "generated_at": "2026-12-15T07:00:10+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,23 +66,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-14T07:00:05+05:30",
-        "headline": "Phishing campaign exploits Nepal flood lures; Cloudflare DNS to leave Belgium",
-        "summary": "A China-linked group is sending flood‑related spear‑phishing emails to Tibetan targets, and Cloudflare will end its 1.1.1.1 DNS service in Belgium next year.",
+        "created_at": "2026-12-15T07:00:08+05:30",
+        "headline": "Active attacks target Microsoft 365, email clients, and popular plugins",
+        "summary": "Microsoft 365 email spoofing, compromised Mailbird installer, and WordPress and Zotero supply‑chain hacks pose immediate risks. Update, verify sources, and monitor for phishing.",
         "items": [
           {
-            "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-            "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+            "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+            "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
             "source": "The Hacker News",
-            "blurb": "Flood‑related phishing emails target Tibetan groups; watch for suspicious links.",
-            "published": "2026-12-13T06:14:43+00:00"
+            "blurb": "Microsoft 365 email authentication bypass lets attackers spoof 100+ brands; watch for phishing.",
+            "published": "2026-12-14T17:01:55+00:00"
           },
           {
-            "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-            "url": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+            "title": "Official Windows Mailbird installer compromised to push malware",
+            "url": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
             "source": "BleepingComputer",
-            "blurb": "Cloudflare will discontinue 1.1.1.1 DNS in Belgium on Jan 2 2027.",
-            "published": "2026-12-13T15:26:13+00:00"
+            "blurb": "Mailbird Windows installer was tampered to deliver malware; reinstall from trusted source.",
+            "published": "2026-12-14T20:59:49+00:00"
+          },
+          {
+            "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+            "source": "BleepingComputer",
+            "blurb": "Popup Maker WordPress plugin feed poisoned with malicious JavaScript; update or replace plugin.",
+            "published": "2026-12-14T21:56:54+00:00"
+          },
+          {
+            "title": "Official Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
+            "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
+            "source": "The Hacker News",
+            "blurb": "Zotero‑MCP‑Server Python package hijacked to drop Windows/macOS malware; avoid installing it.",
+            "published": "2026-12-14T13:16:08+00:00"
+          },
+          {
+            "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+            "url": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+            "source": "BleepingComputer",
+            "blurb": "Unpatched critical fastcore Python library flaw remains exploitable; monitor for patches.",
+            "published": "2026-12-14T19:32:22+00:00"
+          },
+          {
+            "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
+            "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+            "source": "The Hacker News",
+            "blurb": "Akira ransomware infrastructure seized, but threat remains; keep backups and patch systems.",
+            "published": "2026-12-14T16:52:05+00:00"
           }
         ]
       }
