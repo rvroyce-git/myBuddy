@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T09:45:06+05:30",
+  "generated_at": "2026-12-15T06:30:49+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-14T06:30:45+05:30",
-        "headline": "AI agent cracks HDMI encryption, exposing video security flaw",
-        "summary": "An AI tool broke HDMI’s HDCP 2.x protection, while rising AI demand pushes computer prices up 10.5% and leaders urge firms to address cyber‑threats.",
+        "created_at": "2026-12-15T06:30:47+05:30",
+        "headline": "OpenAI launches Skydive, letting ChatGPT control Macs in real time",
+        "summary": "OpenAI unveiled Skydive, a tool that lets ChatGPT see and operate a Mac. Meanwhile, OpenAI pledged to keep AI research human‑directed, and a study flagged pollution from Musk’s AI data center.",
         "items": [
           {
-            "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-            "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-            "source": "Hacker News",
-            "blurb": "AI agent breaks HDMI HDCP 2.x encryption, exposing vulnerability in video protection.",
-            "published": "2026-12-12T21:18:38+00:00"
+            "title": "Meet Skydive",
+            "url": "https://openai.com/index/meet-skydive",
+            "source": "OpenAI News",
+            "blurb": "Skydive lets ChatGPT view and control your Mac with typed or voice commands.",
+            "published": "2026-12-14T18:00:00+00:00"
           },
           {
-            "title": "Computer Prices Jump 10.5% Amid Rising AI Demand",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZ0gtb3R0QUM4aVptcjdKWlBZWjBfSW1IRTR1amg0eDRVTEtrLWdjQ2JnWFZFVzhzNnV5NjFMYzc1UUhEN3J2bVpueTBIaHhfLXg1Y3pzcEZ0MWVjRUROTlZFMURVSjA1cm5KQ3RlVnJsVE55M2IxZmQxZTdvQnlRanJ4RHBsZ2RneEd0X3JLVE5YOEZjdVY4aEEzbEEtTzJpM3F2QkM3MERVU0pxZlRXY1RhYw?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "Computer prices rise 10.5% as AI demand drives hardware shortages.",
-            "published": "2026-12-14T00:17:39+00:00"
+            "title": "Preserving human understanding in the age of superintelligence",
+            "url": "https://openai.com/index/preserving-human-understanding",
+            "source": "OpenAI News",
+            "blurb": "OpenAI says it will keep AI research under human direction and avoid full recursive self‑improvement.",
+            "published": "2026-12-14T12:00:00+00:00"
           },
           {
-            "title": "AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR2hhUVJYSWh5NTB1bXFqV3dHY0hSWElZSW9OdUJWSERtOXRzUm9VMmxsV3l1NUxNMW9OMU1HaHZ6NnBWbWNfaG1vdU1WVEZCZm1qS2lmNzVHckFPVHZ6LS15bERpLVYxMEtiZDI0eG9GUjFsd2NvWC1TR0xjVWZ6aEI3T3FUWmFjV0lEdkdWQTdZX0E?oc=5",
-            "source": "The Guardian",
-            "blurb": "World leaders press AI firms to provide solutions against cyber‑attacks at G20 summit.",
-            "published": "2026-12-14T00:51:00+00:00"
+            "title": "The New York Times. . Natural gas turbines powering Elon Musk's massive artificial intelligence data center in Memphis generated a plume of pollution earlier this year that was so large it could be…",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHFreUNlYzh4X0g0R3JfZWFCTWRZNmRTNXMyRkxnYmRhdTl2Yy1WNnpyWmNHWnZaenJ0Q1FNNXhQMk9wbEEzZlI0MFZHTV9TRjlqajZqVDNydWhlNU9RZFkwRlZ0bzBQa2ZmWTRSUlNaLXRpNWRZWUltZVhtWldFcVhPODhzX0VOcnUwMkxXakFVekVCZU5fdUZpT1M4UWxHczN4Ym5YOWZqcHFtd3dxcVZVekZwUGpYak5oajBqRFQzTUZXX3ZiM0RxSFgxOGRYbjRxTA?oc=5",
+            "source": "Google News AI",
+            "blurb": "Study finds natural‑gas turbines at Musk’s Memphis AI data center emitted a plume visible from space.",
+            "published": "2026-12-15T00:17:03+00:00"
           },
           {
-            "title": "DH Interview | AI agents should be subject to the same security rigour as human users: Santha Subramoni",
-            "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPc0lST3FSc1UyX3otVllCZW5mUU83UWlpR2NoY3IxMU1OZTdMbmkwVXFoM0J5T3FrYVlPN2kydWs0X042NTBYQl9NTjNtdE14MFpid1RHRmI0ZDdtN0xJaGdfU25STElEczhwcUZLTFg3U0Qya2RxSzJSMFNhLTI4c2dhN3BfOEhXcUJPSDBYZFc1blFIUzNOaVE4eFhIdTlxTGFSX0xxaVNMQ0V6SHJmWGtTOHZBV0tHZ2h1TmZUbVdFRkM0UElLRXFCemdfSjNXTWlSUTdXaDVOSElFdy0temNsUkV0MnBzR0FEcVF0M1kwUExEUXJ0UVR2OXJnMGNhM3c?oc=5",
-            "source": "Deccan Herald",
-            "blurb": "Interview calls for AI agents to face security standards equal to human users.",
-            "published": "2026-12-13T22:54:42+00:00"
+            "title": "How teams across MIXI build software with Codex",
+            "url": "https://openai.com/business/customer-stories/mixi-codex",
+            "source": "OpenAI News",
+            "blurb": "MIXI used OpenAI’s Codex to let non‑programmers build game tools and connect robots quickly.",
+            "published": "2026-12-14T00:00:00+00:00"
           },
           {
-            "title": "Geneva Dialogues on Artificial Intelligence and the Environment",
-            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWHMzRWlaNHBGaGxSbHdiU3FxaVBRZkNLc2ZjLVNONW53aWNqNzhSSFE0VDJQcUN0X25mOG9paE9rOUFVUlNkcjA1ZWkwbjRzYnVic0wyN0ROZE92eHgtUm56aTRrc1pzcUl2Z2hEc1FINEY5SU5mZENoclhYelFHZ1AtZnNQT2h2VTBOQlFBb3B1T1hacVZ1Vm1CWWFwRERJcHA0RFQ3S3hCYUxaX0x5SGVvNWMzdlpLSDZVSGJoNno?oc=5",
-            "source": "Geneva Environment Network",
-            "blurb": "Geneva hosts talks on AI’s impact on environment, shaping policy discussions.",
-            "published": "2026-12-13T22:41:47+00:00"
+            "title": "Is insurance the answer?",
+            "url": "https://openai.com/index/is-insurance-the-answer",
+            "source": "OpenAI News",
+            "blurb": "Dean Ball explores insurers pricing frontier AI risk, proposing independent assessments for lab‑based AI agents.",
+            "published": "2026-12-14T18:00:00+00:00"
           },
           {
-            "title": "AI is writing the equivalent of the public internet every 15 days",
-            "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-            "source": "Hacker News",
-            "blurb": "AI reportedly generates content equal to the public internet every two weeks.",
-            "published": "2026-12-13T19:06:06+00:00"
+            "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+            "url": "https://openai.com/index/norad-tracks-santa-2026",
+            "source": "OpenAI News",
+            "blurb": "OpenAI partners with NORAD for holiday activities, letting users design toys and rewrite festive stories.",
+            "published": "2026-12-14T20:00:00+00:00"
           }
         ]
       }
