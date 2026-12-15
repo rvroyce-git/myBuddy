@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:30:06+05:30",
+  "generated_at": "2026-12-15T07:45:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -202,51 +202,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-14T07:45:04+05:30",
-        "headline": "New AI papers push data, reasoning, and safety advances across many fields",
-        "summary": "Researchers released a large 4D human‑object interaction dataset, new diffusion forecasting model, methods for mid‑reasoning updates, bias‑free decision scoring, an automated scientific instrument system, and a…",
+        "created_at": "2026-12-15T07:45:05+05:30",
+        "headline": "New AI papers push robots, language agents, and image models toward real‑world use",
+        "summary": "Researchers present methods to transfer robot skills without retraining, speed up robot agents, improve safety robustness, keep long‑term goals, create a fast general image generator, and adapt fraud detectors with…",
         "items": [
           {
-            "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
-            "url": "https://huggingface.co/papers/2612.15683",
+            "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
+            "url": "https://arxiv.org/abs/2612.19734v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Safety gates let agents pass but may not protect against unseen attacks, authors report.",
+            "published": "2026-12-12T07:43:27+00:00"
+          },
+          {
+            "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
+            "url": "https://huggingface.co/papers/2612.18627",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Large‑scale 4D dataset and marker‑free pipeline let AI learn human‑object interactions without wearables.",
+            "blurb": "Lento 1.0 uses a compact open‑weight model to run robot agents in real time.",
             "published": "2026-12-10T19:00:00+00:00"
           },
           {
-            "title": "A Conditional Diffusion-based Model with Adaptive Transformation Fields for Probabilistic Forecasting",
-            "url": "https://arxiv.org/abs/2612.17974v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Conditional diffusion model with adaptive fields forecasts spatial‑temporal data, preserving cross‑dimensional…",
-            "published": "2026-12-11T04:40:28+00:00"
+            "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+            "url": "https://huggingface.co/papers/2612.17072",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Authors explore coding tricks to move robot skills to new bodies without new data.",
+            "published": "2026-12-10T19:00:00+00:00"
           },
           {
-            "title": "Learning to Revise When Updates Arrive Mid-Reasoning",
-            "url": "https://arxiv.org/abs/2612.17973v1",
+            "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
+            "url": "https://arxiv.org/abs/2612.19732v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Model learns to revise its reasoning when user updates arrive, keeping valid steps intact.",
-            "published": "2026-12-11T04:36:51+00:00"
+            "blurb": "Yimao keeps long‑duration LLM agents focused on active goals, reducing drift.",
+            "published": "2026-12-12T07:39:29+00:00"
           },
           {
-            "title": "Removing Position Bias in Decision Models",
-            "url": "https://arxiv.org/abs/2612.17970v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Study shows option order biases decisions; authors propose a method to remove this position bias.",
-            "published": "2026-12-11T04:32:38+00:00"
+            "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
+            "url": "https://huggingface.co/papers/2612.18943",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Qwen‑Image‑2.1 claims fast, strong, general image generation compared to niche open models.",
+            "published": "2026-12-10T19:00:00+00:00"
           },
           {
-            "title": "Owl-AuraID 2.0: An Intelligent System for Scientific Understanding and Closed-Loop Instrumentation",
-            "url": "https://arxiv.org/abs/2612.17965v1",
+            "title": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
+            "url": "https://arxiv.org/abs/2612.19729v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Owl‑AuraID 2.0 combines multimodal models and agents to automate scientific measurements and instrument control.",
-            "published": "2026-12-11T04:27:55+00:00"
-          },
-          {
-            "title": "FragBART: fragment-masked denoising for molecular generation with SAFE",
-            "url": "https://arxiv.org/abs/2612.17958v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "FragBART introduces fragment‑masked pretraining for molecular generation, improving chemical structure awareness.",
-            "published": "2026-12-11T04:19:23+00:00"
+            "blurb": "Study shows prevalence‑aware retraining helps fraud detectors decide when to update with delayed feedback.",
+            "published": "2026-12-12T07:33:56+00:00"
           }
         ]
       }
