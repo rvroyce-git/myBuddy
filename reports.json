@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:45:07+05:30",
+  "generated_at": "2026-12-15T08:00:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -259,51 +259,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-14T08:00:04+05:30",
-        "headline": "New AI‑powered tools and Mac apps dominate recent startup launches",
-        "summary": "Several startups unveiled products this week, from voice‑driven postcards to privacy‑focused browsers and AI verification tools. All target niche user needs without requiring subscriptions.",
+        "created_at": "2026-12-15T08:00:05+05:30",
+        "headline": "AI, quantum, and database startups raise big funds while new AI tools launch",
+        "summary": "Major funding hits ClickHouse, QuamCore, Kara and Assuric, while Enio and Searchlight debut AI‑powered tools for users.",
         "items": [
           {
-            "title": "LittlePost",
-            "url": "https://www.producthunt.com/products/littlepost",
-            "source": "Product Hunt",
-            "blurb": "LittlePost lets you speak to your phone to send a real photo postcard, simplifying mailed greetings.",
-            "published": "2026-12-12T13:58:34+00:00"
+            "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+            "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+            "source": "TechCrunch Startups",
+            "blurb": "ClickHouse secures $500M to expand its agent-friendly database, boosting data handling for developers.",
+            "published": "2026-12-14T19:20:57+00:00"
           },
           {
-            "title": "Kite",
-            "url": "https://www.producthunt.com/products/kite-14",
-            "source": "Product Hunt",
-            "blurb": "Kite offers a calm, private, sidebar‑first browser for Mac, addressing distractions and data‑privacy concerns.",
-            "published": "2026-12-12T08:28:57+00:00"
+            "title": "Israeli startup QuamCore raises $34 million in bid to build million-qubit quantum computer",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUlBSSk15NV93NHhQZWlWSDB6VVpqdGF3Rmw0cHduVVRZcGk1VUZVaEVOSzZQdzkxZWM4WkpzWXo0TnQ0VHpfU3FQZnI4SmhJYTBtMkF6eWh6djAzNHp0NUpB?oc=5",
+            "source": "Ynetnews",
+            "blurb": "QuamCore raises $34M to develop a million‑qubit quantum computer, aiming to accelerate quantum computing power.",
+            "published": "2026-12-14T17:38:03+00:00"
           },
           {
-            "title": "CabinCRM",
-            "url": "https://www.producthunt.com/products/cabincrm",
-            "source": "Product Hunt",
-            "blurb": "CabinCRM is a simple, one‑time‑purchase CRM for Mac users, helping them manage contacts without subscription fees.",
-            "published": "2026-12-12T09:01:27+00:00"
+            "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+            "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+            "source": "TechCrunch Startups",
+            "blurb": "Kara secures $8.2M to use lab‑grown diamonds for cooling AI chips, tackling heat bottlenecks.",
+            "published": "2026-12-14T17:00:00+00:00"
           },
           {
-            "title": "DocsAlot Support Widget",
-            "url": "https://www.producthunt.com/products/docsalot-2",
-            "source": "Product Hunt",
-            "blurb": "DocsAlot Support Widget adds AI‑generated answers from your documentation directly on your site, improving customer…",
-            "published": "2026-12-11T22:23:47+00:00"
+            "title": "Healthtech compliance startup Assuric raises £2m seed round",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3IyVHIxTEZyZlRkR0ktVG1VY29UQUhQV05uVFZtdXlGV0x5SmFIM1F0eC1RVmZpNGNnOC1YejNXY0VjQkV2N2hhNFd3SkhaTEZnTUpBRWtPLVNKVGRDN2pybWlUeWszeTJ0Rmp0OHBwNEZ1a2lkRXUzMm9nUVhrR3VVUDVYclZERlpjWWtVZW5RSmVyRTZ2QmQ3LUczOFRZMGstRnFuUEFIODVv?oc=5",
+            "source": "UKTN",
+            "blurb": "Assuric raises £2M seed to help healthtech firms meet regulatory compliance.",
+            "published": "2026-12-14T18:41:28+00:00"
           },
           {
-            "title": "Free AI Mastering",
-            "url": "https://www.producthunt.com/products/free-ai-mastering",
+            "title": "Enio",
+            "url": "https://www.producthunt.com/products/enio",
             "source": "Product Hunt",
-            "blurb": "Free AI Mastering runs AI models in the browser, letting users experiment without uploading data.",
-            "published": "2026-12-12T06:51:14+00:00"
+            "blurb": "Enio offers a local AI assistant that automates tasks on your PC, simplifying workflow.",
+            "published": "2026-12-14T02:34:25+00:00"
           },
           {
-            "title": "Aucert",
-            "url": "https://www.producthunt.com/products/aucert",
+            "title": "Searchlight",
+            "url": "https://www.producthunt.com/products/searchlight-3",
             "source": "Product Hunt",
-            "blurb": "Aucert provides AI agents that verify each mobile app release, ensuring compliance and quality before launch.",
-            "published": "2026-12-11T17:21:37+00:00"
+            "blurb": "Searchlight lets Mac users quickly find apps, files, and AI chat threads, improving productivity.",
+            "published": "2026-12-13T22:03:18+00:00"
           }
         ]
       }
