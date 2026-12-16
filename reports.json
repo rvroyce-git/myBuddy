@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:00:17+05:30",
+  "generated_at": "2026-12-16T07:15:22+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -123,16 +123,23 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-11T07:15:18+05:30",
-        "headline": "FinceptTerminal draws strong interest with thousands of stars",
-        "summary": "FinceptTerminal is a C++ finance platform offering market analytics and research tools for traders. It recently gained 448 stars, totaling 34,669, indicating high community traction.",
+        "created_at": "2026-12-16T07:15:20+05:30",
+        "headline": "AI tools for coding and text masking top GitHub trends",
+        "summary": "Two repos are gaining attention: a Claude coding guide with 603 new stars, and a Python text‑humanizer with 390 new stars.",
         "items": [
           {
-            "title": "Fincept-Corporation/FinceptTerminal",
-            "url": "https://github.com/Fincept-Corporation/FinceptTerminal",
+            "title": "blader/humanizer",
+            "url": "https://github.com/blader/humanizer",
             "source": "GitHub Trending",
-            "blurb": "Modern C++ finance app with market analytics and research tools; useful for traders and analysts.",
-            "published": "2026-12-10T08:09:22+00:00"
+            "blurb": "Humanizer (Python) strips AI‑writing fingerprints, useful for writers wanting undetectable text; gained 390 stars.",
+            "published": "2026-12-13T07:49:04+00:00"
+          },
+          {
+            "title": "shanraisshan/claude-code-best-practice",
+            "url": "https://github.com/shanraisshan/claude-code-best-practice",
+            "source": "GitHub Trending",
+            "blurb": "Claude‑code‑best‑practice offers coding tips for Claude LLMs, helping developers; gained 603 stars.",
+            "published": "2026-12-15T06:33:14+00:00"
           }
         ]
       }
