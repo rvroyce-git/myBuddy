@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:15:22+05:30",
+  "generated_at": "2026-12-16T07:30:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -152,51 +152,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-15T07:30:04+05:30",
-        "headline": "AI agents are expanding from robot tasks to economics and scientific discovery",
-        "summary": "Today's papers show agents tackling long‑term robot work, learning from video, internalising social norms, and being benchmarked for economic roles, while also aiding polymer design.",
+        "created_at": "2026-12-16T07:30:04+05:30",
+        "headline": "Fine-tuning tricks boost small AI models for robots, chemistry, code and planning",
+        "summary": "Today's papers show how targeted fine‑tuning lets compact models learn new geometry, molecular edits, code fingerprints, scientific reasoning, robot tool‑free use, and numeric planning without huge resources.",
         "items": [
           {
-            "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-            "url": "https://arxiv.org/abs/2612.19034v1",
-            "source": "arXiv agents",
-            "blurb": "PLAMI combines vision‑language‑action models with general‑purpose reasoning to improve long‑horizon robot manipulation.",
-            "published": "2026-12-11T18:59:41+00:00"
+            "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+            "url": "https://arxiv.org/abs/2612.22954v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Kinematic re‑anchoring lets frozen vision‑language‑action policies adapt to moved objects without retraining.",
+            "published": "2026-12-14T18:59:19+00:00"
           },
           {
-            "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
-            "url": "https://arxiv.org/abs/2612.19032v1",
-            "source": "arXiv agents",
-            "blurb": "Visual Thought Action Model grounds video models for closed‑loop robot control, cutting costly demos.",
-            "published": "2026-12-11T18:59:17+00:00"
+            "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
+            "url": "https://arxiv.org/abs/2612.22775v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "FLEX‑Edit uses mode‑aware rewards to edit molecules while respecting chemical constraints.",
+            "published": "2026-12-14T17:44:21+00:00"
           },
           {
-            "title": "Beyond Compliance: Norm Internalisation in Multi-Agent Systems",
-            "url": "https://arxiv.org/abs/2612.19031v1",
-            "source": "arXiv agents",
-            "blurb": "Research asks if agents can internalise norms, continuing proper behavior after enforcement stops.",
-            "published": "2026-12-11T18:59:07+00:00"
+            "title": "Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries",
+            "url": "https://arxiv.org/abs/2612.22549v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Study finds LLM coding style survives compilation, enabling detection of AI‑written binaries.",
+            "published": "2026-12-14T15:49:54+00:00"
           },
           {
-            "title": "A$τ$A: A Benchmark for Multi-Agent Interaction in Agentic Economies",
-            "url": "https://arxiv.org/abs/2612.19026v1",
-            "source": "arXiv agents",
-            "blurb": "AτA benchmark evaluates agents in multi‑user economic scenarios, beyond single‑user task tests.",
-            "published": "2026-12-11T18:58:44+00:00"
+            "title": "Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale",
+            "url": "https://arxiv.org/abs/2612.22238v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Sumeru‑4B demonstrates strong scientific reasoning on a 4‑billion‑parameter model.",
+            "published": "2026-12-14T13:26:46+00:00"
           },
           {
-            "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
-            "url": "https://arxiv.org/abs/2612.19022v1",
-            "source": "arXiv agents",
-            "blurb": "PolyCoSci uses a recurrent agent to explore polymer designs via molecular dynamics simulations.",
-            "published": "2026-12-11T18:57:36+00:00"
+            "title": "Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents",
+            "url": "https://arxiv.org/abs/2612.21840v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Scaling down tool‑free robot agents shows compact VLMs can still control robots.",
+            "published": "2026-12-14T09:37:35+00:00"
           },
           {
-            "title": "For personal AI agents, trust and partners matter more than ad spend",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBqVUEzbjI1Y0M5SXV3YnhDRmZVZDM1RkF5MkktWHBzVXVMQVV2a3VzNGtyTkswRGluR2JXRDE5REFKdU1odmRaMlNCRUxuN1hZM3I3c1RJbXV2T1o3ajBB?oc=5",
-            "source": "K-EnterTech Hub",
-            "blurb": "Trust and partner relationships matter more than advertising spend for personal AI agents.",
-            "published": "2026-12-15T00:55:55+00:00"
+            "title": "TRACS: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning",
+            "url": "https://arxiv.org/abs/2612.21833v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "TRACS merges LLM‑generated plans with classic search to solve numeric planning tasks.",
+            "published": "2026-12-14T09:28:12+00:00"
           }
         ]
       }
