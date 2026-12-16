@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:00:05+05:30",
+  "generated_at": "2026-12-16T08:15:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -323,16 +323,44 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-15T08:15:04+05:30",
-        "headline": "DeepSeek releases Flash V4.1, an image-text model gaining traction",
-        "summary": "DeepSeek‑AI’s new DeepSeek‑V4.1‑Flash‑1214 model handles image‑text‑to‑text tasks. It’s trending on Hugging Face, showing strong community interest.",
+        "created_at": "2026-12-16T08:15:05+05:30",
+        "headline": "New open-source AI models span tabular, multimodal, and tiny speech tools",
+        "summary": "Highlights include a 35B multimodal model, compact TTS models under 22 MB, and NVIDIA’s tabular language predictor, plus a browser‑based diffusion library.",
         "items": [
           {
-            "title": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-            "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "title": "ukisai/Swift-Qwen4-35B-A3B",
+            "url": "https://huggingface.co/ukisai/Swift-Qwen4-35B-A3B",
             "source": "Hugging Face Trending",
-            "blurb": "Image‑text‑to‑text model DeepSeek‑V4.1‑Flash‑1214 from DeepSeek‑AI, popular on Hugging Face.",
-            "published": "2026-12-12T15:40:56+00:00"
+            "blurb": "Swift-Qwen4-35B-A3B: 35B image‑text‑to‑text model, open‑source, enabling multimodal generation.",
+            "published": "2026-12-07T18:55:29+00:00"
+          },
+          {
+            "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+            "url": "https://huggingface.co/blog/phonon-small",
+            "source": "Hugging Face Blog",
+            "blurb": "Phonon releases three tiny TTS models (12‑22 MB), open‑source for low‑resource speech.",
+            "published": "2026-12-15T00:00:00+00:00"
+          },
+          {
+            "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+            "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+            "source": "Hugging Face Blog",
+            "blurb": "NVIDIA Kumo‑Labs tabular language model adds in‑context learning to LLMs for data tables.",
+            "published": "2026-12-15T18:00:53+00:00"
+          },
+          {
+            "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
+            "url": "https://huggingface.co/blog/diffusersjs",
+            "source": "Hugging Face Blog",
+            "blurb": "Diffusers.js brings local image, video, and music generation to browsers via open‑source code.",
+            "published": "2026-12-15T00:00:00+00:00"
+          },
+          {
+            "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+            "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+            "source": "Hugging Face Blog",
+            "blurb": "Research outlines building robust, domain‑adapted tabular foundation models, guiding future open‑source releases.",
+            "published": "2026-12-15T15:13:08+00:00"
           }
         ]
       }
