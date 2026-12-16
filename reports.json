@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:00:01+05:30",
+  "generated_at": "2026-12-16T06:30:47+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-15T06:30:47+05:30",
-        "headline": "OpenAI launches Skydive, letting ChatGPT control Macs in real time",
-        "summary": "OpenAI unveiled Skydive, a tool that lets ChatGPT see and operate a Mac. Meanwhile, OpenAI pledged to keep AI research human‑directed, and a study flagged pollution from Musk’s AI data center.",
+        "created_at": "2026-12-16T06:30:46+05:30",
+        "headline": "OpenAI leverages GPT‑6 to uncover new web server vulnerabilities",
+        "summary": "OpenAI used GPT‑6 Cyber to evaluate an NGINX HTTP/2 flaw, hinting at higher exploitability. In other AI moves, India’s C‑DAC extended a compute tender and Meesho adopted GPT‑6.1 for code reviews.",
         "items": [
           {
-            "title": "Meet Skydive",
-            "url": "https://openai.com/index/meet-skydive",
+            "title": "Dynamic Weird Machine Programming",
+            "url": "https://openai.com/index/dynamic-weird-machine-programming",
             "source": "OpenAI News",
-            "blurb": "Skydive lets ChatGPT view and control your Mac with typed or voice commands.",
-            "published": "2026-12-14T18:00:00+00:00"
+            "blurb": "OpenAI used GPT‑6 Cyber to assess NGINX HTTP/2 vulnerability, showing AI can spot exploitable bugs.",
+            "published": "2026-12-15T18:00:00+00:00"
           },
           {
-            "title": "Preserving human understanding in the age of superintelligence",
-            "url": "https://openai.com/index/preserving-human-understanding",
-            "source": "OpenAI News",
-            "blurb": "OpenAI says it will keep AI research under human direction and avoid full recursive self‑improvement.",
-            "published": "2026-12-14T12:00:00+00:00"
+            "title": "C-DAC extends its key AI compute tender again amid demand concerns",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbGlqQjlabkg3T3JVM1I2bWhFaTZSMURBTnBsVFFuNGRGM1pGX0t1YmxZaS15WnNnTmp4OGUzbEkwMXdxb3dhQThJV0tKM3h6dFNuVjFCU2pBZnR3RVRkR05RZFhid1BwektKSmhrNUxiM3FwR1U3ejQwUkNJQ3JiemJ0eUhZWGd6YkV3dU9XUFNOWUxFQXhWQXdSZzJvaVZMcFh5RmliZ09xSDNsMy1jb0hIcDRLY29uNFdEaGJoQ2ctVnA3OWhWT0l3N2NTNldVcThKeEVQVGUzSllGM0ZYMFljc9IB6AFBVV95cUxPVXVGZkVnSk82ejMtVTBNUWoyVk5mZUNjZHRTaTZIZHd6NGpralpSYklodXNuZzQzQk9hbk9TbHByRmRmWE1wQlhKeTJhQnBvSFVIVG5aanZXcUx3dnBHZTJMeTNISm1xS1NvRndLWlNWZ2NwMVFvS0VMR09NamVMOERENGFLVWh0bjllZzlfN1pJT01SS3pFOGhuRWl3aVZEalZkQ0ZmbC12WFpEWlRrRm1UbHNwLXI2eHBUWjRHRzF3U0hjd3FzV1dHTlpEa2gwY3dTZFFyNEVmcnBZQmFpUjVXanA3bkFt?oc=5",
+            "source": "The Economic Times",
+            "blurb": "C‑DAC in India extended its key AI compute tender, reflecting demand uncertainty.",
+            "published": "2026-12-16T00:30:00+00:00"
           },
           {
-            "title": "The New York Times. . Natural gas turbines powering Elon Musk's massive artificial intelligence data center in Memphis generated a plume of pollution earlier this year that was so large it could be…",
-            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeHFreUNlYzh4X0g0R3JfZWFCTWRZNmRTNXMyRkxnYmRhdTl2Yy1WNnpyWmNHWnZaenJ0Q1FNNXhQMk9wbEEzZlI0MFZHTV9TRjlqajZqVDNydWhlNU9RZFkwRlZ0bzBQa2ZmWTRSUlNaLXRpNWRZWUltZVhtWldFcVhPODhzX0VOcnUwMkxXakFVekVCZU5fdUZpT1M4UWxHczN4Ym5YOWZqcHFtd3dxcVZVekZwUGpYak5oajBqRFQzTUZXX3ZiM0RxSFgxOGRYbjRxTA?oc=5",
-            "source": "Google News AI",
-            "blurb": "Study finds natural‑gas turbines at Musk’s Memphis AI data center emitted a plume visible from space.",
-            "published": "2026-12-15T00:17:03+00:00"
+            "title": "How Meesho lets AI clear low-risk pull requests",
+            "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+            "source": "OpenAI News",
+            "blurb": "Meesho deployed GPT‑6.1 to automatically approve low‑risk pull requests, easing developer workload.",
+            "published": "2026-12-15T08:00:00+00:00"
           },
           {
-            "title": "How teams across MIXI build software with Codex",
-            "url": "https://openai.com/business/customer-stories/mixi-codex",
-            "source": "OpenAI News",
-            "blurb": "MIXI used OpenAI’s Codex to let non‑programmers build game tools and connect robots quickly.",
-            "published": "2026-12-14T00:00:00+00:00"
+            "title": "A more helpful creative agent in Google Flow",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+            "source": "Google AI Blog",
+            "blurb": "Google launched a more helpful creative agent in its Flow platform.",
+            "published": "2026-12-15T18:00:00+00:00"
           },
           {
-            "title": "Is insurance the answer?",
-            "url": "https://openai.com/index/is-insurance-the-answer",
-            "source": "OpenAI News",
-            "blurb": "Dean Ball explores insurers pricing frontier AI risk, proposing independent assessments for lab‑based AI agents.",
-            "published": "2026-12-14T18:00:00+00:00"
+            "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
+            "url": "https://www.health100.com/phr_privacy_policy",
+            "source": "Hacker News",
+            "blurb": "CVS required a prescription app that trains AI and sells ads using health data.",
+            "published": "2026-12-15T20:48:44+00:00"
           },
           {
-            "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-            "url": "https://openai.com/index/norad-tracks-santa-2026",
-            "source": "OpenAI News",
-            "blurb": "OpenAI partners with NORAD for holiday activities, letting users design toys and rewrite festive stories.",
-            "published": "2026-12-14T20:00:00+00:00"
+            "title": "How Gemini 4 is helping scientists accelerate their research",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+            "source": "Google AI Blog",
+            "blurb": "Gemini 4 is being used to speed scientific research, according to Google.",
+            "published": "2026-12-15T17:30:00+00:00"
           }
         ]
       }
