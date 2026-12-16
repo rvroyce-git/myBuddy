@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:30:06+05:30",
+  "generated_at": "2026-12-16T07:45:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -209,51 +209,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-15T07:45:05+05:30",
-        "headline": "New AI papers push robots, language agents, and image models toward real‑world use",
-        "summary": "Researchers present methods to transfer robot skills without retraining, speed up robot agents, improve safety robustness, keep long‑term goals, create a fast general image generator, and adapt fraud detectors with…",
+        "created_at": "2026-12-16T07:45:05+05:30",
+        "headline": "New AI papers boost model reliability, physical reasoning, and adaptive learning",
+        "summary": "Researchers propose methods to turn failures into better test-time search, improve robot manipulation geometry, learn invariant features, repurpose video trackers for policies, generate physically realistic video, and…",
         "items": [
           {
-            "title": "The Safety Tax Squeeze: Autonomous Post-Training Agents Pass Safety Gates but Forgo Robustness to Unseen Attacks",
-            "url": "https://arxiv.org/abs/2612.19734v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Safety gates let agents pass but may not protect against unseen attacks, authors report.",
-            "published": "2026-12-12T07:43:27+00:00"
-          },
-          {
-            "title": "Lento 1.0: Unlocking Real-time Generalist Robot-Use Agents via Minimal-Complete Interfaces",
-            "url": "https://huggingface.co/papers/2612.18627",
+            "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
+            "url": "https://huggingface.co/papers/2612.21487",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Lento 1.0 uses a compact open‑weight model to run robot agents in real time.",
-            "published": "2026-12-10T19:00:00+00:00"
+            "blurb": "Leverages failed attempts to guide test-time search, boosting LLM inference accuracy, authors report.",
+            "published": "2026-12-13T19:00:00+00:00"
           },
           {
-            "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-            "url": "https://huggingface.co/papers/2612.17072",
+            "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
+            "url": "https://huggingface.co/papers/2612.21970",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Authors explore coding tricks to move robot skills to new bodies without new data.",
-            "published": "2026-12-10T19:00:00+00:00"
+            "blurb": "Dynamically rewrites RL tasks online, keeping learning signal alive as policies improve, authors claim.",
+            "published": "2026-12-13T19:00:00+00:00"
           },
           {
-            "title": "Yimao: Goal-Centered Agents for Long-Horizon Tasks in Open Environments",
-            "url": "https://arxiv.org/abs/2612.19732v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Yimao keeps long‑duration LLM agents focused on active goals, reducing drift.",
-            "published": "2026-12-12T07:39:29+00:00"
-          },
-          {
-            "title": "Qwen-Image-2.1: A General, Fast, and Strong Open Image Generation Foundation Model",
-            "url": "https://huggingface.co/papers/2612.18943",
+            "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
+            "url": "https://huggingface.co/papers/2612.22942",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Qwen‑Image‑2.1 claims fast, strong, general image generation compared to niche open models.",
-            "published": "2026-12-10T19:00:00+00:00"
+            "blurb": "Turns a 3D point tracker into a manipulation policy predicting scene motion from one RGB-D view.",
+            "published": "2026-12-13T19:00:00+00:00"
           },
           {
-            "title": "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
-            "url": "https://arxiv.org/abs/2612.19729v1",
+            "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+            "url": "https://huggingface.co/papers/2612.22396",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Introduces HiDream-O1 and HiDream-A1 video models that prioritize physical dynamics and causal consistency.",
+            "published": "2026-12-13T19:00:00+00:00"
+          },
+          {
+            "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+            "url": "https://huggingface.co/papers/2612.21728",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Adds auxiliary geometry denoising to world action models, improving 3D position accuracy for robot manipulation.",
+            "published": "2026-12-13T19:00:00+00:00"
+          },
+          {
+            "title": "StrWAEs to Invariant Representations",
+            "url": "https://arxiv.org/abs/2612.23671v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Study shows prevalence‑aware retraining helps fraud detectors decide when to update with delayed feedback.",
-            "published": "2026-12-12T07:33:56+00:00"
+            "blurb": "Proposes StrWAEs autoencoders with structural constraints to learn representations invariant to nuisance factors.",
+            "published": "2026-12-15T03:46:47+00:00"
           }
         ]
       }
