@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:45:06+05:30",
+  "generated_at": "2026-12-16T08:00:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -266,51 +266,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-15T08:00:05+05:30",
-        "headline": "AI, quantum, and database startups raise big funds while new AI tools launch",
-        "summary": "Major funding hits ClickHouse, QuamCore, Kara and Assuric, while Enio and Searchlight debut AI‑powered tools for users.",
+        "created_at": "2026-12-16T08:00:04+05:30",
+        "headline": "AI startups secure big funding as new AI tools hit the market",
+        "summary": "Goodfire leads with a $200 M raise, while Freebuff, Skillmatics and others also secure sizable rounds. Meanwhile, products like Nuv1 and Stack Overflow for Agents expand AI assistant options.",
         "items": [
           {
-            "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-            "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+            "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
             "source": "TechCrunch Startups",
-            "blurb": "ClickHouse secures $500M to expand its agent-friendly database, boosting data handling for developers.",
-            "published": "2026-12-14T19:20:57+00:00"
+            "blurb": "Goodfire, an OpenAI safety auditor, raised $200M to expand AI model oversight.",
+            "published": "2026-12-15T23:35:00+00:00"
           },
           {
-            "title": "Israeli startup QuamCore raises $34 million in bid to build million-qubit quantum computer",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUlBSSk15NV93NHhQZWlWSDB6VVpqdGF3Rmw0cHduVVRZcGk1VUZVaEVOSzZQdzkxZWM4WkpzWXo0TnQ0VHpfU3FQZnI4SmhJYTBtMkF6eWh6djAzNHp0NUpB?oc=5",
-            "source": "Ynetnews",
-            "blurb": "QuamCore raises $34M to develop a million‑qubit quantum computer, aiming to accelerate quantum computing power.",
-            "published": "2026-12-14T17:38:03+00:00"
-          },
-          {
-            "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-            "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+            "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+            "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
             "source": "TechCrunch Startups",
-            "blurb": "Kara secures $8.2M to use lab‑grown diamonds for cooling AI chips, tackling heat bottlenecks.",
-            "published": "2026-12-14T17:00:00+00:00"
+            "blurb": "Freebuff, a YC‑backed startup, secured $15M to fund ad‑supported free AI tools.",
+            "published": "2026-12-15T14:00:00+00:00"
           },
           {
-            "title": "Healthtech compliance startup Assuric raises £2m seed round",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNb3IyVHIxTEZyZlRkR0ktVG1VY29UQUhQV05uVFZtdXlGV0x5SmFIM1F0eC1RVmZpNGNnOC1YejNXY0VjQkV2N2hhNFd3SkhaTEZnTUpBRWtPLVNKVGRDN2pybWlUeWszeTJ0Rmp0OHBwNEZ1a2lkRXUzMm9nUVhrR3VVUDVYclZERlpjWWtVZW5RSmVyRTZ2QmQ3LUczOFRZMGstRnFuUEFIODVv?oc=5",
-            "source": "UKTN",
-            "blurb": "Assuric raises £2M seed to help healthtech firms meet regulatory compliance.",
-            "published": "2026-12-14T18:41:28+00:00"
+            "title": "Skillmatics raises ₹600 cr in funding round led by Premji Invest | Firm saw revenue CAGR of 53% over last 3 yrs | Inshorts",
+            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTlvZjNySTRzMjd1ZV84XzRseVRwdDhaVnhyVExydldTMERId3hUN1BscFNXMEV2c1ZJWE5fZlhXWnYySFBRbU5GenAxTmJzX216ZXpTNjVKRTlBY0dNemhRR0tCWWI1UjFXaEpiazI2dHlSTlUxT3NOMkItZXMxNmNSZ3ZlZHBSbXZncER2N2d3aUxacGZldUEwMm9rUnVYVXozQVNDbW1PU2c00gGyAUFVX3lxTFBWampkZzNBRzNvaWthSEdLZV9fWDNPbk14Q3RWMjRwY3I2TkVKcW16alY1OFZraldCeHpmb0dNMnU4QXdlTkpzUDhNM1c2cGxEQTRCSE1DaE9nSWlBSThfejZna05PVWRKYWFqYUdqV3FhenZHalhNa3ZqZkd0VnAxTHhCcmxNNDJfODg0SVRQUHRRcndLcVZMR3BkRElsVTBaOHMweDJJMkNlSG5kQmhobHc?oc=5",
+            "source": "Inshorts",
+            "blurb": "Skillmatics raised ₹600 cr, led by Premji Invest, to scale its fast‑growing edtech platform.",
+            "published": "2026-12-15T17:13:14+00:00"
           },
           {
-            "title": "Enio",
-            "url": "https://www.producthunt.com/products/enio",
+            "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlBPVEdFcmlfRkxZS1VQSHBRWENqUHI0MFpCZ1RqRlFsdHg1MDRyQlhXbkVFQjQzYWMyZEVFd0xwalJIZEJxOHdBeGJGUl91dVZGS0NOVnpPRWMtbFF2RzVHUXplVDZwYXpraTJhZ3JLcWZVTlY3T0RGMl9FN0RyNjlxcWhnQkVOZXVTekxQVF91YTRPQzVmaQ?oc=5",
+            "source": "Inc42",
+            "blurb": "Humanizetech.ai, founded by ex‑Tech Mahindra execs, bagged ₹25 Cr to build human‑centric AI.",
+            "published": "2026-12-15T19:20:42+00:00"
+          },
+          {
+            "title": "Nuv1",
+            "url": "https://www.producthunt.com/products/nuv1",
             "source": "Product Hunt",
-            "blurb": "Enio offers a local AI assistant that automates tasks on your PC, simplifying workflow.",
-            "published": "2026-12-14T02:34:25+00:00"
+            "blurb": "Nuv1 launches a DIY pocket AI companion that users can personalize for daily help.",
+            "published": "2026-12-15T07:53:37+00:00"
           },
           {
-            "title": "Searchlight",
-            "url": "https://www.producthunt.com/products/searchlight-3",
+            "title": "Stack Overflow for Agents",
+            "url": "https://www.producthunt.com/products/stack-overflow",
             "source": "Product Hunt",
-            "blurb": "Searchlight lets Mac users quickly find apps, files, and AI chat threads, improving productivity.",
-            "published": "2026-12-13T22:03:18+00:00"
+            "blurb": "Stack Overflow for Agents creates a community where AI agents share, verify, and search solutions.",
+            "published": "2026-12-15T06:28:36+00:00"
           }
         ]
       }
