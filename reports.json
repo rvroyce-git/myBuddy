@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:30:07+05:30",
+  "generated_at": "2026-12-17T07:45:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -209,51 +209,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-16T07:45:05+05:30",
-        "headline": "New AI papers boost model reliability, physical reasoning, and adaptive learning",
-        "summary": "Researchers propose methods to turn failures into better test-time search, improve robot manipulation geometry, learn invariant features, repurpose video trackers for policies, generate physically realistic video, and…",
+        "created_at": "2026-12-17T07:45:04+05:30",
+        "headline": "New AI tools aim to make assistants, research, and robots more adaptable and efficient",
+        "summary": "Researchers released benchmarks for audio‑visual dialogue, a navigator to spot AI research gaps, and frameworks for self‑evolving models. Advances also improve robot hand control, voice perception, and video generation…",
         "items": [
           {
-            "title": "Thanks for Failing: Better Test-Time Search from Wrong Attempts",
-            "url": "https://huggingface.co/papers/2612.21487",
+            "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+            "url": "https://huggingface.co/papers/2612.11004",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Leverages failed attempts to guide test-time search, boosting LLM inference accuracy, authors report.",
-            "published": "2026-12-13T19:00:00+00:00"
+            "blurb": "AV‑DuplexBench provides a new test for AI assistants handling continuous audio‑visual conversation.",
+            "published": "2026-12-14T19:00:00+00:00"
           },
           {
-            "title": "ArtRL: Adaptively Rewriting Tasks Online for Agentic RL",
-            "url": "https://huggingface.co/papers/2612.21970",
+            "title": "Finding scientific opportunities for artificial intelligence",
+            "url": "https://huggingface.co/papers/2612.23625",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Dynamically rewrites RL tasks online, keeping learning signal alive as policies improve, authors claim.",
-            "published": "2026-12-13T19:00:00+00:00"
+            "blurb": "AI Science Navigator scans literature to highlight promising AI research opportunities.",
+            "published": "2026-12-14T19:00:00+00:00"
           },
           {
-            "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
-            "url": "https://huggingface.co/papers/2612.22942",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Turns a 3D point tracker into a manipulation policy predicting scene motion from one RGB-D view.",
-            "published": "2026-12-13T19:00:00+00:00"
-          },
-          {
-            "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-            "url": "https://huggingface.co/papers/2612.22396",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Introduces HiDream-O1 and HiDream-A1 video models that prioritize physical dynamics and causal consistency.",
-            "published": "2026-12-13T19:00:00+00:00"
-          },
-          {
-            "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-            "url": "https://huggingface.co/papers/2612.21728",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Adds auxiliary geometry denoising to world action models, improving 3D position accuracy for robot manipulation.",
-            "published": "2026-12-13T19:00:00+00:00"
-          },
-          {
-            "title": "StrWAEs to Invariant Representations",
-            "url": "https://arxiv.org/abs/2612.23671v1",
+            "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
+            "url": "https://arxiv.org/abs/2612.25814v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Proposes StrWAEs autoencoders with structural constraints to learn representations invariant to nuisance factors.",
-            "published": "2026-12-15T03:46:47+00:00"
+            "blurb": "CubeSA introduces sparse attention to speed up multimodal video and audio generation.",
+            "published": "2026-12-16T03:17:07+00:00"
+          },
+          {
+            "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+            "url": "https://huggingface.co/papers/2612.24999",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Hierarchical policy learning guides dexterous robot hands to use tools like humans.",
+            "published": "2026-12-14T19:00:00+00:00"
+          },
+          {
+            "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+            "url": "https://huggingface.co/papers/2612.24800",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Sage Evolve offers an open‑source framework for models to self‑improve after training.",
+            "published": "2026-12-14T19:00:00+00:00"
+          },
+          {
+            "title": "People selectively humanize AI speakers during speech comprehension",
+            "url": "https://arxiv.org/abs/2612.25820v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Study finds listeners sometimes treat AI voices as human, affecting comprehension.",
+            "published": "2026-12-16T03:25:32+00:00"
           }
         ]
       }
