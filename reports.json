@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:00:18+05:30",
+  "generated_at": "2026-12-17T07:30:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -152,51 +152,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-16T07:30:04+05:30",
-        "headline": "Fine-tuning tricks boost small AI models for robots, chemistry, code and planning",
-        "summary": "Today's papers show how targeted fine‑tuning lets compact models learn new geometry, molecular edits, code fingerprints, scientific reasoning, robot tool‑free use, and numeric planning without huge resources.",
+        "created_at": "2026-12-17T07:30:05+05:30",
+        "headline": "Audio and video AI make strides in realistic generation and interactive control",
+        "summary": "Audio models still miss pitch relationships, but new diffusion systems produce high‑fidelity synced audio‑video and improve robot control. Voice tech now supports full‑duplex interaction.",
         "items": [
           {
-            "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
-            "url": "https://arxiv.org/abs/2612.22954v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Kinematic re‑anchoring lets frozen vision‑language‑action policies adapt to moved objects without retraining.",
-            "published": "2026-12-14T18:59:19+00:00"
+            "title": "RH-H3 Infinite: Real-Time and Long-Horizon Audiovisual Generation with a 33B Diffusion Transformer",
+            "url": "https://arxiv.org/abs/2612.24571v1",
+            "source": "arXiv audio & video",
+            "blurb": "RH-H3 Infinite creates synced audio‑video at 24 fps with a 33 B diffusion transformer, enabling real‑time long‑horizon…",
+            "published": "2026-12-15T14:36:41+00:00"
           },
           {
-            "title": "FLEX-Edit: Constraint-Adaptive Molecular Editing with Mode-Aware Reward Optimization",
-            "url": "https://arxiv.org/abs/2612.22775v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "FLEX‑Edit uses mode‑aware rewards to edit molecules while respecting chemical constraints.",
-            "published": "2026-12-14T17:44:21+00:00"
+            "title": "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry",
+            "url": "https://arxiv.org/abs/2612.25128v1",
+            "source": "arXiv audio & video",
+            "blurb": "Audio language models can name notes but lack relational pitch geometry, limiting melody and harmony understanding.",
+            "published": "2026-12-15T18:56:04+00:00"
           },
           {
-            "title": "Behind The Assembly Line: Detecting LLM Authorship in Compiled Go Binaries",
-            "url": "https://arxiv.org/abs/2612.22549v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Study finds LLM coding style survives compilation, enabling detection of AI‑written binaries.",
-            "published": "2026-12-14T15:49:54+00:00"
+            "title": "Google Launches Gemini Live Duplex 1, First Full-Duplex Model",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGxjQ3lNbHFKRFlxMmZ0Q1BWeHlSSlpjcms3VWJ1WGUxZ2VianNCWW1xbnFMcTA1Vm5OdFBfajhSelM4WDhZYVp3SGR1SlpKX2NiRC1PNy1sUVBPV1VWZGtaR0pKVWVleFVaRTVGRnF5cEd1eU1JS2JSamhZMWZSanIxdmgtZkJKalAxaF9IcXU?oc=5",
+            "source": "AI Weekly",
+            "blurb": "Gemini Live Duplex 1 is Google’s first full‑duplex voice model, allowing simultaneous speaking and listening.",
+            "published": "2026-12-16T21:30:08+00:00"
           },
           {
-            "title": "Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale",
-            "url": "https://arxiv.org/abs/2612.22238v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Sumeru‑4B demonstrates strong scientific reasoning on a 4‑billion‑parameter model.",
-            "published": "2026-12-14T13:26:46+00:00"
+            "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
+            "url": "https://arxiv.org/abs/2612.24777v1",
+            "source": "arXiv audio & video",
+            "blurb": "Predicting semantic latents improves world‑action models by focusing on action‑relevant features, reducing sensitivity…",
+            "published": "2026-12-15T16:13:18+00:00"
           },
           {
-            "title": "Think Faster, Act Better: Scaling Down Tool-Free Robot-Use Agents",
-            "url": "https://arxiv.org/abs/2612.21840v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "Scaling down tool‑free robot agents shows compact VLMs can still control robots.",
-            "published": "2026-12-14T09:37:35+00:00"
+            "title": "Design2Real: Programmable Indoor Walkthrough Video Generation from Floor Plans",
+            "url": "https://arxiv.org/abs/2612.24569v1",
+            "source": "arXiv audio & video",
+            "blurb": "Design2Real generates indoor walkthrough videos from floor plans, aiding architectural visualization with style prompts.",
+            "published": "2026-12-15T14:35:10+00:00"
           },
           {
-            "title": "TRACS: Combining LLM-Generated Plan Trajectories with Classical Search for Numeric Planning",
-            "url": "https://arxiv.org/abs/2612.21833v1",
-            "source": "arXiv fine-tuning",
-            "blurb": "TRACS merges LLM‑generated plans with classic search to solve numeric planning tasks.",
-            "published": "2026-12-14T09:28:12+00:00"
+            "title": "GaMEnhancer: Efficient Diffusion-Based Continuous Space-Time Video Super-Resolution with Content-Adaptive Gaussian Modeling",
+            "url": "https://arxiv.org/abs/2612.24557v1",
+            "source": "arXiv audio & video",
+            "blurb": "GaMEnhancer uses diffusion and adaptive Gaussian modeling for efficient video super‑resolution across scales.",
+            "published": "2026-12-15T14:30:28+00:00"
           }
         ]
       }
