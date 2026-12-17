@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T07:45:06+05:30",
+  "generated_at": "2026-12-17T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -266,51 +266,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-16T08:00:04+05:30",
-        "headline": "AI startups secure big funding as new AI tools hit the market",
-        "summary": "Goodfire leads with a $200 M raise, while Freebuff, Skillmatics and others also secure sizable rounds. Meanwhile, products like Nuv1 and Stack Overflow for Agents expand AI assistant options.",
+        "created_at": "2026-12-17T08:00:04+05:30",
+        "headline": "Mottu becomes unicorn with $125M funding as startups roll out new products",
+        "summary": "Mottu’s $125M round pushes it to unicorn status, and Israeli cyber firm Cyera hits a $20B valuation. Meanwhile, teams and developers get fresh tools like Clypy Teams, Insta360 Toast, Opendive, and an academic…",
         "items": [
           {
-            "title": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
-            "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-            "source": "TechCrunch Startups",
-            "blurb": "Goodfire, an OpenAI safety auditor, raised $200M to expand AI model oversight.",
-            "published": "2026-12-15T23:35:00+00:00"
+            "title": "Mottu Hits Unicorn Status with $125M Funding Round Led by Strategic Investment from Uber",
+            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPazdZWG1obDBDdTdvdjBXbC02ZXJXQXhMTHhDS2N4SzZ4eUJwQjItRlkyeDRaZnU2LW5aX1MzVDEwb0xDUmtuREJzYndVZmNZSnhJX1pmZFotVkprRl9zTkxycE9lbkZDQVlxb2czb2x2NWFTVE96Y1RScjBWYjNiVE1KU2pkRUxSaDJmaXY2SHRlSm1paEJJR1FLcm92MHZtLWwyVWJDbmR5ODk3UUp6czBkWQ?oc=5",
+            "source": "FF News",
+            "blurb": "Mottu reaches unicorn status after $125M funding round led by Uber.",
+            "published": "2026-12-16T22:11:10+00:00"
           },
           {
-            "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-            "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-            "source": "TechCrunch Startups",
-            "blurb": "Freebuff, a YC‑backed startup, secured $15M to fund ad‑supported free AI tools.",
-            "published": "2026-12-15T14:00:00+00:00"
+            "title": "Israeli firm Cyera hits $20 billion valuation, a record for local cyber startups",
+            "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQbHdYX1NDM3dHQXp4ZTd3aXNFamxGRzRGTkRtVFRES1o3MFBOa2ZBWm5OWk81M1RwUVNjb1hsa0ZYcElHWlNKZUhFdzIzRkJyc3VreF9MUmk1RUUxbU9PNE11ZnNHRmZkRzliekU4RGJXUVh6YlZrakRaUXZjVFhsOThJam9YMWdWWF80cW9qZ1VTLXVfN3haT2xuaDlNQW9VOVl4d20zSGVzTkxsbDJVTUFHbmdQRVh6UVV0UkstRnAtZWt2YjZ0NkVkRmszT2dpTHdJRVppbXVlV1dicVI3d21VX3VPcTVLcWd3Sk1PbDFYQVg3WG14ZGFPaGUzVkVQY3pJQm54cmhFX0RHVFVxaFprelF4NGJ3TEJabEVrbV92UndkSWxMdHBvZXZYYmJa?oc=5",
+            "source": "Haaretz",
+            "blurb": "Cyera valued at $20B, a record for Israeli cyber startups.",
+            "published": "2026-12-16T19:56:00+00:00"
           },
           {
-            "title": "Skillmatics raises ₹600 cr in funding round led by Premji Invest | Firm saw revenue CAGR of 53% over last 3 yrs | Inshorts",
-            "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSTlvZjNySTRzMjd1ZV84XzRseVRwdDhaVnhyVExydldTMERId3hUN1BscFNXMEV2c1ZJWE5fZlhXWnYySFBRbU5GenAxTmJzX216ZXpTNjVKRTlBY0dNemhRR0tCWWI1UjFXaEpiazI2dHlSTlUxT3NOMkItZXMxNmNSZ3ZlZHBSbXZncER2N2d3aUxacGZldUEwMm9rUnVYVXozQVNDbW1PU2c00gGyAUFVX3lxTFBWampkZzNBRzNvaWthSEdLZV9fWDNPbk14Q3RWMjRwY3I2TkVKcW16alY1OFZraldCeHpmb0dNMnU4QXdlTkpzUDhNM1c2cGxEQTRCSE1DaE9nSWlBSThfejZna05PVWRKYWFqYUdqV3FhenZHalhNa3ZqZkd0VnAxTHhCcmxNNDJfODg0SVRQUHRRcndLcVZMR3BkRElsVTBaOHMweDJJMkNlSG5kQmhobHc?oc=5",
-            "source": "Inshorts",
-            "blurb": "Skillmatics raised ₹600 cr, led by Premji Invest, to scale its fast‑growing edtech platform.",
-            "published": "2026-12-15T17:13:14+00:00"
-          },
-          {
-            "title": "Ex-Tech Mahindra Execs’ AI Venture humanizetech.ai Bags ₹25 Cr",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMlBPVEdFcmlfRkxZS1VQSHBRWENqUHI0MFpCZ1RqRlFsdHg1MDRyQlhXbkVFQjQzYWMyZEVFd0xwalJIZEJxOHdBeGJGUl91dVZGS0NOVnpPRWMtbFF2RzVHUXplVDZwYXpraTJhZ3JLcWZVTlY3T0RGMl9FN0RyNjlxcWhnQkVOZXVTekxQVF91YTRPQzVmaQ?oc=5",
-            "source": "Inc42",
-            "blurb": "Humanizetech.ai, founded by ex‑Tech Mahindra execs, bagged ₹25 Cr to build human‑centric AI.",
-            "published": "2026-12-15T19:20:42+00:00"
-          },
-          {
-            "title": "Nuv1",
-            "url": "https://www.producthunt.com/products/nuv1",
+            "title": "Clypy Teams",
+            "url": "https://www.producthunt.com/products/clypy",
             "source": "Product Hunt",
-            "blurb": "Nuv1 launches a DIY pocket AI companion that users can personalize for daily help.",
-            "published": "2026-12-15T07:53:37+00:00"
+            "blurb": "Clypy Teams offers saved replies for whole teams on any device, streamlining communication.",
+            "published": "2026-12-16T06:20:19+00:00"
           },
           {
-            "title": "Stack Overflow for Agents",
-            "url": "https://www.producthunt.com/products/stack-overflow",
+            "title": "Insta360 Toast",
+            "url": "https://www.producthunt.com/products/insta-360",
             "source": "Product Hunt",
-            "blurb": "Stack Overflow for Agents creates a community where AI agents share, verify, and search solutions.",
-            "published": "2026-12-15T06:28:36+00:00"
+            "blurb": "Insta360 Toast is a tiny color E Ink photo frame you can update remotely.",
+            "published": "2026-12-16T05:07:47+00:00"
+          },
+          {
+            "title": "Opendive",
+            "url": "https://www.producthunt.com/products/opendive-2",
+            "source": "Product Hunt",
+            "blurb": "Opendive provides an open-source Skydive alternative for Windows and macOS users.",
+            "published": "2026-12-16T04:42:39+00:00"
+          },
+          {
+            "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+            "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+            "source": "TechCrunch Startups",
+            "blurb": "UC Berkeley professor launches AI-friendly platform for academics to protect and publish papers faster.",
+            "published": "2026-12-16T20:40:08+00:00"
           }
         ]
       }
