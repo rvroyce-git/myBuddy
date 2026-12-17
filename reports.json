@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T03:00:01+05:30",
+  "generated_at": "2026-12-17T06:30:47+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-16T06:30:46+05:30",
-        "headline": "OpenAI leverages GPT‑6 to uncover new web server vulnerabilities",
-        "summary": "OpenAI used GPT‑6 Cyber to evaluate an NGINX HTTP/2 flaw, hinting at higher exploitability. In other AI moves, India’s C‑DAC extended a compute tender and Meesho adopted GPT‑6.1 for code reviews.",
+        "created_at": "2026-12-17T06:30:45+05:30",
+        "headline": "Deutsche Telekom adds real‑time AI call translation as new models beat coding benchmarks",
+        "summary": "Telecom giant uses OpenAI tools for live phone translation, while DeepSeek’s Flash model tops recent coding tests. Other firms test AI for security and research explores medical breakthroughs.",
         "items": [
           {
-            "title": "Dynamic Weird Machine Programming",
-            "url": "https://openai.com/index/dynamic-weird-machine-programming",
+            "title": "How Deutsche Telekom turns conversation into connection",
+            "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
             "source": "OpenAI News",
-            "blurb": "OpenAI used GPT‑6 Cyber to assess NGINX HTTP/2 vulnerability, showing AI can spot exploitable bugs.",
-            "published": "2026-12-15T18:00:00+00:00"
+            "blurb": "Deutsche Telekom uses OpenAI models for real‑time phone call translation, breaking language barriers.",
+            "published": "2026-12-16T00:00:00+00:00"
           },
           {
-            "title": "C-DAC extends its key AI compute tender again amid demand concerns",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbGlqQjlabkg3T3JVM1I2bWhFaTZSMURBTnBsVFFuNGRGM1pGX0t1YmxZaS15WnNnTmp4OGUzbEkwMXdxb3dhQThJV0tKM3h6dFNuVjFCU2pBZnR3RVRkR05RZFhid1BwektKSmhrNUxiM3FwR1U3ejQwUkNJQ3JiemJ0eUhZWGd6YkV3dU9XUFNOWUxFQXhWQXdSZzJvaVZMcFh5RmliZ09xSDNsMy1jb0hIcDRLY29uNFdEaGJoQ2ctVnA3OWhWT0l3N2NTNldVcThKeEVQVGUzSllGM0ZYMFljc9IB6AFBVV95cUxPVXVGZkVnSk82ejMtVTBNUWoyVk5mZUNjZHRTaTZIZHd6NGpralpSYklodXNuZzQzQk9hbk9TbHByRmRmWE1wQlhKeTJhQnBvSFVIVG5aanZXcUx3dnBHZTJMeTNISm1xS1NvRndLWlNWZ2NwMVFvS0VMR09NamVMOERENGFLVWh0bjllZzlfN1pJT01SS3pFOGhuRWl3aVZEalZkQ0ZmbC12WFpEWlRrRm1UbHNwLXI2eHBUWjRHRzF3U0hjd3FzV1dHTlpEa2gwY3dTZFFyNEVmcnBZQmFpUjVXanA3bkFt?oc=5",
-            "source": "The Economic Times",
-            "blurb": "C‑DAC in India extended its key AI compute tender, reflecting demand uncertainty.",
-            "published": "2026-12-16T00:30:00+00:00"
-          },
-          {
-            "title": "How Meesho lets AI clear low-risk pull requests",
-            "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-            "source": "OpenAI News",
-            "blurb": "Meesho deployed GPT‑6.1 to automatically approve low‑risk pull requests, easing developer workload.",
-            "published": "2026-12-15T08:00:00+00:00"
-          },
-          {
-            "title": "A more helpful creative agent in Google Flow",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-            "source": "Google AI Blog",
-            "blurb": "Google launched a more helpful creative agent in its Flow platform.",
-            "published": "2026-12-15T18:00:00+00:00"
-          },
-          {
-            "title": "CVS's Mandatory Prescription App Trains AI/sells ads based on your health info",
-            "url": "https://www.health100.com/phr_privacy_policy",
+            "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
+            "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
             "source": "Hacker News",
-            "blurb": "CVS required a prescription app that trains AI and sells ads using health data.",
-            "published": "2026-12-15T20:48:44+00:00"
+            "blurb": "DeepSeek Flash outperforms Sonnet 5.5 and GPT‑6 Astra on a coding benchmark.",
+            "published": "2026-12-16T16:53:55+00:00"
           },
           {
-            "title": "How Gemini 4 is helping scientists accelerate their research",
-            "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-            "source": "Google AI Blog",
-            "blurb": "Gemini 4 is being used to speed scientific research, according to Google.",
-            "published": "2026-12-15T17:30:00+00:00"
+            "title": "How Brex is testing Daybreak to speed up security reviews",
+            "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+            "source": "OpenAI News",
+            "blurb": "Brex tests Daybreak to speed security reviews, helping engineers prioritize alerts.",
+            "published": "2026-12-16T00:00:00+00:00"
+          },
+          {
+            "title": "Artificial intelligence could uncover entirely new ways of treating cancer",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2FNTG01SjFQWjd4WklTcEhZdEh5cGd5UUV1ZHVVN1JCcW44NTNYaTllNU56NXVsSWNuVVhmZWU2UW5hMFNXa2RxYWhBcTFZcWdXQTh1S3BOYVV6UkJ4bUJDSFQ5X1ZqdkNYcHdiNDA2ek81Zm1nUHlqTnJYMEtFMnZ6WWtnRE9pUC1uN3d2NDRnejV2MlRITTRvQ3M0NFQ3bTA2Nl9ia0F6QmhRNG9GRGpwQzdNVEo1N3ozSmZ3?oc=5",
+            "source": "The Institute of Cancer Research (ICR)",
+            "blurb": "Institute of Cancer Research says AI could reveal new cancer treatment methods.",
+            "published": "2026-12-17T00:05:17+00:00"
+          },
+          {
+            "title": "Artificial intelligence takes center stage at G20 Summit",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0NsSGhkSDBHa3oxSjhaV1p5eEk3Q28yRmNUQkxmUEdtT1VJVE9kYlBJVTA0NzVGa3NuZThtQm4xUWpVVTltSFYyUzRHeTBsVWZfdnh4YzBaTEFnbmJjdW5pU0U1T2xtRlI4dC1VV3IzNS1udkROMDVET2dZVENPYjJ0bDFWZFVWeXROYjlORG9ZeURlYVFybXA5dXMyWmRlMUpGQ2tadU9TVVXSAbMBQVVfeXFMTkd2S3lXUHlYMFdReUpaNlYzQy1jbDdxeGVmTmFIX01rRmt2ZUJqcGtJR0FxanJ2S0NhRy1BTzNUOUhEMFpGVjNncjFXVi1LSE4zUTNTeFp6ekpVWjQ5WTBlUTluQ1FPeWQ5d3NLZHBlbDJZOGM2ZDNjVVFWZkNsZGw5c2NwTnlrQkhyalUxdF9iZGt4V0JqSkV2NWc1dEctaEF6cEZSaXhOM3hDVkFUZnZTWGs?oc=5",
+            "source": "NBC 6 South Florida",
+            "blurb": "AI featured prominently at the G20 Summit, signaling global policy interest.",
+            "published": "2026-12-17T00:11:37+00:00"
+          },
+          {
+            "title": "How Agentic AI Could Revolutionize 6G Networks",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRmhBaXg0TWtFa1dQUG92LWdaZDZoeC1fSU9MaTRxZ29xSlhaZ3FnRTdaUnVWV2licDdqcjdIT3RNWkxvaTRmQmpReU9xZklZVGIyWncyejUzektVTXBHWlUydU9ZQTM3bndINWEwY3JiZko0dmdwWDlsMmdlaE1uX2dZUFNTQVd3VzRPQVdRbFl3Nm5IOWFBSzdZU1ZVU2htTnNJM2lJUm9ydWdySDM1RVVhaVFXQ0ZkQTduYmRJaWpZRmFLYWZDZURHLUNsZlozaUE?oc=5",
+            "source": "Design News",
+            "blurb": "Design News suggests agentic AI may transform future 6G network development.",
+            "published": "2026-12-16T23:41:34+00:00"
           }
         ]
       }
