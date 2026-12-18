@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:00:01+05:30",
+  "generated_at": "2026-12-18T06:30:52+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-17T06:30:45+05:30",
-        "headline": "Deutsche Telekom adds real‑time AI call translation as new models beat coding benchmarks",
-        "summary": "Telecom giant uses OpenAI tools for live phone translation, while DeepSeek’s Flash model tops recent coding tests. Other firms test AI for security and research explores medical breakthroughs.",
+        "created_at": "2026-12-18T06:30:51+05:30",
+        "headline": "AI expands into elections, finance, education, and biotech while militaries ramp up use",
+        "summary": "OpenAI reports ChatGPT aided voters and outlines steps to prevent AI election misuse; Google launches AI‑powered Finance app and restricts AI in schools; Russia plans more battlefield AI; new AI tools debut in biotech.",
         "items": [
           {
-            "title": "How Deutsche Telekom turns conversation into connection",
-            "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+            "title": "Global post-election report",
+            "url": "https://openai.com/index/global-post-election-report",
             "source": "OpenAI News",
-            "blurb": "Deutsche Telekom uses OpenAI models for real‑time phone call translation, breaking language barriers.",
-            "published": "2026-12-16T00:00:00+00:00"
+            "blurb": "OpenAI reports ChatGPT aided voters and outlines steps to prevent AI election misuse.",
+            "published": "2026-12-17T17:00:00+00:00"
           },
           {
-            "title": "New DeepSeek Flash beats Sonnet 5.5 and GPT-6 Astra on our coding benchmark",
-            "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark",
-            "source": "Hacker News",
-            "blurb": "DeepSeek Flash outperforms Sonnet 5.5 and GPT‑6 Astra on a coding benchmark.",
-            "published": "2026-12-16T16:53:55+00:00"
+            "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVBUb1Q4WHB6aTFuZWxDbTBYUm5ZbGlUUEhuRWU2NFpYVzc5cXhkRkZ6RGItclpNd3lMeHFQN2xmQmJBZE1paWdPQlJ4ZEY3amQyUllTcWVfUzBMcUEzVTFpcTM3VWMtd2hhZjlIaEV0b2Q3UXQ3dkFsZGt1Z29zMEJWcnVwdUxqR2V0YVpVcA?oc=5",
+            "source": "The Guardian",
+            "blurb": "Russia says it will deploy more AI weapons on the battlefield, per Putin.",
+            "published": "2026-12-18T00:49:00+00:00"
           },
           {
-            "title": "How Brex is testing Daybreak to speed up security reviews",
-            "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-            "source": "OpenAI News",
-            "blurb": "Brex tests Daybreak to speed security reviews, helping engineers prioritize alerts.",
-            "published": "2026-12-16T00:00:00+00:00"
+            "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+            "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+            "source": "Google AI Blog",
+            "blurb": "Google releases AI‑enhanced Finance app for iOS, offering real‑time data and insights.",
+            "published": "2026-12-17T17:00:00+00:00"
           },
           {
-            "title": "Artificial intelligence could uncover entirely new ways of treating cancer",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNN2FNTG01SjFQWjd4WklTcEhZdEh5cGd5UUV1ZHVVN1JCcW44NTNYaTllNU56NXVsSWNuVVhmZWU2UW5hMFNXa2RxYWhBcTFZcWdXQTh1S3BOYVV6UkJ4bUJDSFQ5X1ZqdkNYcHdiNDA2ek81Zm1nUHlqTnJYMEtFMnZ6WWtnRE9pUC1uN3d2NDRnejV2MlRITTRvQ3M0NFQ3bTA2Nl9ia0F6QmhRNG9GRGpwQzdNVEo1N3ozSmZ3?oc=5",
-            "source": "The Institute of Cancer Research (ICR)",
-            "blurb": "Institute of Cancer Research says AI could reveal new cancer treatment methods.",
-            "published": "2026-12-17T00:05:17+00:00"
+            "title": "Google limits artificial intelligence features in the classroom",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFl2Y1FKRlQxTjVfcjVpaWtMWFNGQlJVNUVpNWVJOHh2ZkF1UW5NX0FOOUV6NWMzbWFFUmF0dnNpT3FkS2sybnpwQXRFX2FXek1QWU5QbjZTSGZIaXdOMFptY295bUstSDluckJ1Z01ELU5teFNhNDRDREFFbFFETk9Jb0RRTW5PWFhOb2t4TFpxRlpWMG03V1Znbw?oc=5",
+            "source": "Yahoo",
+            "blurb": "Google restricts AI features in classrooms, limiting student access to certain tools.",
+            "published": "2026-12-17T23:12:00+00:00"
           },
           {
-            "title": "Artificial intelligence takes center stage at G20 Summit",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb0NsSGhkSDBHa3oxSjhaV1p5eEk3Q28yRmNUQkxmUEdtT1VJVE9kYlBJVTA0NzVGa3NuZThtQm4xUWpVVTltSFYyUzRHeTBsVWZfdnh4YzBaTEFnbmJjdW5pU0U1T2xtRlI4dC1VV3IzNS1udkROMDVET2dZVENPYjJ0bDFWZFVWeXROYjlORG9ZeURlYVFybXA5dXMyWmRlMUpGQ2tadU9TVVXSAbMBQVVfeXFMTkd2S3lXUHlYMFdReUpaNlYzQy1jbDdxeGVmTmFIX01rRmt2ZUJqcGtJR0FxanJ2S0NhRy1BTzNUOUhEMFpGVjNncjFXVi1LSE4zUTNTeFp6ekpVWjQ5WTBlUTluQ1FPeWQ5d3NLZHBlbDJZOGM2ZDNjVVFWZkNsZGw5c2NwTnlrQkhyalUxdF9iZGt4V0JqSkV2NWc1dEctaEF6cEZSaXhOM3hDVkFUZnZTWGs?oc=5",
-            "source": "NBC 6 South Florida",
-            "blurb": "AI featured prominently at the G20 Summit, signaling global policy interest.",
-            "published": "2026-12-17T00:11:37+00:00"
+            "title": "Introducing EmbeddingGemma for Biomedicine",
+            "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+            "source": "Google AI Blog",
+            "blurb": "Google AI introduces EmbeddingGemma, a model tailored for biomedical research.",
+            "published": "2026-12-17T17:00:00+00:00"
           },
           {
-            "title": "How Agentic AI Could Revolutionize 6G Networks",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRmhBaXg0TWtFa1dQUG92LWdaZDZoeC1fSU9MaTRxZ29xSlhaZ3FnRTdaUnVWV2licDdqcjdIT3RNWkxvaTRmQmpReU9xZklZVGIyWncyejUzektVTXBHWlUydU9ZQTM3bndINWEwY3JiZko0dmdwWDlsMmdlaE1uX2dZUFNTQVd3VzRPQVdRbFl3Nm5IOWFBSzdZU1ZVU2htTnNJM2lJUm9ydWdySDM1RVVhaVFXQ0ZkQTduYmRJaWpZRmFLYWZDZURHLUNsZlozaUE?oc=5",
-            "source": "Design News",
-            "blurb": "Design News suggests agentic AI may transform future 6G network development.",
-            "published": "2026-12-16T23:41:34+00:00"
+            "title": "Conversational AI tool makes it easier to learn what proteins do",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WeFU2WVMtWmkxaXgxZFE3UU9iV2tJQVc4S3k0M19TdzVSTUhLVFFGVmJleGQ3aXROelN6UXJ2Y1l3Y01fMjE2ODVRNmRWbDZ3ZUpiUWtlZWx3Um01UW81dVZNY25kWU5HV2ZIal9jSlJsMjlyTk15YW5TZU5XQQ?oc=5",
+            "source": "Phys.org",
+            "blurb": "New conversational AI helps researchers quickly learn protein functions.",
+            "published": "2026-12-18T00:20:01+00:00"
           }
         ]
       }
