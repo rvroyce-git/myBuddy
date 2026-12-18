@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:45:05+05:30",
+  "generated_at": "2026-12-18T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -266,51 +266,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-17T08:00:04+05:30",
-        "headline": "Mottu becomes unicorn with $125M funding as startups roll out new products",
-        "summary": "Mottu’s $125M round pushes it to unicorn status, and Israeli cyber firm Cyera hits a $20B valuation. Meanwhile, teams and developers get fresh tools like Clypy Teams, Insta360 Toast, Opendive, and an academic…",
+        "created_at": "2026-12-18T08:00:05+05:30",
+        "headline": "Big funding fuels infrastructure finance, AI video, and robot‑rental startups",
+        "summary": "Crux secured $100 M to expand infrastructure financing, while Higgsfield scales AI video, Robotat raises SAR 360 K to lease robots, and new tools like Hermes Mobile, Metergraph and Google Maps Simulator launch.",
         "items": [
           {
-            "title": "Mottu Hits Unicorn Status with $125M Funding Round Led by Strategic Investment from Uber",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPazdZWG1obDBDdTdvdjBXbC02ZXJXQXhMTHhDS2N4SzZ4eUJwQjItRlkyeDRaZnU2LW5aX1MzVDEwb0xDUmtuREJzYndVZmNZSnhJX1pmZFotVkprRl9zTkxycE9lbkZDQVlxb2czb2x2NWFTVE96Y1RScjBWYjNiVE1KU2pkRUxSaDJmaXY2SHRlSm1paEJJR1FLcm92MHZtLWwyVWJDbmR5ODk3UUp6czBkWQ?oc=5",
-            "source": "FF News",
-            "blurb": "Mottu reaches unicorn status after $125M funding round led by Uber.",
-            "published": "2026-12-16T22:11:10+00:00"
+            "title": "Infrastructure financing startup Crux raises $100M in funding",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSTBhZThHVEgtMm11RlJCbjFyLVQtR2Y4aGtXN3lkZFo0bXVTTlRldzVuc1pQdFhxV1pxb0xla3p4c0xleEgxeE5nT3RrdGI4b1lQUmFRNWxQNWgzWFdTRjBIOUluYmtEbmdET0ljcUk2eUZranZCN2U0eGlJWG1QQkJHWFEtY3QzdVlJck9KTGNZTy13anBUZFBrMGNEQQ?oc=5",
+            "source": "SiliconANGLE",
+            "blurb": "Crux raises $100 M to grow its infrastructure financing platform for developers.",
+            "published": "2026-12-17T23:48:00+00:00"
           },
           {
-            "title": "Israeli firm Cyera hits $20 billion valuation, a record for local cyber startups",
-            "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQbHdYX1NDM3dHQXp4ZTd3aXNFamxGRzRGTkRtVFRES1o3MFBOa2ZBWm5OWk81M1RwUVNjb1hsa0ZYcElHWlNKZUhFdzIzRkJyc3VreF9MUmk1RUUxbU9PNE11ZnNHRmZkRzliekU4RGJXUVh6YlZrakRaUXZjVFhsOThJam9YMWdWWF80cW9qZ1VTLXVfN3haT2xuaDlNQW9VOVl4d20zSGVzTkxsbDJVTUFHbmdQRVh6UVV0UkstRnAtZWt2YjZ0NkVkRmszT2dpTHdJRVppbXVlV1dicVI3d21VX3VPcTVLcWd3Sk1PbDFYQVg3WG14ZGFPaGUzVkVQY3pJQm54cmhFX0RHVFVxaFprelF4NGJ3TEJabEVrbV92UndkSWxMdHBvZXZYYmJa?oc=5",
-            "source": "Haaretz",
-            "blurb": "Cyera valued at $20B, a record for Israeli cyber startups.",
-            "published": "2026-12-16T19:56:00+00:00"
-          },
-          {
-            "title": "Clypy Teams",
-            "url": "https://www.producthunt.com/products/clypy",
-            "source": "Product Hunt",
-            "blurb": "Clypy Teams offers saved replies for whole teams on any device, streamlining communication.",
-            "published": "2026-12-16T06:20:19+00:00"
-          },
-          {
-            "title": "Insta360 Toast",
-            "url": "https://www.producthunt.com/products/insta-360",
-            "source": "Product Hunt",
-            "blurb": "Insta360 Toast is a tiny color E Ink photo frame you can update remotely.",
-            "published": "2026-12-16T05:07:47+00:00"
-          },
-          {
-            "title": "Opendive",
-            "url": "https://www.producthunt.com/products/opendive-2",
-            "source": "Product Hunt",
-            "blurb": "Opendive provides an open-source Skydive alternative for Windows and macOS users.",
-            "published": "2026-12-16T04:42:39+00:00"
-          },
-          {
-            "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
-            "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+            "title": "How Higgsfield built a fast-growing business around AI video",
+            "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
             "source": "TechCrunch Startups",
-            "blurb": "UC Berkeley professor launches AI-friendly platform for academics to protect and publish papers faster.",
-            "published": "2026-12-16T20:40:08+00:00"
+            "blurb": "Higgsfield builds AI video tools, driving rapid growth in content creation.",
+            "published": "2026-12-17T04:53:24+00:00"
+          },
+          {
+            "title": "Saudi Startup Robotat Closes SAR 360K Round to Rent Out Robots to Farms and Solar Plants",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQU84Y1M3QjdnRklpLUQweXAxS2lOOE82TmpBZ0tZejRGREMwMlBaV1RXYzBlWlVvYmRFMWxsQTVmc0NLUC16TzN5ZzFnU2QyUDNPQU1IMzdBc0V0TVFxa0didEREUFZrdUptaE5fWGZjbTJFSVVHRG50WUxXamRPVmdvSUpuaTEzM0otbTQxWVhPc2RRWk91bklwS2l4WU94anh1TGxkZVZkVWVXUUpBMFBVNEc1dw?oc=5",
+            "source": "Arageek",
+            "blurb": "Robotat closes SAR 360 K round to rent robots for farms and solar sites.",
+            "published": "2026-12-17T17:48:23+00:00"
+          },
+          {
+            "title": "Google Maps Driving Simulator",
+            "url": "https://www.producthunt.com/products/google-maps-driving-simulator",
+            "source": "Product Hunt",
+            "blurb": "Google Maps Driving Simulator lets users pilot cars and trains worldwide in a browser.",
+            "published": "2026-12-17T01:04:35+00:00"
+          },
+          {
+            "title": "Hermes Mobile",
+            "url": "https://www.producthunt.com/products/hermes-4",
+            "source": "Product Hunt",
+            "blurb": "Hermes Mobile releases official Hermes Agent app for iOS and Android.",
+            "published": "2026-12-17T02:43:15+00:00"
+          },
+          {
+            "title": "Metergraph Fine Tuned Models",
+            "url": "https://www.producthunt.com/products/metergraph",
+            "source": "Product Hunt",
+            "blurb": "Metergraph offers fine‑tuned open‑weight models using production trace data.",
+            "published": "2026-12-17T01:31:27+00:00"
           }
         ]
       }
