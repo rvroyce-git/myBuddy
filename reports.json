@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:30:05+05:30",
+  "generated_at": "2026-12-18T07:45:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -209,51 +209,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-17T07:45:04+05:30",
-        "headline": "New AI tools aim to make assistants, research, and robots more adaptable and efficient",
-        "summary": "Researchers released benchmarks for audio‑visual dialogue, a navigator to spot AI research gaps, and frameworks for self‑evolving models. Advances also improve robot hand control, voice perception, and video generation…",
+        "created_at": "2026-12-18T07:45:03+05:30",
+        "headline": "New AI papers tackle memory, search, tokenization, and cross‑language challenges",
+        "summary": "Researchers propose methods to give language models fresh memory, use site‑specific search, replace tokenizers with neural models, distill context on‑the‑fly, study emotion labeling, and improve cross‑lingual model…",
         "items": [
           {
-            "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-            "url": "https://huggingface.co/papers/2612.11004",
+            "title": "Fast Weight External Memory",
+            "url": "https://huggingface.co/papers/2612.27029",
             "source": "Hugging Face Daily Papers",
-            "blurb": "AV‑DuplexBench provides a new test for AI assistants handling continuous audio‑visual conversation.",
-            "published": "2026-12-14T19:00:00+00:00"
+            "blurb": "Adds fast‑weight external memory so models can form new memories and learn continuously.",
+            "published": "2026-12-16T12:37:31+00:00"
           },
           {
-            "title": "Finding scientific opportunities for artificial intelligence",
-            "url": "https://huggingface.co/papers/2612.23625",
+            "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
+            "url": "https://huggingface.co/papers/2612.26861",
             "source": "Hugging Face Daily Papers",
-            "blurb": "AI Science Navigator scans literature to highlight promising AI research opportunities.",
-            "published": "2026-12-14T19:00:00+00:00"
+            "blurb": "Uses website‑specific search endpoints, letting LLM agents find pages missed by generic engines.",
+            "published": "2026-12-16T11:05:24+00:00"
           },
           {
-            "title": "CubeSA: Token-Level Sparse Attention for Multimodal Diffusion Transformers",
-            "url": "https://arxiv.org/abs/2612.25814v1",
+            "title": "Implicit Neural Tokenizers",
+            "url": "https://huggingface.co/papers/2612.26601",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Introduces Implicit Neural Tokenizers, neural replacements for subword tokenizers compatible with existing models.",
+            "published": "2026-12-16T08:53:58+00:00"
+          },
+          {
+            "title": "Online Context Distillation: Learning from a Single Forward Pass",
+            "url": "https://huggingface.co/papers/2612.26372",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Online‑context‑distillation learns a LoRA adapter during a single forward pass, skipping separate training.",
+            "published": "2026-12-16T06:09:37+00:00"
+          },
+          {
+            "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
+            "url": "https://arxiv.org/abs/2612.27802v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "CubeSA introduces sparse attention to speed up multimodal video and audio generation.",
-            "published": "2026-12-16T03:17:07+00:00"
+            "blurb": "LLMs improve human emotion estimates for body movement but cannot capture full observer disagreement.",
+            "published": "2026-12-17T03:04:01+00:00"
           },
           {
-            "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-            "url": "https://huggingface.co/papers/2612.24999",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Hierarchical policy learning guides dexterous robot hands to use tools like humans.",
-            "published": "2026-12-14T19:00:00+00:00"
-          },
-          {
-            "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-            "url": "https://huggingface.co/papers/2612.24800",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Sage Evolve offers an open‑source framework for models to self‑improve after training.",
-            "published": "2026-12-14T19:00:00+00:00"
-          },
-          {
-            "title": "People selectively humanize AI speakers during speech comprehension",
-            "url": "https://arxiv.org/abs/2612.25820v1",
+            "title": "How Language Structure Shapes Cross-Lingual Model Merging",
+            "url": "https://arxiv.org/abs/2612.27812v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Study finds listeners sometimes treat AI voices as human, affecting comprehension.",
-            "published": "2026-12-16T03:25:32+00:00"
+            "blurb": "Analyzes why weight‑space model merging works unevenly across 30 languages, revealing language‑structure effects.",
+            "published": "2026-12-17T03:11:31+00:00"
           }
         ]
       }
