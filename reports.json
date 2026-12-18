@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:30:52+05:30",
+  "generated_at": "2026-12-18T07:00:17+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,51 +66,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-17T07:00:16+05:30",
-        "headline": "Critical Cisco firewall flaw and Linux kernel exploit top active threats",
-        "summary": "Cisco ASA/FTD devices face a CVSS 10.0 remote code flaw, while a new Linux kernel bug lets unprivileged users gain root. Several other exploits affect firewalls, Android tablets, and developer tools.",
+        "created_at": "2026-12-18T07:00:15+05:30",
+        "headline": "Critical code‑execution flaws hit Node.js, PHP and key devices",
+        "summary": "Remote code execution bugs in Node.js and PHP demand immediate updates; several device firmware flaws also require patches.",
         "items": [
           {
-            "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-            "url": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+            "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+            "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
             "source": "The Hacker News",
-            "blurb": "Cisco ASA/FTD firewalls vulnerable to CVE-2026-131524, CVSS 10.0 remote code execution, actively exploited.",
-            "published": "2026-12-16T18:49:03+00:00"
+            "blurb": "Node.js 26 JSON.parse flaw allows unauthenticated remote code execution; update immediately.",
+            "published": "2026-12-17T19:48:21+00:00"
           },
           {
-            "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-            "url": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+            "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+            "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
             "source": "The Hacker News",
-            "blurb": "Linux kernel Dirty Wrap (CVE-2026-14593) lets unprivileged users gain root, can escape Docker containers.",
-            "published": "2026-12-16T19:26:51+00:00"
+            "blurb": "PHP critical Apache module bugs permit command execution; upgrade to patched versions.",
+            "published": "2026-12-17T14:55:00+00:00"
           },
           {
-            "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-            "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-            "source": "BleepingComputer",
-            "blurb": "FortiWeb authentication bypass creates rogue admin accounts, enabling configuration theft and internal access.",
-            "published": "2026-12-16T20:42:34+00:00"
-          },
-          {
-            "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+            "title": "Inductive Automation Ignition",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
             "source": "CISA Advisories",
-            "blurb": "CISA adds 22 actively exploited CVEs, including Zyxel firewalls and Apple products, to its KEV catalog.",
-            "published": "2026-12-16T12:00:00+00:00"
+            "blurb": "Ignition gateway (CVE‑2026‑146833) can modify database records; apply vendor patch.",
+            "published": "2026-12-17T12:00:00+00:00"
           },
           {
-            "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-            "url": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-            "source": "The Hacker News",
-            "blurb": "German BSI warns users of Keenadu-infected Android tablets via on‑screen alerts.",
-            "published": "2026-12-16T17:00:55+00:00"
+            "title": "DPS Telecom NetGuardian832-G5",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+            "source": "CISA Advisories",
+            "blurb": "NetGuardian832‑G5 (CVE‑2026‑134590,‑134906) allows full device control; install updates.",
+            "published": "2026-12-17T12:00:00+00:00"
           },
           {
-            "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-            "url": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-            "source": "The Hacker News",
-            "blurb": "Julia CI breach exposed AWS keys and PyPI tokens; issue now mitigated.",
-            "published": "2026-12-16T16:56:17+00:00"
+            "title": "Lantronix Inc. EDS5000",
+            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+            "source": "CISA Advisories",
+            "blurb": "Lantronix EDS5000 vulnerability lets unauthenticated file overwrite; update firmware.",
+            "published": "2026-12-17T12:00:00+00:00"
+          },
+          {
+            "title": "Booking.com warns of third-party breach exposing ID verification data",
+            "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+            "source": "BleepingComputer",
+            "blurb": "Booking.com third‑party ID verification breach exposed personal documents; monitor accounts for misuse.",
+            "published": "2026-12-17T20:19:23+00:00"
           }
         ]
       }
