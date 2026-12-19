@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:00:02+05:30",
+  "generated_at": "2026-12-19T06:30:45+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-18T06:30:51+05:30",
-        "headline": "AI expands into elections, finance, education, and biotech while militaries ramp up use",
-        "summary": "OpenAI reports ChatGPT aided voters and outlines steps to prevent AI election misuse; Google launches AI‑powered Finance app and restricts AI in schools; Russia plans more battlefield AI; new AI tools debut in biotech.",
+        "created_at": "2026-12-19T06:30:44+05:30",
+        "headline": "OpenAI adds real‑time video to ChatGPT with GPT‑Live‑1.2",
+        "summary": "OpenAI launches GPT‑Live‑1.2, giving ChatGPT real‑time video chat. Meanwhile Meta’s book‑scanning plan, retailer AI‑toy recalls, and OpenAI’s oversight study highlight industry’s rapid changes and risks.",
         "items": [
           {
-            "title": "Global post-election report",
-            "url": "https://openai.com/index/global-post-election-report",
+            "title": "Introducing GPT-Live-1.2 with full-duplex video",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
             "source": "OpenAI News",
-            "blurb": "OpenAI reports ChatGPT aided voters and outlines steps to prevent AI election misuse.",
-            "published": "2026-12-17T17:00:00+00:00"
+            "blurb": "GPT‑Live‑1.2 adds full‑duplex video, letting ChatGPT see and respond in real time.",
+            "published": "2026-12-18T08:00:00+00:00"
           },
           {
-            "title": "Ukraine war briefing: Russia to roll out more AI on battlefield, Putin says",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSXhscHoyV2kxNXVNSzFWN25zc1VMeFpVVHZWMGFBQmxBLVBUb1Q4WHB6aTFuZWxDbTBYUm5ZbGlUUEhuRWU2NFpYVzc5cXhkRkZ6RGItclpNd3lMeHFQN2xmQmJBZE1paWdPQlJ4ZEY3amQyUllTcWVfUzBMcUEzVTFpcTM3VWMtd2hhZjlIaEV0b2Q3UXQ3dkFsZGt1Z29zMEJWcnVwdUxqR2V0YVpVcA?oc=5",
-            "source": "The Guardian",
-            "blurb": "Russia says it will deploy more AI weapons on the battlefield, per Putin.",
-            "published": "2026-12-18T00:49:00+00:00"
+            "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
+            "source": "USA Today",
+            "blurb": "Meta planned to scan and destroy millions of books for AI training, court documents show.",
+            "published": "2026-12-18T23:57:00+00:00"
           },
           {
-            "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-            "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-            "source": "Google AI Blog",
-            "blurb": "Google releases AI‑enhanced Finance app for iOS, offering real‑time data and insights.",
-            "published": "2026-12-17T17:00:00+00:00"
+            "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+            "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+            "source": "Hacker News",
+            "blurb": "Major US retailers withdrew AI chatbot toys after consumer tests revealed troubling behavior.",
+            "published": "2026-12-18T18:16:57+00:00"
           },
           {
-            "title": "Google limits artificial intelligence features in the classroom",
-            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVFl2Y1FKRlQxTjVfcjVpaWtMWFNGQlJVNUVpNWVJOHh2ZkF1UW5NX0FOOUV6NWMzbWFFUmF0dnNpT3FkS2sybnpwQXRFX2FXek1QWU5QbjZTSGZIaXdOMFptY295bUstSDluckJ1Z01ELU5teFNhNDRDREFFbFFETk9Jb0RRTW5PWFhOb2t4TFpxRlpWMG03V1Znbw?oc=5",
-            "source": "Yahoo",
-            "blurb": "Google restricts AI features in classrooms, limiting student access to certain tools.",
-            "published": "2026-12-17T23:12:00+00:00"
+            "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "source": "OpenAI News",
+            "blurb": "OpenAI tracks human oversight of Codex‑driven experiments, measuring researcher detection rates.",
+            "published": "2026-12-18T11:30:00+00:00"
           },
           {
-            "title": "Introducing EmbeddingGemma for Biomedicine",
-            "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-            "source": "Google AI Blog",
-            "blurb": "Google AI introduces EmbeddingGemma, a model tailored for biomedical research.",
-            "published": "2026-12-17T17:00:00+00:00"
+            "title": "Three bugs in Anthropic's verified Rattle parser",
+            "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+            "source": "Hacker News",
+            "blurb": "Anthropic’s verified Rattle parser contains three bugs, raising reliability concerns.",
+            "published": "2026-12-18T23:17:24+00:00"
           },
           {
-            "title": "Conversational AI tool makes it easier to learn what proteins do",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9WeFU2WVMtWmkxaXgxZFE3UU9iV2tJQVc4S3k0M19TdzVSTUhLVFFGVmJleGQ3aXROelN6UXJ2Y1l3Y01fMjE2ODVRNmRWbDZ3ZUpiUWtlZWx3Um01UW81dVZNY25kWU5HV2ZIal9jSlJsMjlyTk15YW5TZU5XQQ?oc=5",
-            "source": "Phys.org",
-            "blurb": "New conversational AI helps researchers quickly learn protein functions.",
-            "published": "2026-12-18T00:20:01+00:00"
+            "title": "Sparta Board Approves New AI Policy",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0lFUl9NaVk0dVBmakdORVI3YmljYTBrbDlOWDhPWmNoT1E2bkhqRXc2SlRHN1dMRDM5cGVoUkdLS3lCNVB2U2IzbWZSdzVUYUg4UlFOai14a0RsVXlEQV9MbC0tY1MxNHJ2NldwLXIxeXRIQnk2RjNxRDNuMFpBbV9CVlJfSktBYllyczI1a2U?oc=5",
+            "source": "The UC Now",
+            "blurb": "Sparta Board approved a new AI policy, details not disclosed.",
+            "published": "2026-12-19T00:39:14+00:00"
           }
         ]
       }
