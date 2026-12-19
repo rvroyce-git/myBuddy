@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:45:04+05:30",
+  "generated_at": "2026-12-19T08:00:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -266,51 +266,44 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-18T08:00:05+05:30",
-        "headline": "Big funding fuels infrastructure finance, AI video, and robot‑rental startups",
-        "summary": "Crux secured $100 M to expand infrastructure financing, while Higgsfield scales AI video, Robotat raises SAR 360 K to lease robots, and new tools like Hermes Mobile, Metergraph and Google Maps Simulator launch.",
+        "created_at": "2026-12-19T08:00:03+05:30",
+        "headline": "New AI‑enhanced tools and games debut on Product Hunt this week",
+        "summary": "Five fresh products launched, ranging from AI‑powered knowledge bases and search APIs to collaborative game and prototype tools, targeting creators, developers, and casual gamers.",
         "items": [
           {
-            "title": "Infrastructure financing startup Crux raises $100M in funding",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSTBhZThHVEgtMm11RlJCbjFyLVQtR2Y4aGtXN3lkZFo0bXVTTlRldzVuc1pQdFhxV1pxb0xla3p4c0xleEgxeE5nT3RrdGI4b1lQUmFRNWxQNWgzWFdTRjBIOUluYmtEbmdET0ljcUk2eUZranZCN2U0eGlJWG1QQkJHWFEtY3QzdVlJck9KTGNZTy13anBUZFBrMGNEQQ?oc=5",
-            "source": "SiliconANGLE",
-            "blurb": "Crux raises $100 M to grow its infrastructure financing platform for developers.",
-            "published": "2026-12-17T23:48:00+00:00"
-          },
-          {
-            "title": "How Higgsfield built a fast-growing business around AI video",
-            "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-            "source": "TechCrunch Startups",
-            "blurb": "Higgsfield builds AI video tools, driving rapid growth in content creation.",
-            "published": "2026-12-17T04:53:24+00:00"
-          },
-          {
-            "title": "Saudi Startup Robotat Closes SAR 360K Round to Rent Out Robots to Farms and Solar Plants",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQU84Y1M3QjdnRklpLUQweXAxS2lOOE82TmpBZ0tZejRGREMwMlBaV1RXYzBlWlVvYmRFMWxsQTVmc0NLUC16TzN5ZzFnU2QyUDNPQU1IMzdBc0V0TVFxa0didEREUFZrdUptaE5fWGZjbTJFSVVHRG50WUxXamRPVmdvSUpuaTEzM0otbTQxWVhPc2RRWk91bklwS2l4WU94anh1TGxkZVZkVWVXUUpBMFBVNEc1dw?oc=5",
-            "source": "Arageek",
-            "blurb": "Robotat closes SAR 360 K round to rent robots for farms and solar sites.",
-            "published": "2026-12-17T17:48:23+00:00"
-          },
-          {
-            "title": "Google Maps Driving Simulator",
-            "url": "https://www.producthunt.com/products/google-maps-driving-simulator",
+            "title": "Vaultite",
+            "url": "https://www.producthunt.com/products/vaultite",
             "source": "Product Hunt",
-            "blurb": "Google Maps Driving Simulator lets users pilot cars and trains worldwide in a browser.",
-            "published": "2026-12-17T01:04:35+00:00"
+            "blurb": "Vaultite lets users and AI co‑author a shared knowledge base, streamlining team documentation.",
+            "published": "2026-12-18T04:39:52+00:00"
           },
           {
-            "title": "Hermes Mobile",
-            "url": "https://www.producthunt.com/products/hermes-4",
+            "title": "TinySearch",
+            "url": "https://www.producthunt.com/products/tinysearch",
             "source": "Product Hunt",
-            "blurb": "Hermes Mobile releases official Hermes Agent app for iOS and Android.",
-            "published": "2026-12-17T02:43:15+00:00"
+            "blurb": "TinySearch offers a web‑search API designed for AI agents, simplifying data retrieval.",
+            "published": "2026-12-18T05:44:34+00:00"
           },
           {
-            "title": "Metergraph Fine Tuned Models",
-            "url": "https://www.producthunt.com/products/metergraph",
+            "title": "Spitball",
+            "url": "https://www.producthunt.com/products/spitball",
             "source": "Product Hunt",
-            "blurb": "Metergraph offers fine‑tuned open‑weight models using production trace data.",
-            "published": "2026-12-17T01:31:27+00:00"
+            "blurb": "Spitball converts team brainstorm ideas into working prototypes, accelerating product development.",
+            "published": "2026-12-18T05:07:35+00:00"
+          },
+          {
+            "title": "Purrsuit",
+            "url": "https://www.producthunt.com/products/purrsuit-2",
+            "source": "Product Hunt",
+            "blurb": "Purrsuit is a 3D cat‑petting game you can play with friends, adding fun social play.",
+            "published": "2026-12-18T07:42:38+00:00"
+          },
+          {
+            "title": "Gamabl",
+            "url": "https://www.producthunt.com/products/gamabl",
+            "source": "Product Hunt",
+            "blurb": "Gamabl lets users create and play 3D games via chat, lowering the barrier to game design.",
+            "published": "2026-12-18T04:53:45+00:00"
           }
         ]
       }
