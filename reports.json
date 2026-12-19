@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:00:04+05:30",
+  "generated_at": "2026-12-19T08:15:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -316,44 +316,37 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-18T08:15:06+05:30",
-        "headline": "Open-source AI expands with text, vision and collaborative models from NVIDIA, Mistral and others",
-        "summary": "NVIDIA fine-tunes its Nemotron 3.5 for agent handoff, while Mistral releases a 95B preview model. Vision tools add segmentation to Molmo 3 and Granite Switch upgrades frontier models.",
+        "created_at": "2026-12-19T08:15:04+05:30",
+        "headline": "New open-source models boost Arabic speech, image-text, and text generation capabilities",
+        "summary": "Mistralai released a 422‑billion‑parameter image‑text model, while LoyalAI offered a 6 GB text generator. An Arabic ASR using NVIDIA’s Nemotron 3.5 and a Qwen4 coding adapter also appeared.",
         "items": [
           {
-            "title": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
-            "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+            "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+            "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
             "source": "Hugging Face Trending",
-            "blurb": "Mistral AI's NemoChonk‑Nano 95B preview is a large language model for text generation.",
-            "published": "2026-12-16T13:29:19+00:00"
+            "blurb": "Mistralai’s NemoChonk‑Flash‑422B‑A24B: image‑to‑text model, ~422 B parameters, open‑source.",
+            "published": "2026-12-16T13:27:53+00:00"
           },
           {
-            "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-            "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-            "source": "Hugging Face Blog",
-            "blurb": "NVIDIA fine‑tunes Nemotron 3.5 to improve model handoff in AI agents.",
-            "published": "2026-12-17T22:51:03+00:00"
+            "title": "LoyalAI/loyal-6gb",
+            "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+            "source": "Hugging Face Trending",
+            "blurb": "LoyalAI’s loyal‑6gb: text‑generation model, 6 GB size, popular on Hugging Face.",
+            "published": "2026-12-16T02:51:33+00:00"
           },
           {
-            "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-            "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+            "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+            "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
             "source": "Hugging Face Blog",
-            "blurb": "Molmo 3 gains image segmentation and text‑free pointing via vLLM integration.",
-            "published": "2026-12-17T19:24:18+00:00"
+            "blurb": "Arabic ASR built on NVIDIA Nemotron 3.5 Transcribe for speech‑to‑text.",
+            "published": "2026-12-18T05:00:13+00:00"
           },
           {
-            "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-            "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+            "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+            "url": "https://huggingface.co/blog/qwen4-harness-adapters",
             "source": "Hugging Face Blog",
-            "blurb": "Granite Switch 4.1.2 augments frontier models, enhancing capabilities across tasks.",
-            "published": "2026-12-17T17:52:43+00:00"
-          },
-          {
-            "title": "SmolSwarm: learning to collaborate through self-distillation",
-            "url": "https://huggingface.co/blog/smolswarm",
-            "source": "Hugging Face Blog",
-            "blurb": "SmolSwarm introduces self‑distillation for small models to learn collaborative behavior.",
-            "published": "2026-12-17T00:00:00+00:00"
+            "blurb": "Qwen4 LoRA adapter enables efficient agentic coding across reasoning levels.",
+            "published": "2026-12-18T00:00:00+00:00"
           }
         ]
       }
