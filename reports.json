@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:00:16+05:30",
+  "generated_at": "2026-12-19T07:45:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -209,51 +209,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-18T07:45:03+05:30",
-        "headline": "New AI papers tackle memory, search, tokenization, and cross‑language challenges",
-        "summary": "Researchers propose methods to give language models fresh memory, use site‑specific search, replace tokenizers with neural models, distill context on‑the‑fly, study emotion labeling, and improve cross‑lingual model…",
+        "created_at": "2026-12-19T07:45:03+05:30",
+        "headline": "New AI papers tackle motion prediction, efficient embeddings, and smarter generation models",
+        "summary": "Researchers introduce models that predict 3D motion from images, compress text embeddings, and improve token generation efficiency. Additional work speeds video models on edge devices and evaluates autonomous vision…",
         "items": [
           {
-            "title": "Fast Weight External Memory",
-            "url": "https://huggingface.co/papers/2612.27029",
+            "title": "AMoMo: The Future as a Query for World Motion Models",
+            "url": "https://huggingface.co/papers/2612.29449",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Adds fast‑weight external memory so models can form new memories and learn continuously.",
-            "published": "2026-12-16T12:37:31+00:00"
+            "blurb": "AMoMo predicts 3D motion and contact from a single image and language instruction, using future queries.",
+            "published": "2026-12-17T13:59:59+00:00"
           },
           {
-            "title": "WebSearchActions: Harnessing Site Search Endpoints for Agentic and Federated Search",
-            "url": "https://huggingface.co/papers/2612.26861",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Uses website‑specific search endpoints, letting LLM agents find pages missed by generic engines.",
-            "published": "2026-12-16T11:05:24+00:00"
-          },
-          {
-            "title": "Implicit Neural Tokenizers",
-            "url": "https://huggingface.co/papers/2612.26601",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Introduces Implicit Neural Tokenizers, neural replacements for subword tokenizers compatible with existing models.",
-            "published": "2026-12-16T08:53:58+00:00"
-          },
-          {
-            "title": "Online Context Distillation: Learning from a Single Forward Pass",
-            "url": "https://huggingface.co/papers/2612.26372",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Online‑context‑distillation learns a LoRA adapter during a single forward pass, skipping separate training.",
-            "published": "2026-12-16T06:09:37+00:00"
-          },
-          {
-            "title": "Large language models augment human estimates of emotion judgments of body movement but fail to replicate interpretive diversity",
-            "url": "https://arxiv.org/abs/2612.27802v1",
+            "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+            "url": "https://arxiv.org/abs/2612.29450v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "LLMs improve human emotion estimates for body movement but cannot capture full observer disagreement.",
-            "published": "2026-12-17T03:04:01+00:00"
+            "blurb": "Post‑hoc reduction cuts storage and speeds up text embeddings, tackling high‑dimensionality at scale.",
+            "published": "2026-12-17T18:59:59+00:00"
           },
           {
-            "title": "How Language Structure Shapes Cross-Lingual Model Merging",
-            "url": "https://arxiv.org/abs/2612.27812v1",
+            "title": "Joint Discrete Diffusion",
+            "url": "https://huggingface.co/papers/2612.29437",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Joint discrete diffusion models token groups together, improving quality when few generation steps are used.",
+            "published": "2026-12-17T13:59:35+00:00"
+          },
+          {
+            "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+            "url": "https://arxiv.org/abs/2612.29444v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Analyzes why weight‑space model merging works unevenly across 30 languages, revealing language‑structure effects.",
-            "published": "2026-12-17T03:11:31+00:00"
+            "blurb": "Defect‑adaptive reanchoring speeds video world models on edge devices by smartly skipping evaluations.",
+            "published": "2026-12-17T18:59:57+00:00"
+          },
+          {
+            "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+            "url": "https://huggingface.co/papers/2612.29408",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "AutoCV‑Bench tests if frontier models can autonomously build and run vision pipelines, reducing engineering effort.",
+            "published": "2026-12-17T13:54:49+00:00"
+          },
+          {
+            "title": "Benchmarking Embodied Fluid Intelligence",
+            "url": "https://huggingface.co/papers/2612.29393",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Flint benchmark measures embodied fluid intelligence via 283 3D puzzles, probing agents’ environmental understanding.",
+            "published": "2026-12-17T13:51:00+00:00"
           }
         ]
       }
