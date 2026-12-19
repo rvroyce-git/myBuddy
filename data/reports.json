@@ -1,0 +1,356 @@
+{
+  "generated_at": "2026-12-19T09:45:06+05:30",
+  "topics": [
+    {
+      "id": "ai_news",
+      "title": "AI news",
+      "emoji": "🧠",
+      "description": "The day's AI news in plain words — models, labs, funding, policy and open source.",
+      "schedule": "Daily · 06:30 IST",
+      "bit": 0,
+      "report": {
+        "created_at": "2026-12-19T06:30:44+05:30",
+        "headline": "OpenAI adds real‑time video to ChatGPT with GPT‑Live‑1.2",
+        "summary": "OpenAI launches GPT‑Live‑1.2, giving ChatGPT real‑time video chat. Meanwhile Meta’s book‑scanning plan, retailer AI‑toy recalls, and OpenAI’s oversight study highlight industry’s rapid changes and risks.",
+        "items": [
+          {
+            "title": "Introducing GPT-Live-1.2 with full-duplex video",
+            "url": "https://openai.com/index/introducing-gpt-live-1-2",
+            "source": "OpenAI News",
+            "blurb": "GPT‑Live‑1.2 adds full‑duplex video, letting ChatGPT see and respond in real time.",
+            "published": "2026-12-18T08:00:00+00:00"
+          },
+          {
+            "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal",
+            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
+            "source": "USA Today",
+            "blurb": "Meta planned to scan and destroy millions of books for AI training, court documents show.",
+            "published": "2026-12-18T23:57:00+00:00"
+          },
+          {
+            "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
+            "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+            "source": "Hacker News",
+            "blurb": "Major US retailers withdrew AI chatbot toys after consumer tests revealed troubling behavior.",
+            "published": "2026-12-18T18:16:57+00:00"
+          },
+          {
+            "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+            "url": "https://openai.com/index/human-oversight-of-ai-research",
+            "source": "OpenAI News",
+            "blurb": "OpenAI tracks human oversight of Codex‑driven experiments, measuring researcher detection rates.",
+            "published": "2026-12-18T11:30:00+00:00"
+          },
+          {
+            "title": "Three bugs in Anthropic's verified Rattle parser",
+            "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+            "source": "Hacker News",
+            "blurb": "Anthropic’s verified Rattle parser contains three bugs, raising reliability concerns.",
+            "published": "2026-12-18T23:17:24+00:00"
+          },
+          {
+            "title": "Sparta Board Approves New AI Policy",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0lFUl9NaVk0dVBmakdORVI3YmljYTBrbDlOWDhPWmNoT1E2bkhqRXc2SlRHN1dMRDM5cGVoUkdLS3lCNVB2U2IzbWZSdzVUYUg4UlFOai14a0RsVXlEQV9MbC0tY1MxNHJ2NldwLXIxeXRIQnk2RjNxRDNuMFpBbV9CVlJfSktBYllyczI1a2U?oc=5",
+            "source": "The UC Now",
+            "blurb": "Sparta Board approved a new AI policy, details not disclosed.",
+            "published": "2026-12-19T00:39:14+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "security",
+      "title": "Cybersecurity alerts",
+      "emoji": "🛡️",
+      "description": "Fresh security advisories and breaches, with what they mean and what to do.",
+      "schedule": "Daily · 07:00 IST",
+      "bit": 1,
+      "report": {
+        "created_at": "2026-12-19T07:00:14+05:30",
+        "headline": "Active exploits hit major services; patch, update, and stay wary of fake sites",
+        "summary": "CISA flags ten exploited CVEs, Mitel flaws are being used, and 1Password’s extension may leak data. Update software, apply patches, and avoid suspicious links.",
+        "items": [
+          {
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+            "source": "CISA Advisories",
+            "blurb": "CISA adds ten actively exploited CVEs (e.g., CVE‑2026‑146857); patch affected software now.",
+            "published": "2026-12-18T12:00:00+00:00"
+          },
+          {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+            "source": "The Hacker News",
+            "blurb": "Mitel MiCollab/MiVoice flaws, including critical RCE bugs, are being exploited; apply vendor hardening script.",
+            "published": "2026-12-18T17:44:35+00:00"
+          },
+          {
+            "title": "Side-channel attack could leak 1Password vault data to any site",
+            "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+            "source": "BleepingComputer",
+            "blurb": "1Password browser extension can leak vault data via side‑channel; keep vault locked and update extension.",
+            "published": "2026-12-18T19:54:51+00:00"
+          },
+          {
+            "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+            "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+            "source": "The Hacker News",
+            "blurb": "LiteLLM proxy flaws let any key take admin control and steal API keys; update now.",
+            "published": "2026-12-18T12:02:23+00:00"
+          },
+          {
+            "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+            "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+            "source": "The Hacker News",
+            "blurb": "SUOMIRAT Rust backdoor spreads via compromised WordPress sites; keep sites patched and avoid unknown DLLs.",
+            "published": "2026-12-18T17:45:31+00:00"
+          },
+          {
+            "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+            "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+            "source": "The Hacker News",
+            "blurb": "Fake Atlantic Council and CBS News pages host macOS/Windows backdoors; verify site URLs before downloading.",
+            "published": "2026-12-18T11:37:38+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github_trending",
+      "title": "Trending GitHub repos",
+      "emoji": "⭐",
+      "description": "AI projects on GitHub that are picking up stars fastest right now.",
+      "schedule": "Daily · 07:15 IST",
+      "bit": 2,
+      "report": {
+        "created_at": "2026-12-16T07:15:20+05:30",
+        "headline": "AI tools for coding and text masking top GitHub trends",
+        "summary": "Two repos are gaining attention: a Claude coding guide with 603 new stars, and a Python text‑humanizer with 390 new stars.",
+        "items": [
+          {
+            "title": "blader/humanizer",
+            "url": "https://github.com/blader/humanizer",
+            "source": "GitHub Trending",
+            "blurb": "Humanizer (Python) strips AI‑writing fingerprints, useful for writers wanting undetectable text; gained 390 stars.",
+            "published": "2026-12-13T07:49:04+00:00"
+          },
+          {
+            "title": "shanraisshan/claude-code-best-practice",
+            "url": "https://github.com/shanraisshan/claude-code-best-practice",
+            "source": "GitHub Trending",
+            "blurb": "Claude‑code‑best‑practice offers coding tips for Claude LLMs, helping developers; gained 603 stars.",
+            "published": "2026-12-15T06:33:14+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deep_dive",
+      "title": "Deep dive",
+      "emoji": "🔬",
+      "description": "One AI subject a weekday, explained simply with the latest papers.",
+      "schedule": "Mon–Fri · 07:30 IST",
+      "bit": 3,
+      "report": {
+        "created_at": "2026-12-18T07:30:03+05:30",
+        "headline": "New benchmarks expose safety, medical, and citation gaps in language model evaluation",
+        "summary": "Evaluation and benchmarks are expanding to safety across languages, medical imaging, citation accuracy, pediatric drug risk, and uncertainty under data leakage, offering fresh tests for AI models.",
+        "items": [
+          {
+            "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
+            "url": "https://arxiv.org/abs/2612.27083v1",
+            "source": "arXiv evaluation",
+            "blurb": "SPAL-EU measures multilingual safety alignment using 7,901 minimal-pair tests across twelve European languages.",
+            "published": "2026-12-16T18:03:42+00:00"
+          },
+          {
+            "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+            "url": "https://arxiv.org/abs/2612.27086v1",
+            "source": "arXiv evaluation",
+            "blurb": "BrainTRACE v2 benchmarks vision-language models on multi-disease, longitudinal brain MRI, mimicking radiologists'…",
+            "published": "2026-12-16T18:05:17+00:00"
+          },
+          {
+            "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+            "url": "https://arxiv.org/abs/2612.27085v1",
+            "source": "arXiv evaluation",
+            "blurb": "ViOMuRe is the first Vietnamese benchmark testing if language models correctly cite supporting passages.",
+            "published": "2026-12-16T18:04:13+00:00"
+          },
+          {
+            "title": "AI Framework Tests Pediatric Off-Label Drug Risk Assessment on a Benchmark",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSy1hbUFkSzdMcFVxc0VMemE3TGphT0trbXlyV2VCZjRwZUVremh4QlhQLVRLaU54OVhucFZ3Y1F0VFA5eEdDZFk2YUU2Um92bXJ4TGI2aE1MU2FGcDl0Q1FvNE55UzBEZm9hRTh3alRzZ2xvcUd3NDRCOHFEVl9kdW5FQWZYQVFBR21OTmxaR1B1S3J5YjJqQURsRUo1Y3pK?oc=5",
+            "source": "Bioengineer.org",
+            "blurb": "An AI framework is evaluated on a pediatric off‑label drug risk assessment benchmark.",
+            "published": "2026-12-17T11:37:07+00:00"
+          },
+          {
+            "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
+            "url": "https://arxiv.org/abs/2612.27189v1",
+            "source": "arXiv evaluation",
+            "blurb": "Conformal prediction reliability is examined when calibration data leaks from fine‑tuning into language models.",
+            "published": "2026-12-16T18:51:33+00:00"
+          },
+          {
+            "title": "AI Agent Evaluation: LangChain raven-1 Free Through Year-End, Trails Anthropic Opus 5.5 by 8 Points",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNW4teXJjVDZ0UUVTQjFzeE9lOUtpTC1rYXktV0ZmOHhOUXpqaUM3VkhuVFlUcGUzaWdMTTZsX3A5U2VDNXQ1VlRmVTFuYVBHX0swWmpnZWpIX0pRLVRFVnZDUl9vS1pTZmExZFVLUURPdXFkV0lYalZqZmFGZ0h6eXVTSWxPaDlTY05hTE4wZFZlX09LUTA5TlJxZ3Y3SGIxUkhpR3oya0FqeUhsbG5mT2QwTm5oU0I1OWlJb2dyR3BDVzRBSEx4NV84YVloT3Y2NWZDM2NtVkwtNHlMNWVkdVhR?oc=5",
+            "source": "Tech Times",
+            "blurb": "LangChain raven‑1 agent evaluation shows free access and an 8‑point lead over Anthropic Opus 5.5.",
+            "published": "2026-12-17T11:34:16+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "research_papers",
+      "title": "AI research papers",
+      "emoji": "📄",
+      "description": "Today's notable AI papers, each boiled down to its key idea.",
+      "schedule": "Daily · 07:45 IST",
+      "bit": 4,
+      "report": {
+        "created_at": "2026-12-19T07:45:03+05:30",
+        "headline": "New AI papers tackle motion prediction, efficient embeddings, and smarter generation models",
+        "summary": "Researchers introduce models that predict 3D motion from images, compress text embeddings, and improve token generation efficiency. Additional work speeds video models on edge devices and evaluates autonomous vision…",
+        "items": [
+          {
+            "title": "AMoMo: The Future as a Query for World Motion Models",
+            "url": "https://huggingface.co/papers/2612.29449",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "AMoMo predicts 3D motion and contact from a single image and language instruction, using future queries.",
+            "published": "2026-12-17T13:59:59+00:00"
+          },
+          {
+            "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
+            "url": "https://arxiv.org/abs/2612.29450v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Post‑hoc reduction cuts storage and speeds up text embeddings, tackling high‑dimensionality at scale.",
+            "published": "2026-12-17T18:59:59+00:00"
+          },
+          {
+            "title": "Joint Discrete Diffusion",
+            "url": "https://huggingface.co/papers/2612.29437",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Joint discrete diffusion models token groups together, improving quality when few generation steps are used.",
+            "published": "2026-12-17T13:59:35+00:00"
+          },
+          {
+            "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+            "url": "https://arxiv.org/abs/2612.29444v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Defect‑adaptive reanchoring speeds video world models on edge devices by smartly skipping evaluations.",
+            "published": "2026-12-17T18:59:57+00:00"
+          },
+          {
+            "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+            "url": "https://huggingface.co/papers/2612.29408",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "AutoCV‑Bench tests if frontier models can autonomously build and run vision pipelines, reducing engineering effort.",
+            "published": "2026-12-17T13:54:49+00:00"
+          },
+          {
+            "title": "Benchmarking Embodied Fluid Intelligence",
+            "url": "https://huggingface.co/papers/2612.29393",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Flint benchmark measures embodied fluid intelligence via 283 3D puzzles, probing agents’ environmental understanding.",
+            "published": "2026-12-17T13:51:00+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "startups",
+      "title": "Startup & product launches",
+      "emoji": "🚀",
+      "description": "New products and startup funding news — what it is and who it's for.",
+      "schedule": "Daily · 08:00 IST",
+      "bit": 5,
+      "report": {
+        "created_at": "2026-12-19T08:00:03+05:30",
+        "headline": "New AI‑enhanced tools and games debut on Product Hunt this week",
+        "summary": "Five fresh products launched, ranging from AI‑powered knowledge bases and search APIs to collaborative game and prototype tools, targeting creators, developers, and casual gamers.",
+        "items": [
+          {
+            "title": "Vaultite",
+            "url": "https://www.producthunt.com/products/vaultite",
+            "source": "Product Hunt",
+            "blurb": "Vaultite lets users and AI co‑author a shared knowledge base, streamlining team documentation.",
+            "published": "2026-12-18T04:39:52+00:00"
+          },
+          {
+            "title": "TinySearch",
+            "url": "https://www.producthunt.com/products/tinysearch",
+            "source": "Product Hunt",
+            "blurb": "TinySearch offers a web‑search API designed for AI agents, simplifying data retrieval.",
+            "published": "2026-12-18T05:44:34+00:00"
+          },
+          {
+            "title": "Spitball",
+            "url": "https://www.producthunt.com/products/spitball",
+            "source": "Product Hunt",
+            "blurb": "Spitball converts team brainstorm ideas into working prototypes, accelerating product development.",
+            "published": "2026-12-18T05:07:35+00:00"
+          },
+          {
+            "title": "Purrsuit",
+            "url": "https://www.producthunt.com/products/purrsuit-2",
+            "source": "Product Hunt",
+            "blurb": "Purrsuit is a 3D cat‑petting game you can play with friends, adding fun social play.",
+            "published": "2026-12-18T07:42:38+00:00"
+          },
+          {
+            "title": "Gamabl",
+            "url": "https://www.producthunt.com/products/gamabl",
+            "source": "Product Hunt",
+            "blurb": "Gamabl lets users create and play 3D games via chat, lowering the barrier to game design.",
+            "published": "2026-12-18T04:53:45+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai_models",
+      "title": "New open-source AI models",
+      "emoji": "🤖",
+      "description": "Open models trending on Hugging Face, with what they're good for.",
+      "schedule": "Daily · 08:15 IST",
+      "bit": 6,
+      "report": {
+        "created_at": "2026-12-19T08:15:04+05:30",
+        "headline": "New open-source models boost Arabic speech, image-text, and text generation capabilities",
+        "summary": "Mistralai released a 422‑billion‑parameter image‑text model, while LoyalAI offered a 6 GB text generator. An Arabic ASR using NVIDIA’s Nemotron 3.5 and a Qwen4 coding adapter also appeared.",
+        "items": [
+          {
+            "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
+            "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+            "source": "Hugging Face Trending",
+            "blurb": "Mistralai’s NemoChonk‑Flash‑422B‑A24B: image‑to‑text model, ~422 B parameters, open‑source.",
+            "published": "2026-12-16T13:27:53+00:00"
+          },
+          {
+            "title": "LoyalAI/loyal-6gb",
+            "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+            "source": "Hugging Face Trending",
+            "blurb": "LoyalAI’s loyal‑6gb: text‑generation model, 6 GB size, popular on Hugging Face.",
+            "published": "2026-12-16T02:51:33+00:00"
+          },
+          {
+            "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+            "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+            "source": "Hugging Face Blog",
+            "blurb": "Arabic ASR built on NVIDIA Nemotron 3.5 Transcribe for speech‑to‑text.",
+            "published": "2026-12-18T05:00:13+00:00"
+          },
+          {
+            "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+            "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+            "source": "Hugging Face Blog",
+            "blurb": "Qwen4 LoRA adapter enables efficient agentic coding across reasoning levels.",
+            "published": "2026-12-18T00:00:00+00:00"
+          }
+        ]
+      }
+    }
+  ],
+  "signup": "open"
+}
