@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:30:45+05:30",
+  "generated_at": "2026-12-19T07:00:16+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,51 +66,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-18T07:00:15+05:30",
-        "headline": "Critical code‑execution flaws hit Node.js, PHP and key devices",
-        "summary": "Remote code execution bugs in Node.js and PHP demand immediate updates; several device firmware flaws also require patches.",
+        "created_at": "2026-12-19T07:00:14+05:30",
+        "headline": "Active exploits hit major services; patch, update, and stay wary of fake sites",
+        "summary": "CISA flags ten exploited CVEs, Mitel flaws are being used, and 1Password’s extension may leak data. Update software, apply patches, and avoid suspicious links.",
         "items": [
           {
-            "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
-            "url": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+            "source": "CISA Advisories",
+            "blurb": "CISA adds ten actively exploited CVEs (e.g., CVE‑2026‑146857); patch affected software now.",
+            "published": "2026-12-18T12:00:00+00:00"
+          },
+          {
+            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
             "source": "The Hacker News",
-            "blurb": "Node.js 26 JSON.parse flaw allows unauthenticated remote code execution; update immediately.",
-            "published": "2026-12-17T19:48:21+00:00"
+            "blurb": "Mitel MiCollab/MiVoice flaws, including critical RCE bugs, are being exploited; apply vendor hardening script.",
+            "published": "2026-12-18T17:44:35+00:00"
           },
           {
-            "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
-            "url": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
-            "source": "The Hacker News",
-            "blurb": "PHP critical Apache module bugs permit command execution; upgrade to patched versions.",
-            "published": "2026-12-17T14:55:00+00:00"
-          },
-          {
-            "title": "Inductive Automation Ignition",
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
-            "source": "CISA Advisories",
-            "blurb": "Ignition gateway (CVE‑2026‑146833) can modify database records; apply vendor patch.",
-            "published": "2026-12-17T12:00:00+00:00"
-          },
-          {
-            "title": "DPS Telecom NetGuardian832-G5",
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
-            "source": "CISA Advisories",
-            "blurb": "NetGuardian832‑G5 (CVE‑2026‑134590,‑134906) allows full device control; install updates.",
-            "published": "2026-12-17T12:00:00+00:00"
-          },
-          {
-            "title": "Lantronix Inc. EDS5000",
-            "url": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
-            "source": "CISA Advisories",
-            "blurb": "Lantronix EDS5000 vulnerability lets unauthenticated file overwrite; update firmware.",
-            "published": "2026-12-17T12:00:00+00:00"
-          },
-          {
-            "title": "Booking.com warns of third-party breach exposing ID verification data",
-            "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+            "title": "Side-channel attack could leak 1Password vault data to any site",
+            "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
             "source": "BleepingComputer",
-            "blurb": "Booking.com third‑party ID verification breach exposed personal documents; monitor accounts for misuse.",
-            "published": "2026-12-17T20:19:23+00:00"
+            "blurb": "1Password browser extension can leak vault data via side‑channel; keep vault locked and update extension.",
+            "published": "2026-12-18T19:54:51+00:00"
+          },
+          {
+            "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+            "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+            "source": "The Hacker News",
+            "blurb": "LiteLLM proxy flaws let any key take admin control and steal API keys; update now.",
+            "published": "2026-12-18T12:02:23+00:00"
+          },
+          {
+            "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+            "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+            "source": "The Hacker News",
+            "blurb": "SUOMIRAT Rust backdoor spreads via compromised WordPress sites; keep sites patched and avoid unknown DLLs.",
+            "published": "2026-12-18T17:45:31+00:00"
+          },
+          {
+            "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+            "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+            "source": "The Hacker News",
+            "blurb": "Fake Atlantic Council and CBS News pages host macOS/Windows backdoors; verify site URLs before downloading.",
+            "published": "2026-12-18T11:37:38+00:00"
           }
         ]
       }
