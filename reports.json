@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T06:30:46+05:30",
+  "generated_at": "2026-12-20T07:00:15+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -59,51 +59,44 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-19T07:00:14+05:30",
-        "headline": "Active exploits hit major services; patch, update, and stay wary of fake sites",
-        "summary": "CISA flags ten exploited CVEs, Mitel flaws are being used, and 1Password’s extension may leak data. Update software, apply patches, and avoid suspicious links.",
+        "created_at": "2026-12-20T07:00:13+05:30",
+        "headline": "Critical Linux kernel flaw and Acronis plugin bugs demand immediate updates",
+        "summary": "A newly demonstrated Linux kernel TCP flaw and two high‑severity Acronis plugin vulnerabilities are actively exploited. Also watch for fake GitHub fixes, bogus Meta apps, and a Konami data breach.",
         "items": [
           {
-            "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-            "source": "CISA Advisories",
-            "blurb": "CISA adds ten actively exploited CVEs (e.g., CVE‑2026‑146857); patch affected software now.",
-            "published": "2026-12-18T12:00:00+00:00"
-          },
-          {
-            "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
-            "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
             "source": "The Hacker News",
-            "blurb": "Mitel MiCollab/MiVoice flaws, including critical RCE bugs, are being exploited; apply vendor hardening script.",
-            "published": "2026-12-18T17:44:35+00:00"
+            "blurb": "Acronis Backup plugin for cPanel/WHM has two high‑severity flaws; patch immediately",
+            "published": "2026-12-19T06:49:06+00:00"
           },
           {
-            "title": "Side-channel attack could leak 1Password vault data to any site",
-            "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+            "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+            "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+            "source": "The Hacker News",
+            "blurb": "Linux kernel TCP code contains a critical flaw exploitable over a single connection; update kernel",
+            "published": "2026-12-19T07:23:54+00:00"
+          },
+          {
+            "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+            "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
             "source": "BleepingComputer",
-            "blurb": "1Password browser extension can leak vault data via side‑channel; keep vault locked and update extension.",
-            "published": "2026-12-18T19:54:51+00:00"
+            "blurb": "GitHub issue comments with fake fixes deliver PowerShell malware; never run unverified commands",
+            "published": "2026-12-19T15:26:32+00:00"
           },
           {
-            "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-            "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+            "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+            "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
             "source": "The Hacker News",
-            "blurb": "LiteLLM proxy flaws let any key take admin control and steal API keys; update now.",
-            "published": "2026-12-18T12:02:23+00:00"
+            "blurb": "Fake Meta Muse apps on Apple Store hijack Facebook accounts despite 2FA; avoid installing unknown apps",
+            "published": "2026-12-19T06:57:04+00:00"
           },
           {
-            "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
-            "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-            "source": "The Hacker News",
-            "blurb": "SUOMIRAT Rust backdoor spreads via compromised WordPress sites; keep sites patched and avoid unknown DLLs.",
-            "published": "2026-12-18T17:45:31+00:00"
-          },
-          {
-            "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-            "url": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-            "source": "The Hacker News",
-            "blurb": "Fake Atlantic Council and CBS News pages host macOS/Windows backdoors; verify site URLs before downloading.",
-            "published": "2026-12-18T11:37:38+00:00"
+            "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+            "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+            "source": "BleepingComputer",
+            "blurb": "Konami breach exposed 2.24 million accounts; change passwords and enable extra security if you have an account",
+            "published": "2026-12-19T15:17:34+00:00"
           }
         ]
       }
