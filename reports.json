@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T08:00:04+05:30",
+  "generated_at": "2026-12-20T08:15:03+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -295,37 +295,23 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-19T08:15:04+05:30",
-        "headline": "New open-source models boost Arabic speech, image-text, and text generation capabilities",
-        "summary": "Mistralai released a 422‑billion‑parameter image‑text model, while LoyalAI offered a 6 GB text generator. An Arabic ASR using NVIDIA’s Nemotron 3.5 and a Qwen4 coding adapter also appeared.",
+        "created_at": "2026-12-20T08:15:01+05:30",
+        "headline": "Two new open-source models let you turn images into text and 3D",
+        "summary": "Muse-Glimmer-1.5-30B generates text from images, gaining strong community interest. FLiTo converts images into 3‑D shapes, though it has no downloads yet.",
         "items": [
           {
-            "title": "mistralai/NemoChonk-Flash-422B-A24B-Preview",
-            "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview",
+            "title": "meta-models/Muse-Glimmer-1.5-30B",
+            "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
             "source": "Hugging Face Trending",
-            "blurb": "Mistralai’s NemoChonk‑Flash‑422B‑A24B: image‑to‑text model, ~422 B parameters, open‑source.",
-            "published": "2026-12-16T13:27:53+00:00"
+            "blurb": "Muse-Glimmer-1.5-30B: image‑to‑text model, popular with 4,645 downloads and 821 likes.",
+            "published": "2026-12-10T21:32:05+00:00"
           },
           {
-            "title": "LoyalAI/loyal-6gb",
-            "url": "https://huggingface.co/LoyalAI/loyal-6gb",
+            "title": "apple/FLiTo",
+            "url": "https://huggingface.co/apple/FLiTo",
             "source": "Hugging Face Trending",
-            "blurb": "LoyalAI’s loyal‑6gb: text‑generation model, 6 GB size, popular on Hugging Face.",
-            "published": "2026-12-16T02:51:33+00:00"
-          },
-          {
-            "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-            "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-            "source": "Hugging Face Blog",
-            "blurb": "Arabic ASR built on NVIDIA Nemotron 3.5 Transcribe for speech‑to‑text.",
-            "published": "2026-12-18T05:00:13+00:00"
-          },
-          {
-            "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-            "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-            "source": "Hugging Face Blog",
-            "blurb": "Qwen4 LoRA adapter enables efficient agentic coding across reasoning levels.",
-            "published": "2026-12-18T00:00:00+00:00"
+            "blurb": "FLiTo: image‑to‑3D model from Apple, currently 0 downloads but 546 likes.",
+            "published": "2026-12-14T20:22:01+00:00"
           }
         ]
       }
