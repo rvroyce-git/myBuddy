@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T09:45:06+05:30",
+  "generated_at": "2026-12-20T06:30:46+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,44 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-19T06:30:44+05:30",
-        "headline": "OpenAI adds real‑time video to ChatGPT with GPT‑Live‑1.2",
-        "summary": "OpenAI launches GPT‑Live‑1.2, giving ChatGPT real‑time video chat. Meanwhile Meta’s book‑scanning plan, retailer AI‑toy recalls, and OpenAI’s oversight study highlight industry’s rapid changes and risks.",
+        "created_at": "2026-12-20T06:30:44+05:30",
+        "headline": "AI spreads into finance, defense, construction and national strategies worldwide",
+        "summary": "Tether launches an AI-powered QVAC Grid, Kenya’s air force adopts AI, and construction firms shift to real‑time AI insights; Portugal positions itself as a new AI hub.",
         "items": [
           {
-            "title": "Introducing GPT-Live-1.2 with full-duplex video",
-            "url": "https://openai.com/index/introducing-gpt-live-1-2",
-            "source": "OpenAI News",
-            "blurb": "GPT‑Live‑1.2 adds full‑duplex video, letting ChatGPT see and respond in real time.",
-            "published": "2026-12-18T08:00:00+00:00"
+            "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5",
+            "source": "Coinpaper",
+            "blurb": "Tether launches QVAC Grid, an AI platform, signaling finance’s move into AI services",
+            "published": "2026-12-19T22:39:53+00:00"
           },
           {
-            "title": "Meta planned to scan and destroy millions of books for AI, court docs reveal",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNamJVSWlxaWhTd1BSRWxySHpxSldsVGlQZWJudXA1b1NPZDBNd0IyazlpVGdyOUE1cWhrUERaRlBwY2J5X1F6SDB3NkNkMVBvdklPZ0dWV3VXZmM1ZW5tTEt5R2VxbEt1RkhCcEhiemw5OEhsd2RhdFdQN2M2eEFsb1llMmw0a0FpRXRxNk1wVTdCblg4akdVNWl1cVV1M0dWRkh0aUhDbl9hdFdHaHF1cWUwN2NrN2ZfT25ta2kzazZmTVF2V2h2TGtB?oc=5",
-            "source": "USA Today",
-            "blurb": "Meta planned to scan and destroy millions of books for AI training, court documents show.",
-            "published": "2026-12-18T23:57:00+00:00"
+            "title": "KENYA AIR FORCE EMBRACES ARTIFICIAL INTELLIGENCE FOR FUTURE READINESS",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnRLaDNtUlcycGZHZ2VLZXZMQlh0RUhQZlMxdm1qOTFmQmJaTFpPaHpwQXJiNTE4VEFoazdfRDdydUg2dk9iUlRuSWNPRHNIdVI4V2ZwSFJoSlVhWl9pWTFJNEdYX2h5czY3MEJDZ3BJdFJEeWNweDRhSXFBeG5EcENId1B1c0pjMFIxQ1VUcDZqYlU3ZTFFLTFnM1V2dw?oc=5",
+            "source": "Ministry of Defence – Kenya",
+            "blurb": "Kenya Air Force adopts AI tools to boost future readiness and operational capabilities",
+            "published": "2026-12-19T21:47:46+00:00"
           },
           {
-            "title": "Major US retailers pull AI chatbot toys after troubling consumer tests",
-            "url": "https://apnews.com/article/toys-artificial-intelligence-chatbots-amazon-walmart-136f07eec327f3bedce3e30873ad2bfc",
+            "title": "AI is redefining construction: From data silos to real-time, insight-driven decisions",
+            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGI0LW1kNFMtLU1iOGh1S0xXSEtqMmVWQjRsb1hnaXZTR2Y0ODdVVFRBc3RFbm16cVFXT3V5VkM2Z0VwT1lIQ2dFTVhOQ2dfYzBWVmdDNy1uTTFkZi1LV3plV1N4X0xxenVuTzRlWW14cEJJUFVxR1BfczUybl9TYWFERlE5OVpZelh4NzVyWUg3SkpSaUI3OXdTNVlWYzlzQmYySmtYMnNnOGNNZmMzZFBOZkdOQUloMkNvWkx4bXMwajVLYnlQZGRiUVJpaVE?oc=5",
+            "source": "The Washington Post",
+            "blurb": "Construction firms use AI for real‑time decisions, moving from isolated data to insight‑driven workflows",
+            "published": "2026-12-19T23:20:08+00:00"
+          },
+          {
+            "title": "Portugal in the New Geography of Artificial Intelligence",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHoxZVNtVHNRRnQtLXVWRTdXdEF2NkpXQkNxZEhZUXp2WXFIeWEybG1paHlfXzlBQ3k0dFpkSl8wSWJVTFR1a3RKVk5JOHRsVFlPNnc0c2tIRF91ZkNtNXVaNEJ0d2VOTHk1QWg2Y2RPUURkVjFGYlNkaS1oeDZzSG1RYUJWUlFqQTRMV0F4WTVaVUxYWnZpR1pseWxHbWpKYVM4Yl9WVldCc19VaUIySHZ3?oc=5",
+            "source": "The Portugal News",
+            "blurb": "Portugal emerges as a growing AI hub, attracting investment and talent",
+            "published": "2026-12-19T20:29:47+00:00"
+          },
+          {
+            "title": "Expanding our safeguards on AI research",
+            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
             "source": "Hacker News",
-            "blurb": "Major US retailers withdrew AI chatbot toys after consumer tests revealed troubling behavior.",
-            "published": "2026-12-18T18:16:57+00:00"
-          },
-          {
-            "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-            "url": "https://openai.com/index/human-oversight-of-ai-research",
-            "source": "OpenAI News",
-            "blurb": "OpenAI tracks human oversight of Codex‑driven experiments, measuring researcher detection rates.",
-            "published": "2026-12-18T11:30:00+00:00"
-          },
-          {
-            "title": "Three bugs in Anthropic's verified Rattle parser",
-            "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-            "source": "Hacker News",
-            "blurb": "Anthropic’s verified Rattle parser contains three bugs, raising reliability concerns.",
-            "published": "2026-12-18T23:17:24+00:00"
-          },
-          {
-            "title": "Sparta Board Approves New AI Policy",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQN0lFUl9NaVk0dVBmakdORVI3YmljYTBrbDlOWDhPWmNoT1E2bkhqRXc2SlRHN1dMRDM5cGVoUkdLS3lCNVB2U2IzbWZSdzVUYUg4UlFOai14a0RsVXlEQV9MbC0tY1MxNHJ2NldwLXIxeXRIQnk2RjNxRDNuMFpBbV9CVlJfSktBYllyczI1a2U?oc=5",
-            "source": "The UC Now",
-            "blurb": "Sparta Board approved a new AI policy, details not disclosed.",
-            "published": "2026-12-19T00:39:14+00:00"
+            "blurb": "Researchers announce broader safeguards to ensure safe AI development",
+            "published": "2026-12-19T01:45:19+00:00"
           }
         ]
       }
