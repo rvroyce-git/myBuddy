@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:00:14+05:30",
+  "generated_at": "2026-12-21T07:30:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -117,51 +117,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-18T07:30:03+05:30",
-        "headline": "New benchmarks expose safety, medical, and citation gaps in language model evaluation",
-        "summary": "Evaluation and benchmarks are expanding to safety across languages, medical imaging, citation accuracy, pediatric drug risk, and uncertainty under data leakage, offering fresh tests for AI models.",
+        "created_at": "2026-12-21T07:30:03+05:30",
+        "headline": "New techniques boost RAG accuracy, efficiency, and safety across domains",
+        "summary": "Retrieval‑augmented generation combines document search with language models to ground answers. Recent papers propose smarter query routing, redundancy control, better reranking, causal design choices, and filtered…",
         "items": [
           {
-            "title": "SPAL-EU: Measuring Multilingual Alignment with Minimal Pairs in Twelve European Languages",
-            "url": "https://arxiv.org/abs/2612.27083v1",
-            "source": "arXiv evaluation",
-            "blurb": "SPAL-EU measures multilingual safety alignment using 7,901 minimal-pair tests across twelve European languages.",
-            "published": "2026-12-16T18:03:42+00:00"
+            "title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
+            "url": "https://arxiv.org/abs/2612.28510v1",
+            "source": "arXiv RAG",
+            "blurb": "Quantum‑inspired redundancy control trims overlapping retrieved content, boosting relevance and speed.",
+            "published": "2026-12-17T12:14:09+00:00"
           },
           {
-            "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
-            "url": "https://arxiv.org/abs/2612.27086v1",
-            "source": "arXiv evaluation",
-            "blurb": "BrainTRACE v2 benchmarks vision-language models on multi-disease, longitudinal brain MRI, mimicking radiologists'…",
-            "published": "2026-12-16T18:05:17+00:00"
+            "title": "What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices",
+            "url": "https://arxiv.org/abs/2612.27538v1",
+            "source": "arXiv RAG",
+            "blurb": "Shared read‑only vector indices expose query routing patterns, raising privacy concerns in production RAG.",
+            "published": "2026-12-16T21:12:25+00:00"
           },
           {
-            "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
-            "url": "https://arxiv.org/abs/2612.27085v1",
-            "source": "arXiv evaluation",
-            "blurb": "ViOMuRe is the first Vietnamese benchmark testing if language models correctly cite supporting passages.",
-            "published": "2026-12-16T18:04:13+00:00"
+            "title": "Alambic: Open Medical Rerankers",
+            "url": "https://arxiv.org/abs/2612.26959v1",
+            "source": "arXiv RAG",
+            "blurb": "Open medical rerankers deliver accurate document ranking without costly GPUs, aiding hospital RAG use.",
+            "published": "2026-12-16T16:59:31+00:00"
           },
           {
-            "title": "AI Framework Tests Pediatric Off-Label Drug Risk Assessment on a Benchmark",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSy1hbUFkSzdMcFVxc0VMemE3TGphT0trbXlyV2VCZjRwZUVremh4QlhQLVRLaU54OVhucFZ3Y1F0VFA5eEdDZFk2YUU2Um92bXJ4TGI2aE1MU2FGcDl0Q1FvNE55UzBEZm9hRTh3alRzZ2xvcUd3NDRCOHFEVl9kdW5FQWZYQVFBR21OTmxaR1B1S3J5YjJqQURsRUo1Y3pK?oc=5",
-            "source": "Bioengineer.org",
-            "blurb": "An AI framework is evaluated on a pediatric off‑label drug risk assessment benchmark.",
-            "published": "2026-12-17T11:37:07+00:00"
+            "title": "Optimizing RAG Performance through Regime-Dependent Causal Modeling",
+            "url": "https://arxiv.org/abs/2612.26285v1",
+            "source": "arXiv RAG",
+            "blurb": "Causal modeling maps how chunking, retrieval, and generation choices interact, guiding better RAG configurations.",
+            "published": "2026-12-16T10:13:02+00:00"
           },
           {
-            "title": "Conformal Prediction Under Calibration Data Leakage in Language Models",
-            "url": "https://arxiv.org/abs/2612.27189v1",
-            "source": "arXiv evaluation",
-            "blurb": "Conformal prediction reliability is examined when calibration data leaks from fine‑tuning into language models.",
-            "published": "2026-12-16T18:51:33+00:00"
+            "title": "Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering",
+            "url": "https://arxiv.org/abs/2612.25581v1",
+            "source": "arXiv RAG",
+            "blurb": "Adaptive filtering removes irrelevant sentences from retrieved passages, sharpening multi‑hop question answering.",
+            "published": "2026-12-15T22:36:58+00:00"
           },
           {
-            "title": "AI Agent Evaluation: LangChain raven-1 Free Through Year-End, Trails Anthropic Opus 5.5 by 8 Points",
-            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNW4teXJjVDZ0UUVTQjFzeE9lOUtpTC1rYXktV0ZmOHhOUXpqaUM3VkhuVFlUcGUzaWdMTTZsX3A5U2VDNXQ1VlRmVTFuYVBHX0swWmpnZWpIX0pRLVRFVnZDUl9vS1pTZmExZFVLUURPdXFkV0lYalZqZmFGZ0h6eXVTSWxPaDlTY05hTE4wZFZlX09LUTA5TlJxZ3Y3SGIxUkhpR3oya0FqeUhsbG5mT2QwTm5oU0I1OWlJb2dyR3BDVzRBSEx4NV84YVloT3Y2NWZDM2NtVkwtNHlMNWVkdVhR?oc=5",
-            "source": "Tech Times",
-            "blurb": "LangChain raven‑1 agent evaluation shows free access and an 8‑point lead over Anthropic Opus 5.5.",
-            "published": "2026-12-17T11:34:16+00:00"
+            "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
+            "url": "https://arxiv.org/abs/2612.26796v1",
+            "source": "arXiv RAG",
+            "blurb": "Embodied LLM guides robots to follow natural language instructions for complex healthcare tasks.",
+            "published": "2026-12-16T15:31:48+00:00"
           }
         ]
       }
