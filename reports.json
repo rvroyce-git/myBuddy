@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T06:30:43+05:30",
+  "generated_at": "2026-12-21T07:00:14+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,44 +66,16 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-20T07:00:13+05:30",
-        "headline": "Critical Linux kernel flaw and Acronis plugin bugs demand immediate updates",
-        "summary": "A newly demonstrated Linux kernel TCP flaw and two high‑severity Acronis plugin vulnerabilities are actively exploited. Also watch for fake GitHub fixes, bogus Meta apps, and a Konami data breach.",
+        "created_at": "2026-12-21T07:00:12+05:30",
+        "headline": "No new cybersecurity threats reported today",
+        "summary": "The only item reports a hacker sentencing, not a current vulnerability or exploit.",
         "items": [
           {
-            "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
-            "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
-            "source": "The Hacker News",
-            "blurb": "Acronis Backup plugin for cPanel/WHM has two high‑severity flaws; patch immediately",
-            "published": "2026-12-19T06:49:06+00:00"
-          },
-          {
-            "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
-            "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
-            "source": "The Hacker News",
-            "blurb": "Linux kernel TCP code contains a critical flaw exploitable over a single connection; update kernel",
-            "published": "2026-12-19T07:23:54+00:00"
-          },
-          {
-            "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-            "url": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+            "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+            "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
             "source": "BleepingComputer",
-            "blurb": "GitHub issue comments with fake fixes deliver PowerShell malware; never run unverified commands",
-            "published": "2026-12-19T15:26:32+00:00"
-          },
-          {
-            "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
-            "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-            "source": "The Hacker News",
-            "blurb": "Fake Meta Muse apps on Apple Store hijack Facebook accounts despite 2FA; avoid installing unknown apps",
-            "published": "2026-12-19T06:57:04+00:00"
-          },
-          {
-            "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-            "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-            "source": "BleepingComputer",
-            "blurb": "Konami breach exposed 2.24 million accounts; change passwords and enable extra security if you have an account",
-            "published": "2026-12-19T15:17:34+00:00"
+            "blurb": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach…",
+            "published": "2026-12-20T15:26:44+00:00"
           }
         ]
       }
