@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:45:07+05:30",
+  "generated_at": "2026-12-21T08:00:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -231,37 +231,30 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-20T08:00:03+05:30",
-        "headline": "New AI tools launch while Indian startup funding sees follow‑on investment",
-        "summary": "HeyGen rolls out Identity Vault to guard AI‑generated avatars, Suzu launches music‑to‑sheet transcription, and tinytoken adds AI‑agent usage tracking. InspeCity secures follow‑on funding in a Rs 100 Cr round.",
+        "created_at": "2026-12-21T08:00:02+05:30",
+        "headline": "New AI tools let you run assistants, review code, and access satellite data",
+        "summary": "Tarry brings a PC‑based AI assistant, Rocky offers AI code reviews with custom models, and Aureum lets users query satellite imagery.",
         "items": [
           {
-            "title": "HeyGen Identity Vault",
-            "url": "https://www.producthunt.com/products/heygen",
+            "title": "Tarry",
+            "url": "https://www.producthunt.com/products/tarry",
             "source": "Product Hunt",
-            "blurb": "HeyGen Identity Vault lets users protect their likeness from unauthorized AI avatar creation.",
-            "published": "2026-12-18T14:53:02+00:00"
+            "blurb": "Tarry: a personal AI assistant that runs locally on your PC, keeping data private.",
+            "published": "2026-12-20T06:19:19+00:00"
           },
           {
-            "title": "Suzu Transcribe",
-            "url": "https://www.producthunt.com/products/suzu-transcribe",
+            "title": "Rocky",
+            "url": "https://www.producthunt.com/products/rocky-2",
             "source": "Product Hunt",
-            "blurb": "Suzu Transcribe converts songs into sheet music for any instrument, helping musicians quickly get scores.",
-            "published": "2026-12-18T01:10:03+00:00"
+            "blurb": "Rocky: AI code review tool using your own models or cloud, speeding developer feedback.",
+            "published": "2026-12-18T07:54:06+00:00"
           },
           {
-            "title": "tinytoken",
-            "url": "https://www.producthunt.com/products/tinytoken",
+            "title": "Aureum",
+            "url": "https://www.producthunt.com/products/aureum-3",
             "source": "Product Hunt",
-            "blurb": "tinytoken tracks AI agent usage and lets you resume chats from the Mac menu bar.",
-            "published": "2026-12-18T00:45:21+00:00"
-          },
-          {
-            "title": "MGF Kavachh Makes Follow-on Investment In InspeCity As Part Of Rs 100 Cr Round",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNHZFMXZac2RERXR6U29tWjY0TEhkdllVUk1Mbm5lN2pyUXVIRmEwYWtPNm9NdF9uRUY3TlVuX0paU2JkRzNNNk9YSV9XZDBsLXAybk0yU3hUb1FIcnhyQTl0M2FwVjJwRWNVWlV6bEF2RDlTNFJqTWdCeGdTYi04M0VkbFM5N2RWTk40dXZNTmJPZnh1UWo5ZEhZWEo1YmQ2QzBBZElHbGxfNWU5SldtRjhZRXhOSkVuWFpv?oc=5",
-            "source": "BW Disrupt",
-            "blurb": "InspeCity receives follow‑on investment as part of a Rs 100 Cr round, boosting its growth.",
-            "published": "2026-12-19T07:45:09+00:00"
+            "blurb": "Aureum: lets users talk to satellites to track real‑world events, useful for monitoring and analysis.",
+            "published": "2026-12-18T15:05:40+00:00"
           }
         ]
       }
