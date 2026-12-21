@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:30:05+05:30",
+  "generated_at": "2026-12-21T07:45:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -174,51 +174,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-19T07:45:03+05:30",
-        "headline": "New AI papers tackle motion prediction, efficient embeddings, and smarter generation models",
-        "summary": "Researchers introduce models that predict 3D motion from images, compress text embeddings, and improve token generation efficiency. Additional work speeds video models on edge devices and evaluates autonomous vision…",
+        "created_at": "2026-12-21T07:45:06+05:30",
+        "headline": "New AI papers tackle safety, efficiency, and smarter agents",
+        "summary": "Researchers propose methods to curb backdoors in medical AI, improve code similarity checks, recover missing evidence for retrieval, co‑optimize LLM agents, and add time‑budget awareness to video QA.",
         "items": [
           {
-            "title": "AMoMo: The Future as a Query for World Motion Models",
-            "url": "https://huggingface.co/papers/2612.29449",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "AMoMo predicts 3D motion and contact from a single image and language instruction, using future queries.",
-            "published": "2026-12-17T13:59:59+00:00"
-          },
-          {
-            "title": "On Post-Hoc Dimensionality Reduction of Text Embeddings",
-            "url": "https://arxiv.org/abs/2612.29450v1",
+            "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
+            "url": "https://arxiv.org/abs/2612.30024v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Post‑hoc reduction cuts storage and speeds up text embeddings, tackling high‑dimensionality at scale.",
-            "published": "2026-12-17T18:59:59+00:00"
+            "blurb": "JPEG compression can weaken backdoors in medical vision‑language models while keeping clean accuracy, authors report.",
+            "published": "2026-12-18T04:29:01+00:00"
           },
           {
-            "title": "Joint Discrete Diffusion",
-            "url": "https://huggingface.co/papers/2612.29437",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Joint discrete diffusion models token groups together, improving quality when few generation steps are used.",
-            "published": "2026-12-17T13:59:35+00:00"
-          },
-          {
-            "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
-            "url": "https://arxiv.org/abs/2612.29444v1",
+            "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+            "url": "https://arxiv.org/abs/2612.30014v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Defect‑adaptive reanchoring speeds video world models on edge devices by smartly skipping evaluations.",
-            "published": "2026-12-17T18:59:57+00:00"
+            "blurb": "DuetHarness jointly optimizes LLM policy and its execution harness, aiming for stronger agent performance.",
+            "published": "2026-12-18T04:21:03+00:00"
           },
           {
-            "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-            "url": "https://huggingface.co/papers/2612.29408",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "AutoCV‑Bench tests if frontier models can autonomously build and run vision pipelines, reducing engineering effort.",
-            "published": "2026-12-17T13:54:49+00:00"
+            "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
+            "url": "https://arxiv.org/abs/2612.30006v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "VideoTBA adds user time‑budget awareness to long‑video QA agents, improving timely answers.",
+            "published": "2026-12-18T04:12:17+00:00"
           },
           {
-            "title": "Benchmarking Embodied Fluid Intelligence",
-            "url": "https://huggingface.co/papers/2612.29393",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Flint benchmark measures embodied fluid intelligence via 283 3D puzzles, probing agents’ environmental understanding.",
-            "published": "2026-12-17T13:51:00+00:00"
+            "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
+            "url": "https://arxiv.org/abs/2612.30020v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "KNIT recovers passages cut by top‑k truncation, ensuring complete evidence for multi‑hop questions.",
+            "published": "2026-12-18T04:27:02+00:00"
+          },
+          {
+            "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
+            "url": "https://arxiv.org/abs/2612.30028v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "New author‑controlled validation metric outperforms standard similarity measures for AI‑assisted code.",
+            "published": "2026-12-18T04:35:07+00:00"
+          },
+          {
+            "title": "ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
+            "url": "https://arxiv.org/abs/2612.30031v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "ChronoSync synchronizes separate diffusion models to predict long‑term coupled physics when joint data is missing.",
+            "published": "2026-12-18T04:38:44+00:00"
           }
         ]
       }
