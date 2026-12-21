@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:45:08+05:30",
+  "generated_at": "2026-12-21T06:30:43+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,44 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-20T06:30:44+05:30",
-        "headline": "AI spreads into finance, defense, construction and national strategies worldwide",
-        "summary": "Tether launches an AI-powered QVAC Grid, Kenya’s air force adopts AI, and construction firms shift to real‑time AI insights; Portugal positions itself as a new AI hub.",
+        "created_at": "2026-12-21T06:30:41+05:30",
+        "headline": "US Senate approves AI chip export limits aimed at China",
+        "summary": "Washington moves to restrict AI hardware sales to China, while companies like Anthropic tighten research access and banks push AI, sparking revenue concerns and market shifts.",
         "items": [
           {
-            "title": "Tether Expands Into Artificial Intelligence With Its QVAC Grid Launch",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSEJ0RWRKSWcxcUFTTll4Z2pnajV4UXRJQmo4Y2hrNFVqaTVsWGR6OHlUY09xVDYzTlVoMWViVUMyVUhkMFdiUlItLUJ0cVBVdVlhN0JZNGhMUjNHZEo4TDR3UFAyUGJyZ2ZYWUVlU3Q1ak8zVzFnX0c4bXMyNE9ZODNrQVBtTWF4YVFmQUZVUEtOVUxDd0lCWkY2cXFZUQ?oc=5",
-            "source": "Coinpaper",
-            "blurb": "Tether launches QVAC Grid, an AI platform, signaling finance’s move into AI services",
-            "published": "2026-12-19T22:39:53+00:00"
+            "title": "AI chip export controls pass U.S. Senate in measure aimed at China",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0hKdFJZX1dLNUExVHJ2Q3JfWGZfYktWczlpYndZY3RLZmc4eHVYTk5QbjRSSnc3cUhlY09KV2RLLXdQMHhNZEdneEdCVl9haFFyUmd6Z3pCVkZWRHc4bzZCUS1RWFpJaWVNcWpJbEQtZE1aRUMzRDBGcTdvR29BMVlRSFU?oc=5",
+            "source": "The Japan Times",
+            "blurb": "US Senate passes AI chip export controls targeting China, tightening tech trade rules.",
+            "published": "2026-12-21T00:40:00+00:00"
           },
           {
-            "title": "KENYA AIR FORCE EMBRACES ARTIFICIAL INTELLIGENCE FOR FUTURE READINESS",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRnRLaDNtUlcycGZHZ2VLZXZMQlh0RUhQZlMxdm1qOTFmQmJaTFpPaHpwQXJiNTE4VEFoazdfRDdydUg2dk9iUlRuSWNPRHNIdVI4V2ZwSFJoSlVhWl9pWTFJNEdYX2h5czY3MEJDZ3BJdFJEeWNweDRhSXFBeG5EcENId1B1c0pjMFIxQ1VUcDZqYlU3ZTFFLTFnM1V2dw?oc=5",
-            "source": "Ministry of Defence – Kenya",
-            "blurb": "Kenya Air Force adopts AI tools to boost future readiness and operational capabilities",
-            "published": "2026-12-19T21:47:46+00:00"
+            "title": "Anthropic Places More Curbs on Using Models for AI Research",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOay1Sc09ndjRGZ211VW9iczV4WXgyamFISjVaYzNFRTJrNUJXN1NacExwSzBiNFM1Z0oxYW1KVHdXdW5ob1hDUXlrbzQ5MFNuRDhjZmhLcmRrMXJmSVNOOXdYajliX0ZubmxZOC1HajFOSlo0T0V2UlczR1BzWHpjdVdnX1o1c2Y1SXRwMzFYNGd0MWVMYVpEOG91b0M3OHVZd2FjcWZ4NnRzMFJrSDNTbUR1Tk5sbk4w?oc=5",
+            "source": "PYMNTS.com",
+            "blurb": "Anthropic adds new restrictions on model use for research, limiting external access.",
+            "published": "2026-12-21T00:37:29+00:00"
           },
           {
-            "title": "AI is redefining construction: From data silos to real-time, insight-driven decisions",
-            "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUGI0LW1kNFMtLU1iOGh1S0xXSEtqMmVWQjRsb1hnaXZTR2Y0ODdVVFRBc3RFbm16cVFXT3V5VkM2Z0VwT1lIQ2dFTVhOQ2dfYzBWVmdDNy1uTTFkZi1LV3plV1N4X0xxenVuTzRlWW14cEJJUFVxR1BfczUybl9TYWFERlE5OVpZelh4NzVyWUg3SkpSaUI3OXdTNVlWYzlzQmYySmtYMnNnOGNNZmMzZFBOZkdOQUloMkNvWkx4bXMwajVLYnlQZGRiUVJpaVE?oc=5",
-            "source": "The Washington Post",
-            "blurb": "Construction firms use AI for real‑time decisions, moving from isolated data to insight‑driven workflows",
-            "published": "2026-12-19T23:20:08+00:00"
+            "title": "AI push by banks threatens up to $2.2 billion in Indian IT services revenue",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVWYxckZzMXRNb2RTUjMwWjZSWlJZVWpnMUptNXBtWjdSSVgtTThubkJ2bjZjYTRhczVNb2gyTVUwY2NtSDR1TUR1SjhxR0N5c0EyMk1nUldCaHpoT3dTYVdFQTNFRmItTDZZLVRMc29fOHJPeTBzTlI4Vkg5VzE5eDc3VnhRTVZxd1hQd29WdDc2WnAzOWhqbVlrR1lqRWI0WWQ3a0ZFc1NyNnRDRG55RDRYRDZjM0Qtb0kzM0FUUy1vZUlWUkZyT1Vnd3VSMkgtUmJLYXM4a3RSS2lhZGlYWGR1dGpyd1VQOVhpYm1B0gHzAUFVX3lxTE5oV3RJQ2daYkxLUzlWZmdiWWFKZldiWTdGQ2R4LTBxUWNtbTlkWEtXS0I4dTdMUUNvMjVjWUlzT01VckV1LW04eEdxQk9PWG9ybE9EQTgyZS01c05JNk5TUm1sbU5DRmtKaW9idTROQ0lCSnZGRks1bFlENnBXRnVLREVTU1drNUo5UEpVRlhhQ1g0QnJkaDBVaUljNVZIaUkzOVZsY2UyU1FDMzdsWDhTdUVNUmRVMzVmN2lWdl9mQjhPczMzVnJXWGhiWWtvM2xhc0gxQWFpVUdVbXVuNktuRjNSbkF0QkszN2RGVXJYU0lzcw?oc=5",
+            "source": "The Economic Times",
+            "blurb": "Bank AI adoption could cut Indian IT services revenue by up to $2.2 billion.",
+            "published": "2026-12-21T00:30:00+00:00"
           },
           {
-            "title": "Portugal in the New Geography of Artificial Intelligence",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHoxZVNtVHNRRnQtLXVWRTdXdEF2NkpXQkNxZEhZUXp2WXFIeWEybG1paHlfXzlBQ3k0dFpkSl8wSWJVTFR1a3RKVk5JOHRsVFlPNnc0c2tIRF91ZkNtNXVaNEJ0d2VOTHk1QWg2Y2RPUURkVjFGYlNkaS1oeDZzSG1RYUJWUlFqQTRMV0F4WTVaVUxYWnZpR1pseWxHbWpKYVM4Yl9WVldCc19VaUIySHZ3?oc=5",
-            "source": "The Portugal News",
-            "blurb": "Portugal emerges as a growing AI hub, attracting investment and talent",
-            "published": "2026-12-19T20:29:47+00:00"
+            "title": "In an artificial intelligence debt deluge, hedge funds gain more sway",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXNwT0hpdWxXWjBVNVZMVEM4RUNjbGlQeVFON1dzRnFpQkVVOEV1MkJITGZzb3hkaHB1SF9CWEV4Z1RRZnVZblExU2hiNWtOYnFLNUFBTkdIMWtEYjFtQ3RSUVpfVlZTWGFuT0pVcklsM1dxUHRtRlRyS09ocGZOSWtNdC1kcXQza0cteExTUWxYbFpYQnZfeHRQSEFOcm9OV0djRnNSQXNnOEpIOENESWl2MWlVQmFVeFE?oc=5",
+            "source": "KLSE Screener",
+            "blurb": "Hedge funds gain influence in AI‑related debt markets as financing demand surges.",
+            "published": "2026-12-21T00:15:15+00:00"
           },
           {
-            "title": "Expanding our safeguards on AI research",
-            "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-            "source": "Hacker News",
-            "blurb": "Researchers announce broader safeguards to ensure safe AI development",
-            "published": "2026-12-19T01:45:19+00:00"
+            "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94dE85eWlSa3FMN0JiYmszY3VvWnplVWxYNHdBNC1oLVkyY2prZThVQlhhVlB1U3ZZaEI5TnVPMGVyQzlCU2hnN2FnR095VEpnRDFkellSdVltcVkyY25GSmZjaE5JUnEtbFpOWUNwcnZLYmt4Sm5YRA?oc=5",
+            "source": "NPR",
+            "blurb": "New poll shows many Americans uneasy about AI, with celebrity Timothée Chalamet sharing concerns.",
+            "published": "2026-12-21T00:08:55+00:00"
+          },
+          {
+            "title": "Denis Villeneuve: No artificial intelligence in Dune: Part Three, human creativity is irreplaceable",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbXJBSGo0aW82WHBTVVRhQVNXYmxCVDlQbU9Kc2JXeTlzTHFQUjlNeXl2NVV3b3FOMEhVU090WTk1WlpjYS1FU0cxX3dOREZnTzdLeko3M2hkakpTLWpuM01EeDlteGZNYWc5ZldnazUzb2daRGlaNlkxNFVVQ0VrRVRTcmNiWDd4U2kxcDE2MDQzZU4wWlc5WDZFcFBZaC1iZzFhWXZVZjd5aGZXcm9aNzI1a3RmdE1RQ1dXYzlVR1loMmlxU1FlNUQ1aw?oc=5",
+            "source": "BGNES",
+            "blurb": "Director Denis Villeneuve says Dune 3 will avoid AI, emphasizing human creativity.",
+            "published": "2026-12-20T23:35:58+00:00"
           }
         ]
       }
