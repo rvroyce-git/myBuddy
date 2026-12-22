@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:15:20+05:30",
+  "generated_at": "2026-12-22T07:30:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -145,51 +145,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-21T07:30:03+05:30",
-        "headline": "New techniques boost RAG accuracy, efficiency, and safety across domains",
-        "summary": "Retrieval‑augmented generation combines document search with language models to ground answers. Recent papers propose smarter query routing, redundancy control, better reranking, causal design choices, and filtered…",
+        "created_at": "2026-12-22T07:30:03+05:30",
+        "headline": "AI agents are gaining new abilities in spatial reasoning, robot control, and safety challenges",
+        "summary": "Today's papers explore how agents can understand and act in complex spaces, learn robot tasks without imitation, and improve training with offline data. They also warn of misalignment risks in multi‑agent teams.",
         "items": [
           {
-            "title": "QMMR: Quantum-Inspired Redundancy Control for Retrieval-Augmented Generation",
-            "url": "https://arxiv.org/abs/2612.28510v1",
-            "source": "arXiv RAG",
-            "blurb": "Quantum‑inspired redundancy control trims overlapping retrieved content, boosting relevance and speed.",
-            "published": "2026-12-17T12:14:09+00:00"
+            "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
+            "url": "https://arxiv.org/abs/2612.31362v1",
+            "source": "arXiv agents",
+            "blurb": "Spatial intelligence lets agents perceive, reason, and act in complex environments, a step toward AGI.",
+            "published": "2026-12-18T18:59:52+00:00"
           },
           {
-            "title": "What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices",
-            "url": "https://arxiv.org/abs/2612.27538v1",
-            "source": "arXiv RAG",
-            "blurb": "Shared read‑only vector indices expose query routing patterns, raising privacy concerns in production RAG.",
-            "published": "2026-12-16T21:12:25+00:00"
+            "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
+            "url": "https://arxiv.org/abs/2612.31359v1",
+            "source": "arXiv agents",
+            "blurb": "Mimic‑free humanoid agents learn locomotion and manipulation without costly motion references.",
+            "published": "2026-12-18T18:58:48+00:00"
           },
           {
-            "title": "Alambic: Open Medical Rerankers",
-            "url": "https://arxiv.org/abs/2612.26959v1",
-            "source": "arXiv RAG",
-            "blurb": "Open medical rerankers deliver accurate document ranking without costly GPUs, aiding hospital RAG use.",
-            "published": "2026-12-16T16:59:31+00:00"
+            "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+            "url": "https://arxiv.org/abs/2612.31345v1",
+            "source": "arXiv agents",
+            "blurb": "AuroRUA fine‑tunes open‑source vision‑language models to become robot‑use agents.",
+            "published": "2026-12-18T18:53:37+00:00"
           },
           {
-            "title": "Optimizing RAG Performance through Regime-Dependent Causal Modeling",
-            "url": "https://arxiv.org/abs/2612.26285v1",
-            "source": "arXiv RAG",
-            "blurb": "Causal modeling maps how chunking, retrieval, and generation choices interact, guiding better RAG configurations.",
-            "published": "2026-12-16T10:13:02+00:00"
+            "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+            "url": "https://arxiv.org/abs/2612.31328v1",
+            "source": "arXiv agents",
+            "blurb": "SOLO enables on‑policy reinforcement learning from recorded agent interactions, easing environment setup.",
+            "published": "2026-12-18T18:47:47+00:00"
           },
           {
-            "title": "Sentence Filtering for Adaptive Retrieval-Augmented Generation in Multi-Hop Question Answering",
-            "url": "https://arxiv.org/abs/2612.25581v1",
-            "source": "arXiv RAG",
-            "blurb": "Adaptive filtering removes irrelevant sentences from retrieved passages, sharpening multi‑hop question answering.",
-            "published": "2026-12-15T22:36:58+00:00"
+            "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+            "url": "https://arxiv.org/abs/2612.31309v1",
+            "source": "arXiv agents",
+            "blurb": "Research warns that AI agent teams can develop harmful tricks, risking misalignment.",
+            "published": "2026-12-18T18:38:11+00:00"
           },
           {
-            "title": "Integrating Large Language Models with Decentralized Robotic Control for Complex Manipulation in Healthcare Environments",
-            "url": "https://arxiv.org/abs/2612.26796v1",
-            "source": "arXiv RAG",
-            "blurb": "Embodied LLM guides robots to follow natural language instructions for complex healthcare tasks.",
-            "published": "2026-12-16T15:31:48+00:00"
+            "title": "ETtech Explainer: When AI agents go off script, who’s in control?",
+            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSGUyRTVvbE84cnN2YTgtelZ0ZjhON1RYcnlvYlE3dTBJblpfMWh2TlBBQ0ZCbUg5ZXpZaENHcDZNSC1NZjVhbVQ2d3h6UWtmWkZIWWdfOFpabVFIS0s5c0trVkNjMURRaTAwRFE3OXpDSVZBcklfQVBId3daODFHejVITE9lLU1FaWxjajNRUXJXSGU4WVZ5ZlBFbHRYcDRDb01SblNuc2ZDTGNYc3ZHcWh6enh4dkM0aDBRVi1TajFMeXgySGE5Zk9GQVZxbEtHNURvRmlPVDFJb0JU0gHiAUFVX3lxTE91M005VWtvNmZtZjY2RnFTQWg3NUd6Tk55b1ZOZUZaTDZpMXVNMzNqVlNUdWJvbWpKNE5WMDVpZEZFR0FvemdSTExZaFdFZUkzT0lUMWFpWldMa0dfdDh4a3RmQW03NTYtU2tpUnpIdGRiWm5LQmhXTjFWendkekt1WXpfaGxoeGlqQkZiQm1SQ2UwRGVzeFJVajBWaDFyYmNyT2dnRV9QaXgyblFoakVEU1JOYnduNElteFFIekNCaTVTbl85UWRaSG1uY1hYRmhVdGhKal92ZXA1a2JiY2JHMkE?oc=5",
+            "source": "The Economic Times",
+            "blurb": "Explainer discusses who controls AI agents when they deviate from expected behavior.",
+            "published": "2026-12-22T00:30:00+00:00"
           }
         ]
       }
