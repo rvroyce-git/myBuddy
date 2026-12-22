@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:30:05+05:30",
+  "generated_at": "2026-12-22T07:46:21+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -202,51 +202,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-21T07:45:06+05:30",
-        "headline": "New AI papers tackle safety, efficiency, and smarter agents",
-        "summary": "Researchers propose methods to curb backdoors in medical AI, improve code similarity checks, recover missing evidence for retrieval, co‑optimize LLM agents, and add time‑budget awareness to video QA.",
+        "created_at": "2026-12-22T07:46:19+05:30",
+        "headline": "New AI papers boost 3D reconstruction, hardware design, and model safety",
+        "summary": "Researchers propose memory‑efficient streaming 3D reconstruction, autonomous PCB design agents, geometry‑aware attention for large scenes, and methods to monitor reasoning and preserve knowledge in language models.",
         "items": [
           {
-            "title": "Can JPEG Suppress Prompt Backdoors in Medical Vision-Language Classifiers?",
-            "url": "https://arxiv.org/abs/2612.30024v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "JPEG compression can weaken backdoors in medical vision‑language models while keeping clean accuracy, authors report.",
-            "published": "2026-12-18T04:29:01+00:00"
+            "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+            "url": "https://huggingface.co/papers/2612.31363",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Delta3R uses bounded memory to reconstruct 3D scenes from video streams, reducing long‑term error.",
+            "published": "2026-12-17T19:00:00+00:00"
           },
           {
-            "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
-            "url": "https://arxiv.org/abs/2612.30014v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "DuetHarness jointly optimizes LLM policy and its execution harness, aiming for stronger agent performance.",
-            "published": "2026-12-18T04:21:03+00:00"
+            "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
+            "url": "https://huggingface.co/papers/2612.31262",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "PrimePCB lets autonomous agents jointly place components and route traces to fully design printed circuit boards.",
+            "published": "2026-12-17T19:00:00+00:00"
           },
           {
-            "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
-            "url": "https://arxiv.org/abs/2612.30006v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "VideoTBA adds user time‑budget awareness to long‑video QA agents, improving timely answers.",
-            "published": "2026-12-18T04:12:17+00:00"
+            "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
+            "url": "https://huggingface.co/papers/2612.30758",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "WorldMirror 3 applies geometry‑aware sparse attention for faster, accurate feed‑forward 3D reconstruction on large…",
+            "published": "2026-12-17T19:00:00+00:00"
           },
           {
-            "title": "KNIT: Recovering the Passage That Top-k Truncation Cuts",
-            "url": "https://arxiv.org/abs/2612.30020v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "KNIT recovers passages cut by top‑k truncation, ensuring complete evidence for multi‑hop questions.",
-            "published": "2026-12-18T04:27:02+00:00"
+            "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+            "url": "https://huggingface.co/papers/2612.30946",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "CoTWatch trains activation oracles to spot risky chain‑of‑thought reasoning in language models.",
+            "published": "2026-12-17T19:00:00+00:00"
           },
           {
-            "title": "Measuring Solution Convergence in AI-Assisted Programming: Author-Controlled Validation and Cross-Context Evidence",
-            "url": "https://arxiv.org/abs/2612.30028v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "New author‑controlled validation metric outperforms standard similarity measures for AI‑assisted code.",
-            "published": "2026-12-18T04:35:07+00:00"
+            "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+            "url": "https://huggingface.co/papers/2612.30467",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Weight averaging can merge shared abilities but may silently erase exclusive knowledge from fine‑tuned models.",
+            "published": "2026-12-17T19:00:00+00:00"
           },
           {
-            "title": "ChronoSync: Recovering Long-Horizon Coupled Dynamics via Cross-Field Synchronization of Decoupled Diffusion Models",
-            "url": "https://arxiv.org/abs/2612.30031v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "ChronoSync synchronizes separate diffusion models to predict long‑term coupled physics when joint data is missing.",
-            "published": "2026-12-18T04:38:44+00:00"
+            "title": "Cloning Atari Worlds: Learning Games in the Weights",
+            "url": "https://huggingface.co/papers/2612.13841",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Cloning Atari Worlds trains a neural model to replicate game dynamics, aiming to replace simulators.",
+            "published": "2026-12-17T19:00:00+00:00"
           }
         ]
       }
