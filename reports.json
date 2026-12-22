@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:30:45+05:30",
+  "generated_at": "2026-12-22T07:00:16+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,16 +66,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-21T07:00:12+05:30",
-        "headline": "No new cybersecurity threats reported today",
-        "summary": "The only item reports a hacker sentencing, not a current vulnerability or exploit.",
+        "created_at": "2026-12-22T07:00:14+05:30",
+        "headline": "Multiple credential leaks and phishing scams threaten personal accounts",
+        "summary": "Recent breaches expose passwords and personal data across services like LastPass, Google Messages, Ivanti, Yazio, Coinbase, and Telegram, urging users to update passwords and stay alert for phishing.",
         "items": [
           {
-            "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-            "url": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+            "title": "LastPass warns of new phishing attacks targeting master passwords",
+            "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
             "source": "BleepingComputer",
-            "blurb": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach…",
-            "published": "2026-12-20T15:26:44+00:00"
+            "blurb": "LastPass warns phishing emails targeting master passwords and MFA codes; verify messages before entering credentials.",
+            "published": "2026-12-21T16:01:21+00:00"
+          },
+          {
+            "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+            "url": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+            "source": "The Hacker News",
+            "blurb": "Google Messages flaw enables zero‑click code execution via RCS; install updates as soon as available.",
+            "published": "2026-12-21T18:09:44+00:00"
+          },
+          {
+            "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+            "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+            "source": "The Hacker News",
+            "blurb": "Ivanti cloud ITSM taken offline after credential theft used on Microsoft 365; consider rotating passwords.",
+            "published": "2026-12-21T18:53:31+00:00"
+          },
+          {
+            "title": "Yazio data breach exposes personal data of 26.5 million users",
+            "url": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+            "source": "BleepingComputer",
+            "blurb": "Yazio data breach exposed over 26 million users' personal info; change passwords and monitor accounts.",
+            "published": "2026-12-21T23:00:16+00:00"
+          },
+          {
+            "title": "Coinbase discloses vendor data breach exposing KYC verification info",
+            "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+            "source": "BleepingComputer",
+            "blurb": "Coinbase vendor breach leaked KYC verification data; watch for identity‑theft signs.",
+            "published": "2026-12-21T15:26:55+00:00"
+          },
+          {
+            "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+            "url": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+            "source": "The Hacker News",
+            "blurb": "Silver Fox group used Telegram phishing with ValleyRAT; avoid clicking unknown links.",
+            "published": "2026-12-21T17:56:57+00:00"
           }
         ]
       }
