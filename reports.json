@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:46:21+05:30",
+  "generated_at": "2026-12-22T08:00:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -259,30 +259,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-21T08:00:02+05:30",
-        "headline": "New AI tools let you run assistants, review code, and access satellite data",
-        "summary": "Tarry brings a PC‑based AI assistant, Rocky offers AI code reviews with custom models, and Aureum lets users query satellite imagery.",
+        "created_at": "2026-12-22T08:00:03+05:30",
+        "headline": "New AI‑powered tools reshape creation, workflow, and everyday Mac tasks",
+        "summary": "Product Hunt unveiled several launchers: video editing that removes objects, a local AI canvas, Mac AI coding agents, live music reshaping, and a unified book hub.",
         "items": [
           {
-            "title": "Tarry",
-            "url": "https://www.producthunt.com/products/tarry",
+            "title": "Descript Expand Frame & Erase",
+            "url": "https://www.producthunt.com/products/descript",
             "source": "Product Hunt",
-            "blurb": "Tarry: a personal AI assistant that runs locally on your PC, keeping data private.",
-            "published": "2026-12-20T06:19:19+00:00"
+            "blurb": "Descript adds video framing and object removal, letting creators fix footage without reshooting.",
+            "published": "2026-12-20T17:57:35+00:00"
           },
           {
-            "title": "Rocky",
-            "url": "https://www.producthunt.com/products/rocky-2",
+            "title": "Lomra",
+            "url": "https://www.producthunt.com/products/lomra",
             "source": "Product Hunt",
-            "blurb": "Rocky: AI code review tool using your own models or cloud, speeding developer feedback.",
-            "published": "2026-12-18T07:54:06+00:00"
+            "blurb": "Lomra offers a local‑first AI canvas for image, video, and 3D work, keeping data private.",
+            "published": "2026-12-20T19:49:21+00:00"
           },
           {
-            "title": "Aureum",
-            "url": "https://www.producthunt.com/products/aureum-3",
+            "title": "Raycast Agents",
+            "url": "https://www.producthunt.com/products/raycast",
             "source": "Product Hunt",
-            "blurb": "Aureum: lets users talk to satellites to track real‑world events, useful for monitoring and analysis.",
-            "published": "2026-12-18T15:05:40+00:00"
+            "blurb": "Raycast Agents runs Claude Code and Codex in one Mac app, streamlining AI‑assisted coding.",
+            "published": "2026-12-20T18:44:55+00:00"
+          },
+          {
+            "title": "Suno Spin",
+            "url": "https://www.producthunt.com/products/suno",
+            "source": "Product Hunt",
+            "blurb": "Suno Spin lets musicians slide any song element to reshape it live, speeding creative tweaks.",
+            "published": "2026-12-21T03:57:32+00:00"
+          },
+          {
+            "title": "Readwise Books",
+            "url": "https://www.producthunt.com/products/readwise",
+            "source": "Product Hunt",
+            "blurb": "Readwise Books consolidates buying, reading, and tracking books in one sleek interface for avid readers.",
+            "published": "2026-12-21T02:53:07+00:00"
+          },
+          {
+            "title": "Cape",
+            "url": "https://www.producthunt.com/products/cape-2",
+            "source": "Product Hunt",
+            "blurb": "Cape provides a visual canvas where AI agents and humans co‑design, easing collaborative projects.",
+            "published": "2026-12-20T21:28:27+00:00"
           }
         ]
       }
