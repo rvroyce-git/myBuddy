@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T09:45:05+05:30",
+  "generated_at": "2026-12-22T06:30:45+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-21T06:30:41+05:30",
-        "headline": "US Senate approves AI chip export limits aimed at China",
-        "summary": "Washington moves to restrict AI hardware sales to China, while companies like Anthropic tighten research access and banks push AI, sparking revenue concerns and market shifts.",
+        "created_at": "2026-12-22T06:30:44+05:30",
+        "headline": "OpenAI launches GPT‑6.2 Cyber, a new AI model for cybersecurity research",
+        "summary": "OpenAI unveiled GPT‑6.2 Cyber, a cybersecurity‑focused model, and opened the Voyager program for early AI access. Meanwhile, GPT‑Ada aids physics, game creation, and industry groups explore AI governance.",
         "items": [
           {
-            "title": "AI chip export controls pass U.S. Senate in measure aimed at China",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOS0hKdFJZX1dLNUExVHJ2Q3JfWGZfYktWczlpYndZY3RLZmc4eHVYTk5QbjRSSnc3cUhlY09KV2RLLXdQMHhNZEdneEdCVl9haFFyUmd6Z3pCVkZWRHc4bzZCUS1RWFpJaWVNcWpJbEQtZE1aRUMzRDBGcTdvR29BMVlRSFU?oc=5",
-            "source": "The Japan Times",
-            "blurb": "US Senate passes AI chip export controls targeting China, tightening tech trade rules.",
-            "published": "2026-12-21T00:40:00+00:00"
+            "title": "Introducing OpenAI Voyager",
+            "url": "https://openai.com/index/voyager",
+            "source": "OpenAI News",
+            "blurb": "OpenAI Voyager gives companies and researchers early access to next AI breakthroughs.",
+            "published": "2026-12-21T14:00:00+00:00"
           },
           {
-            "title": "Anthropic Places More Curbs on Using Models for AI Research",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOay1Sc09ndjRGZ211VW9iczV4WXgyamFISjVaYzNFRTJrNUJXN1NacExwSzBiNFM1Z0oxYW1KVHdXdW5ob1hDUXlrbzQ5MFNuRDhjZmhLcmRrMXJmSVNOOXdYajliX0ZubmxZOC1HajFOSlo0T0V2UlczR1BzWHpjdVdnX1o1c2Y1SXRwMzFYNGd0MWVMYVpEOG91b0M3OHVZd2FjcWZ4NnRzMFJrSDNTbUR1Tk5sbk4w?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "Anthropic adds new restrictions on model use for research, limiting external access.",
-            "published": "2026-12-21T00:37:29+00:00"
+            "title": "GPT-Ada helps physicists make progress on decades-old problems",
+            "url": "https://openai.com/index/gpt-ada-physics",
+            "source": "OpenAI News",
+            "blurb": "GPT‑Ada helped physicists model an accelerating universe and move toward real‑time Standard Model simulation.",
+            "published": "2026-12-21T06:00:00+00:00"
           },
           {
-            "title": "AI push by banks threatens up to $2.2 billion in Indian IT services revenue",
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVWYxckZzMXRNb2RTUjMwWjZSWlJZVWpnMUptNXBtWjdSSVgtTThubkJ2bjZjYTRhczVNb2gyTVUwY2NtSDR1TUR1SjhxR0N5c0EyMk1nUldCaHpoT3dTYVdFQTNFRmItTDZZLVRMc29fOHJPeTBzTlI4Vkg5VzE5eDc3VnhRTVZxd1hQd29WdDc2WnAzOWhqbVlrR1lqRWI0WWQ3a0ZFc1NyNnRDRG55RDRYRDZjM0Qtb0kzM0FUUy1vZUlWUkZyT1Vnd3VSMkgtUmJLYXM4a3RSS2lhZGlYWGR1dGpyd1VQOVhpYm1B0gHzAUFVX3lxTE5oV3RJQ2daYkxLUzlWZmdiWWFKZldiWTdGQ2R4LTBxUWNtbTlkWEtXS0I4dTdMUUNvMjVjWUlzT01VckV1LW04eEdxQk9PWG9ybE9EQTgyZS01c05JNk5TUm1sbU5DRmtKaW9idTROQ0lCSnZGRks1bFlENnBXRnVLREVTU1drNUo5UEpVRlhhQ1g0QnJkaDBVaUljNVZIaUkzOVZsY2UyU1FDMzdsWDhTdUVNUmRVMzVmN2lWdl9mQjhPczMzVnJXWGhiWWtvM2xhc0gxQWFpVUdVbXVuNktuRjNSbkF0QkszN2RGVXJYU0lzcw?oc=5",
+            "title": "The next generation of game development",
+            "url": "https://openai.com/index/next-generation-game-development",
+            "source": "OpenAI News",
+            "blurb": "OpenAI built two games in two weeks using GPT‑Ada, showing rapid game‑development potential.",
+            "published": "2026-12-21T05:44:00+00:00"
+          },
+          {
+            "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+            "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+            "source": "Hacker News",
+            "blurb": "Nvidia and SpaceXSI joined the Frontier Model Forum, indicating industry cooperation on advanced AI.",
+            "published": "2026-12-21T19:10:16+00:00"
+          },
+          {
+            "title": "Underwriting AI in uncharted waters: India's insurers rethink AI coverage",
+            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbXhsR0tKSUdrOGNmT3EwYXlrRTJaeWZPRlo2YWNiMjRXUDFPZXRPOVlBa0FyWGNQVUJ3a2FEbGRqWUQtXzJPaHdQeXBSTUZDWE9XRXJsckFWV0I1RndmdWY2TTZuUTJUQkR4SkF5aVI0cmdsTTltRC1CbVViRzlpWEtNQ2s3SkRIWl9VOGFxM1VDeUl1N0F2WGFPdmhBemZMZldMTFE5aHduMjBiamdmaHZkRHFTRm5Wd0w4aEtMUk5Ock82ZUlZZG9VX3RiZlQ4UUpoUTB3YWVWeE95X3JUQTlQbHUwVmFMckHSAe8BQVVfeXFMTmt2MmR2aVpIY1pia0JSQjl1MmZTTEY5RGcxem9XeGZPdWtlUnlFTTRCNm9jaDIzVmN3OG92NjMxQmR1dnhXWnhZOTNoRnF1VjF2djdRUVVFSmtkSWd6MktPNUVqc2ZoN2MzeWZ5TmtXb2lnajQ4RnJrZDZMcmQzek9vSWhIYmV1ODdiMFNjV2RpUU5uZzBQN0tGc3pVS0puVHYwLTFFWC1LeEhpdVc2X0hCR3I3ckZkMldxSm0wTk1iMWhkR21McDJqVGtvaXJkSTBLdmpJVzdiUnE3bWo5Rk5vRnVfbzBvZkNkVl9FZUk?oc=5",
             "source": "The Economic Times",
-            "blurb": "Bank AI adoption could cut Indian IT services revenue by up to $2.2 billion.",
-            "published": "2026-12-21T00:30:00+00:00"
+            "blurb": "India’s insurers are rethinking AI coverage, highlighting regulatory uncertainty in AI underwriting.",
+            "published": "2026-12-22T00:30:00+00:00"
           },
           {
-            "title": "In an artificial intelligence debt deluge, hedge funds gain more sway",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXNwT0hpdWxXWjBVNVZMVEM4RUNjbGlQeVFON1dzRnFpQkVVOEV1MkJITGZzb3hkaHB1SF9CWEV4Z1RRZnVZblExU2hiNWtOYnFLNUFBTkdIMWtEYjFtQ3RSUVpfVlZTWGFuT0pVcklsM1dxUHRtRlRyS09ocGZOSWtNdC1kcXQza0cteExTUWxYbFpYQnZfeHRQSEFOcm9OV0djRnNSQXNnOEpIOENESWl2MWlVQmFVeFE?oc=5",
-            "source": "KLSE Screener",
-            "blurb": "Hedge funds gain influence in AI‑related debt markets as financing demand surges.",
-            "published": "2026-12-21T00:15:15+00:00"
-          },
-          {
-            "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94dE85eWlSa3FMN0JiYmszY3VvWnplVWxYNHdBNC1oLVkyY2prZThVQlhhVlB1U3ZZaEI5TnVPMGVyQzlCU2hnN2FnR095VEpnRDFkellSdVltcVkyY25GSmZjaE5JUnEtbFpOWUNwcnZLYmt4Sm5YRA?oc=5",
-            "source": "NPR",
-            "blurb": "New poll shows many Americans uneasy about AI, with celebrity Timothée Chalamet sharing concerns.",
-            "published": "2026-12-21T00:08:55+00:00"
-          },
-          {
-            "title": "Denis Villeneuve: No artificial intelligence in Dune: Part Three, human creativity is irreplaceable",
-            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbXJBSGo0aW82WHBTVVRhQVNXYmxCVDlQbU9Kc2JXeTlzTHFQUjlNeXl2NVV3b3FOMEhVU090WTk1WlpjYS1FU0cxX3dOREZnTzdLeko3M2hkakpTLWpuM01EeDlteGZNYWc5ZldnazUzb2daRGlaNlkxNFVVQ0VrRVRTcmNiWDd4U2kxcDE2MDQzZU4wWlc5WDZFcFBZaC1iZzFhWXZVZjd5aGZXcm9aNzI1a3RmdE1RQ1dXYzlVR1loMmlxU1FlNUQ1aw?oc=5",
-            "source": "BGNES",
-            "blurb": "Director Denis Villeneuve says Dune 3 will avoid AI, emphasizing human creativity.",
-            "published": "2026-12-20T23:35:58+00:00"
+            "title": "Upload your agent logs to accelerate open-source LLM research",
+            "url": "https://commontraces.org/",
+            "source": "Hacker News",
+            "blurb": "Uploading agent logs is urged to accelerate open‑source LLM research.",
+            "published": "2026-12-21T19:52:37+00:00"
           }
         ]
       }
