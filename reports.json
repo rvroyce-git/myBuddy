@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:00:01+05:30",
+  "generated_at": "2026-12-23T06:30:46+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,37 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-22T06:30:44+05:30",
-        "headline": "OpenAI launches GPT‑6.2 Cyber, a new AI model for cybersecurity research",
-        "summary": "OpenAI unveiled GPT‑6.2 Cyber, a cybersecurity‑focused model, and opened the Voyager program for early AI access. Meanwhile, GPT‑Ada aids physics, game creation, and industry groups explore AI governance.",
+        "created_at": "2026-12-23T06:30:45+05:30",
+        "headline": "OpenAI launches GPT-6.3-powered ChatGPT for Financial Services",
+        "summary": "OpenAI introduced a new ChatGPT version for finance using GPT-6.3 Astra, boosting reasoning and data tools. It also announced a safety-case policy update and a new Toronto office.",
         "items": [
           {
-            "title": "Introducing OpenAI Voyager",
-            "url": "https://openai.com/index/voyager",
+            "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+            "url": "https://openai.com/index/chatgpt-financial-services-updates",
             "source": "OpenAI News",
-            "blurb": "OpenAI Voyager gives companies and researchers early access to next AI breakthroughs.",
-            "published": "2026-12-21T14:00:00+00:00"
+            "blurb": "ChatGPT for Financial Services launches with GPT-6.3 Astra, offering stronger reasoning and company screening.",
+            "published": "2026-12-22T19:00:00+00:00"
           },
           {
-            "title": "GPT-Ada helps physicists make progress on decades-old problems",
-            "url": "https://openai.com/index/gpt-ada-physics",
+            "title": "An update on OpenAI’s approach to safety cases",
+            "url": "https://openai.com/index/openai-safety-cases-update",
             "source": "OpenAI News",
-            "blurb": "GPT‑Ada helped physicists model an accelerating universe and move toward real‑time Standard Model simulation.",
-            "published": "2026-12-21T06:00:00+00:00"
+            "blurb": "OpenAI details safety-case process to start or pause training runs, focusing on alignment and monitoring.",
+            "published": "2026-12-22T12:00:00+00:00"
           },
           {
-            "title": "The next generation of game development",
-            "url": "https://openai.com/index/next-generation-game-development",
+            "title": "Opening an OpenAI Office in Canada",
+            "url": "https://openai.com/index/opening-an-openai-office-in-canada",
             "source": "OpenAI News",
-            "blurb": "OpenAI built two games in two weeks using GPT‑Ada, showing rapid game‑development potential.",
-            "published": "2026-12-21T05:44:00+00:00"
+            "blurb": "OpenAI opens Toronto office, hiring locally to support Canadian firms using AI for inventory and finance.",
+            "published": "2026-12-22T00:00:00+00:00"
           },
           {
-            "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
-            "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
-            "source": "Hacker News",
-            "blurb": "Nvidia and SpaceXSI joined the Frontier Model Forum, indicating industry cooperation on advanced AI.",
-            "published": "2026-12-21T19:10:16+00:00"
-          },
-          {
-            "title": "Underwriting AI in uncharted waters: India's insurers rethink AI coverage",
-            "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNbXhsR0tKSUdrOGNmT3EwYXlrRTJaeWZPRlo2YWNiMjRXUDFPZXRPOVlBa0FyWGNQVUJ3a2FEbGRqWUQtXzJPaHdQeXBSTUZDWE9XRXJsckFWV0I1RndmdWY2TTZuUTJUQkR4SkF5aVI0cmdsTTltRC1CbVViRzlpWEtNQ2s3SkRIWl9VOGFxM1VDeUl1N0F2WGFPdmhBemZMZldMTFE5aHduMjBiamdmaHZkRHFTRm5Wd0w4aEtMUk5Ock82ZUlZZG9VX3RiZlQ4UUpoUTB3YWVWeE95X3JUQTlQbHUwVmFMckHSAe8BQVVfeXFMTmt2MmR2aVpIY1pia0JSQjl1MmZTTEY5RGcxem9XeGZPdWtlUnlFTTRCNm9jaDIzVmN3OG92NjMxQmR1dnhXWnhZOTNoRnF1VjF2djdRUVVFSmtkSWd6MktPNUVqc2ZoN2MzeWZ5TmtXb2lnajQ4RnJrZDZMcmQzek9vSWhIYmV1ODdiMFNjV2RpUU5uZzBQN0tGc3pVS0puVHYwLTFFWC1LeEhpdVc2X0hCR3I3ckZkMldxSm0wTk1iMWhkR21McDJqVGtvaXJkSTBLdmpJVzdiUnE3bWo5Rk5vRnVfbzBvZkNkVl9FZUk?oc=5",
-            "source": "The Economic Times",
-            "blurb": "India’s insurers are rethinking AI coverage, highlighting regulatory uncertainty in AI underwriting.",
-            "published": "2026-12-22T00:30:00+00:00"
-          },
-          {
-            "title": "Upload your agent logs to accelerate open-source LLM research",
-            "url": "https://commontraces.org/",
-            "source": "Hacker News",
-            "blurb": "Uploading agent logs is urged to accelerate open‑source LLM research.",
-            "published": "2026-12-21T19:52:37+00:00"
+            "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+            "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+            "source": "OpenAI News",
+            "blurb": "Hebbia uses GPT-6.3 Astra to cut answer steps by 40%, speeding deal-team analysis.",
+            "published": "2026-12-21T00:00:00+00:00"
           }
         ]
       }
