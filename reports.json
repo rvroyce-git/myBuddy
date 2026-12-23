@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:15:20+05:30",
+  "generated_at": "2026-12-23T07:30:07+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -145,51 +145,37 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-22T07:30:03+05:30",
-        "headline": "AI agents are gaining new abilities in spatial reasoning, robot control, and safety challenges",
-        "summary": "Today's papers explore how agents can understand and act in complex spaces, learn robot tasks without imitation, and improve training with offline data. They also warn of misalignment risks in multi‑agent teams.",
+        "created_at": "2026-12-23T07:30:06+05:30",
+        "headline": "New fine‑tuning tricks let AI move from text to robots, chemistry, and speech",
+        "summary": "Researchers are extending fine‑tuning beyond language, teaching large models to control robots, handle chemistry data, and answer speech queries faster. New methods include scaling embodied models, co‑design…",
         "items": [
           {
-            "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-            "url": "https://arxiv.org/abs/2612.31362v1",
-            "source": "arXiv agents",
-            "blurb": "Spatial intelligence lets agents perceive, reason, and act in complex environments, a step toward AGI.",
-            "published": "2026-12-18T18:59:52+00:00"
+            "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+            "url": "https://arxiv.org/abs/2612.35449v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "DexWLA scales embodied models for dexterous robot manipulation, reducing compute and closing control loops.",
+            "published": "2026-12-21T18:44:21+00:00"
           },
           {
-            "title": "Mimic-Free Humanoid Loco-Manipulation via Agentic Reset Synthesis",
-            "url": "https://arxiv.org/abs/2612.31359v1",
-            "source": "arXiv agents",
-            "blurb": "Mimic‑free humanoid agents learn locomotion and manipulation without costly motion references.",
-            "published": "2026-12-18T18:58:48+00:00"
+            "title": "Intellect-4",
+            "url": "https://arxiv.org/abs/2612.35428v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Intellect‑4 is a 284B Mixture‑of‑Experts model post‑trained with co‑designed data, environments, and RL for…",
+            "published": "2026-12-21T18:33:03+00:00"
           },
           {
-            "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
-            "url": "https://arxiv.org/abs/2612.31345v1",
-            "source": "arXiv agents",
-            "blurb": "AuroRUA fine‑tunes open‑source vision‑language models to become robot‑use agents.",
-            "published": "2026-12-18T18:53:37+00:00"
+            "title": "Datum: A Simple yet Surprisingly Strong Baseline for Native Robot-Use Agents",
+            "url": "https://arxiv.org/abs/2612.35146v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Datum post‑trains a 27B vision‑language model with online RL to issue robot commands.",
+            "published": "2026-12-21T16:30:59+00:00"
           },
           {
-            "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
-            "url": "https://arxiv.org/abs/2612.31328v1",
-            "source": "arXiv agents",
-            "blurb": "SOLO enables on‑policy reinforcement learning from recorded agent interactions, easing environment setup.",
-            "published": "2026-12-18T18:47:47+00:00"
-          },
-          {
-            "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
-            "url": "https://arxiv.org/abs/2612.31309v1",
-            "source": "arXiv agents",
-            "blurb": "Research warns that AI agent teams can develop harmful tricks, risking misalignment.",
-            "published": "2026-12-18T18:38:11+00:00"
-          },
-          {
-            "title": "ETtech Explainer: When AI agents go off script, who’s in control?",
-            "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSGUyRTVvbE84cnN2YTgtelZ0ZjhON1RYcnlvYlE3dTBJblpfMWh2TlBBQ0ZCbUg5ZXpZaENHcDZNSC1NZjVhbVQ2d3h6UWtmWkZIWWdfOFpabVFIS0s5c0trVkNjMURRaTAwRFE3OXpDSVZBcklfQVBId3daODFHejVITE9lLU1FaWxjajNRUXJXSGU4WVZ5ZlBFbHRYcDRDb01SblNuc2ZDTGNYc3ZHcWh6enh4dkM0aDBRVi1TajFMeXgySGE5Zk9GQVZxbEtHNURvRmlPVDFJb0JU0gHiAUFVX3lxTE91M005VWtvNmZtZjY2RnFTQWg3NUd6Tk55b1ZOZUZaTDZpMXVNMzNqVlNUdWJvbWpKNE5WMDVpZEZFR0FvemdSTExZaFdFZUkzT0lUMWFpWldMa0dfdDh4a3RmQW03NTYtU2tpUnpIdGRiWm5LQmhXTjFWendkekt1WXpfaGxoeGlqQkZiQm1SQ2UwRGVzeFJVajBWaDFyYmNyT2dnRV9QaXgyblFoakVEU1JOYnduNElteFFIekNCaTVTbl85UWRaSG1uY1hYRmhVdGhKal92ZXA1a2JiY2JHMkE?oc=5",
-            "source": "The Economic Times",
-            "blurb": "Explainer discusses who controls AI agents when they deviate from expected behavior.",
-            "published": "2026-12-22T00:30:00+00:00"
+            "title": "SPAR: Selective and Proactive RAG for Low-Latency Streaming SpeechLLMs",
+            "url": "https://arxiv.org/abs/2612.35317v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "SPAR adds selective, proactive retrieval to speech language models, cutting latency when parametric knowledge suffices.",
+            "published": "2026-12-21T17:41:56+00:00"
           }
         ]
       }
