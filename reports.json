@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:00:16+05:30",
+  "generated_at": "2026-12-23T07:15:20+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -109,16 +109,30 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-22T07:15:18+05:30",
-        "headline": "LLM‑driven stock analysis tool surges with 824 new stars",
-        "summary": "The Python repo offers AI‑based market data, news, dashboards, and alerts for traders. Its recent 824‑star jump shows strong interest.",
+        "created_at": "2026-12-23T07:15:19+05:30",
+        "headline": "Top AI agent tools surge, each gaining hundreds of stars on GitHub",
+        "summary": "ECC, DeepSeek Harness, and Firecrawl lead the AI tooling trend, each adding over 350 new stars this week.",
         "items": [
           {
-            "title": "ZhuLinsen/daily_stock_analysis",
-            "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+            "title": "affaan-m/ECC",
+            "url": "https://github.com/affaan-m/ECC",
             "source": "GitHub Trending",
-            "blurb": "LLM‑powered stock analysis system for traders, combines market data, news, dashboards, and alerts",
-            "published": "2026-12-21T14:33:34+00:00"
+            "blurb": "ECC boosts AI agent performance (JS) for Claude/Codex/Cursor; trending with 558 new stars.",
+            "published": "2026-12-22T11:17:20+00:00"
+          },
+          {
+            "title": "deepseek-ai/deepseek-harness",
+            "url": "https://github.com/deepseek-ai/deepseek-harness",
+            "source": "GitHub Trending",
+            "blurb": "DeepSeek Harness makes feature a plugin (TS); useful for AI developers; trending with 453 new stars.",
+            "published": "2026-12-17T11:51:47+00:00"
+          },
+          {
+            "title": "firecrawl/firecrawl",
+            "url": "https://github.com/firecrawl/firecrawl",
+            "source": "GitHub Trending",
+            "blurb": "Firecrawl connects agents to web library (TS); aids AI info gathering; trending with 382 new stars.",
+            "published": "2026-12-22T20:56:33+00:00"
           }
         ]
       }
