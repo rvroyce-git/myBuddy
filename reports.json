@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:30:07+05:30",
+  "generated_at": "2026-12-23T07:45:08+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -188,51 +188,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-22T07:46:19+05:30",
-        "headline": "New AI papers boost 3D reconstruction, hardware design, and model safety",
-        "summary": "Researchers propose memory‑efficient streaming 3D reconstruction, autonomous PCB design agents, geometry‑aware attention for large scenes, and methods to monitor reasoning and preserve knowledge in language models.",
+        "created_at": "2026-12-23T07:45:06+05:30",
+        "headline": "Today's top items from Hugging Face Daily Papers, arXiv AI/CL/LG",
+        "summary": "AI summary unavailable today; here are the top items as published.",
         "items": [
           {
-            "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-            "url": "https://huggingface.co/papers/2612.31363",
+            "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+            "url": "https://huggingface.co/papers/2612.34628",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Delta3R uses bounded memory to reconstruct 3D scenes from video streams, reducing long‑term error.",
-            "published": "2026-12-17T19:00:00+00:00"
+            "blurb": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at…",
+            "published": "2026-12-20T19:00:00+00:00"
           },
           {
-            "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-            "url": "https://huggingface.co/papers/2612.31262",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "PrimePCB lets autonomous agents jointly place components and route traces to fully design printed circuit boards.",
-            "published": "2026-12-17T19:00:00+00:00"
+            "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
+            "url": "https://arxiv.org/abs/2612.36097v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to…",
+            "published": "2026-12-22T05:10:01+00:00"
           },
           {
-            "title": "WorldMirror 3: Scalable Feed-Forward 3D Reconstruction with Geometry-Aware Sparse Attention",
-            "url": "https://huggingface.co/papers/2612.30758",
+            "title": "Ichnia: From General to Medical Deep Research",
+            "url": "https://huggingface.co/papers/2612.34550",
             "source": "Hugging Face Daily Papers",
-            "blurb": "WorldMirror 3 applies geometry‑aware sparse attention for faster, accurate feed‑forward 3D reconstruction on large…",
-            "published": "2026-12-17T19:00:00+00:00"
+            "blurb": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into…",
+            "published": "2026-12-20T19:00:00+00:00"
           },
           {
-            "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-            "url": "https://huggingface.co/papers/2612.30946",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "CoTWatch trains activation oracles to spot risky chain‑of‑thought reasoning in language models.",
-            "published": "2026-12-17T19:00:00+00:00"
+            "title": "Learning the Logical Construction of Concepts: Autonomous, Completely Reducible and Intervenable Hierarchies",
+            "url": "https://arxiv.org/abs/2612.36155v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Concept bottleneck models (CBMs) make intermediate concept values explicit, but predicting which concepts hold does…",
+            "published": "2026-12-22T02:43:17+00:00"
           },
           {
-            "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
-            "url": "https://huggingface.co/papers/2612.30467",
+            "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+            "url": "https://huggingface.co/papers/2612.34577",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Weight averaging can merge shared abilities but may silently erase exclusive knowledge from fine‑tuned models.",
-            "published": "2026-12-17T19:00:00+00:00"
+            "blurb": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments.",
+            "published": "2026-12-20T19:00:00+00:00"
           },
           {
-            "title": "Cloning Atari Worlds: Learning Games in the Weights",
-            "url": "https://huggingface.co/papers/2612.13841",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Cloning Atari Worlds trains a neural model to replicate game dynamics, aiming to replace simulators.",
-            "published": "2026-12-17T19:00:00+00:00"
+            "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
+            "url": "https://arxiv.org/abs/2612.36154v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Large language model (LLM) agents rely on a harness that structures their context and mediates their interactions with…",
+            "published": "2026-12-22T02:42:08+00:00"
           }
         ]
       }
