@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:45:24+05:30",
+  "generated_at": "2026-12-24T08:00:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -294,51 +294,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-23T08:00:03+05:30",
-        "headline": "AI startups raise big funds as new AI tools launch for hosts, agents, workers",
-        "summary": "Petrichor and Traya announced sizable funding rounds, highlighting regional investor interest. Meanwhile, Prohostings, String, Kimi K3.2 Flash, and Muse Network introduced AI products aimed at hospitality…",
+        "created_at": "2026-12-24T08:00:03+05:30",
+        "headline": "Big funding for electric scooters and robotics while new AI and dev tools launch",
+        "summary": "Eicher Motors pumped $27 million into scooter startup Bounce and Capital‑A backed Epicure Robotics with $1 million. Meanwhile, several iOS tools—Osaurus, Devin, Snugward, and Bob—hit Product Hunt, targeting developers…",
         "items": [
           {
-            "title": "AI startup Petrichor raises €2.6 million in reportedly record-breaking Western Balkan pre-Seed round",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVWFJRlhEV3k4VXZWYUl1RXRhV2pqN3NMT0R4UHFmcDNIbXVXTjhjY1RJbkNNY2pKdXZpQWFCUnNscnp1SW9tNXFnX3pZNFJoblNWSFVWWXh3b0hWX3A1bGVIMHJnanR0TnlWRk12bVRfNmE5cjhOanFsMlN5cGdGQ2ttRXRiRE5ibEVvVlNNa19LLTlXZ1dOSjBBR2FFT3NMLWVyc3p0MFI2ZDNKa2oyMlh4NFVOWkU4bkNBMElScm5wX3hRcUJLRy10YU1OMnZjc1E?oc=5",
-            "source": "EU-Startups",
-            "blurb": "Petrichor raised €2.6 million pre‑seed, boosting AI development in the Western Balkans.",
-            "published": "2026-12-22T15:39:21+00:00"
+            "title": "Eicher Motors backs electric scooter startup Bounce in $27 million funding round - CNBC TV18",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMjBGWVlnWDZfZFFJVzlfcEx2c0xHSEZUdDlHVjk2MDFINHJRZjZkSVZjTHdSR25ocVMyX1c4TlI4RE9NN0Y5VDFvV21ncGFFRldnc1NpaW5xT1Utc29odnpBTnhzV3N1TmtMMHN3czZENGlWRTJqeGFGcDhPbEV4MHQ1cnVlLU5jVzVSSHhidW40aG9RZ0YzcXlIYWtqamFWUzlHWmNqZE1xVTBiY2Q5bjJzbEpVeEVLY2tr?oc=5",
+            "source": "LinkedIn",
+            "blurb": "Bounce secures $27 million from Eicher Motors, scaling electric scooter production.",
+            "published": "2026-12-23T13:45:19+00:00"
           },
           {
-            "title": "Traya Raises ₹500 Crore in Series C Funding from Verlinvest at ₹3,200 Crore Valuation",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOY0xnQWJ0LU52c25TWm9Ia3ZWaXJ6d0s1eTZsREt5LW9QYy16OG9iSWw2cDhYUjBGS3RkbWZpQlJoLXYzNWxHVDBjaDdXalBKRE94aTVlM3UycW5ZbUNvOUc4S1pYX0NYbXc0a3VPX1FJZkkyU3BUUHRabnZCVzhvMXk4TURkaUlsamVxQUktY1AzQmFUSUNlb1JFMGtTelh3TzUtdE81Y01VUF9TLWo4bVplV3A0WHhMTjFRLVdTSWdaT0p0SG1hZUM1NGV1WXo3R1IyOFhQVVk?oc=5",
+            "title": "Capital-A Invests $1 Million in Pre-Series Round of Epicure Robotics",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOdjBSd1hfRmIwUDJlVzFGWnhLNVJrQjV4djJqc3ljMXNoMkhiRjVJY3lNR21uY1pPOHFSc1gyMHdRZnIxMzgwSUN3QWtaWnI3dk1iWmtLVmhqZFBscVB3aFRUbVlMcE1Hc09OdmktSEVJb2hWM1VKZk9pVGNNdU13SmpibG1ySmxFMkxuRUFhQWtXNEYzeXVrazcxN3dfdWdzb19GZWE0OFZMbU1tQzdfenJMSmc?oc=5",
             "source": "Indian Startup Times",
-            "blurb": "Traya secured ₹500 crore Series C, valuing it at ₹3,200 crore.",
-            "published": "2026-12-22T14:35:30+00:00"
+            "blurb": "Epicure Robotics receives $1 million pre‑series investment from Capital‑A to advance automation.",
+            "published": "2026-12-23T13:52:25+00:00"
           },
           {
-            "title": "Prohostings",
-            "url": "https://www.producthunt.com/products/prohostings",
+            "title": "Osaurus for iPhone and iPad",
+            "url": "https://www.producthunt.com/products/osaurus",
             "source": "Product Hunt",
-            "blurb": "Prohostings offers an AI co‑host on WhatsApp for Airbnb and short‑term rentals.",
-            "published": "2026-12-22T07:25:54+00:00"
+            "blurb": "Osaurus lets iPhone/iPad users run local AI agents and receive callbacks.",
+            "published": "2026-12-23T03:26:03+00:00"
           },
           {
-            "title": "String",
-            "url": "https://www.producthunt.com/products/string-3",
+            "title": "Devin for iPhone and iPad",
+            "url": "https://www.producthunt.com/products/devin-by-cognition",
             "source": "Product Hunt",
-            "blurb": "String launches a marketplace where AI agents can trade services with each other.",
-            "published": "2026-12-22T04:08:05+00:00"
+            "blurb": "Devin enables coding agents to start, steer, and merge work from mobile devices.",
+            "published": "2026-12-22T21:58:12+00:00"
           },
           {
-            "title": "Kimi K3.2 Flash",
-            "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+            "title": "Snugward",
+            "url": "https://www.producthunt.com/products/snugward",
             "source": "Product Hunt",
-            "blurb": "Kimi K3.2 Flash introduces a fast AI model for everyday work tasks.",
-            "published": "2026-12-22T02:49:14+00:00"
+            "blurb": "Snugward scans Macs for leaked API keys and helps clean them.",
+            "published": "2026-12-23T02:41:06+00:00"
           },
           {
-            "title": "Muse Network by Meta",
-            "url": "https://www.producthunt.com/products/muse-by-meta",
+            "title": "Bob",
+            "url": "https://www.producthunt.com/products/bob-6",
             "source": "Product Hunt",
-            "blurb": "Muse Network lets AI agents coordinate plans with friends’ agents, enabling collaborative scheduling.",
-            "published": "2026-12-21T21:04:54+00:00"
+            "blurb": "Bob offers an open‑source 3D engine for AI agents to navigate.",
+            "published": "2026-12-22T21:58:17+00:00"
           }
         ]
       }
