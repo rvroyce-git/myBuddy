@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:00:13+05:30",
+  "generated_at": "2026-12-24T07:15:20+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -123,30 +123,51 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-23T07:15:19+05:30",
-        "headline": "Top AI agent tools surge, each gaining hundreds of stars on GitHub",
-        "summary": "ECC, DeepSeek Harness, and Firecrawl lead the AI tooling trend, each adding over 350 new stars this week.",
+        "created_at": "2026-12-24T07:15:19+05:30",
+        "headline": "AI bot fleet manager Orca tops GitHub trending with thousands of new stars",
+        "summary": "Orca leads the list, followed by tools that turn code into graphs, enhance coding agents, edit AI videos, provide free local models, and enable self‑hosted AI agents.",
         "items": [
           {
-            "title": "affaan-m/ECC",
-            "url": "https://github.com/affaan-m/ECC",
+            "title": "stablyai/orca",
+            "url": "https://github.com/stablyai/orca",
             "source": "GitHub Trending",
-            "blurb": "ECC boosts AI agent performance (JS) for Claude/Codex/Cursor; trending with 558 new stars.",
-            "published": "2026-12-22T11:17:20+00:00"
+            "blurb": "Orca runs a fleet of AI bots (Claude, Grok, etc.) for developers, gaining 2,883 stars.",
+            "published": "2026-12-24T01:44:54+00:00"
           },
           {
-            "title": "deepseek-ai/deepseek-harness",
-            "url": "https://github.com/deepseek-ai/deepseek-harness",
+            "title": "Graphify-Labs/graphify",
+            "url": "https://github.com/Graphify-Labs/graphify",
             "source": "GitHub Trending",
-            "blurb": "DeepSeek Harness makes feature a plugin (TS); useful for AI developers; trending with 453 new stars.",
-            "published": "2026-12-17T11:51:47+00:00"
+            "blurb": "Graphify turns codebases and docs into queryable knowledge graphs, useful for engineers, gaining 347 stars.",
+            "published": "2026-12-23T23:33:17+00:00"
           },
           {
-            "title": "firecrawl/firecrawl",
-            "url": "https://github.com/firecrawl/firecrawl",
+            "title": "Leonxlnx/taste-skill",
+            "url": "https://github.com/Leonxlnx/taste-skill",
             "source": "GitHub Trending",
-            "blurb": "Firecrawl connects agents to web library (TS); aids AI info gathering; trending with 382 new stars.",
-            "published": "2026-12-22T20:56:33+00:00"
+            "blurb": "Taste-skill adds art direction and browsing checks to coding agents, appealing to developers, gaining 455 stars.",
+            "published": "2026-12-24T01:31:31+00:00"
+          },
+          {
+            "title": "heygen-com/hyperframes",
+            "url": "https://github.com/heygen-com/hyperframes",
+            "source": "GitHub Trending",
+            "blurb": "Hyperframes is an open-source AI video editor for creators, gaining 682 stars.",
+            "published": "2026-12-24T01:42:50+00:00"
+          },
+          {
+            "title": "Ebony-Vinyl/dsh-our-free-model",
+            "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+            "source": "GitHub Trending",
+            "blurb": "dsh-our-free-model offers free local AI models and routing, useful for hobbyists, gaining 335 stars.",
+            "published": "2026-12-23T15:43:11+00:00"
+          },
+          {
+            "title": "Mintplex-Labs/anything-llm",
+            "url": "https://github.com/Mintplex-Labs/anything-llm",
+            "source": "GitHub Trending",
+            "blurb": "Anything-LLM provides a local AI agent platform, letting users own models, gaining 544 stars.",
+            "published": "2026-12-24T00:01:47+00:00"
           }
         ]
       }
