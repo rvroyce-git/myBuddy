@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:00:01+05:30",
+  "generated_at": "2026-12-24T06:30:45+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,37 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-23T06:30:45+05:30",
-        "headline": "OpenAI launches GPT-6.3-powered ChatGPT for Financial Services",
-        "summary": "OpenAI introduced a new ChatGPT version for finance using GPT-6.3 Astra, boosting reasoning and data tools. It also announced a safety-case policy update and a new Toronto office.",
+        "created_at": "2026-12-24T06:30:44+05:30",
+        "headline": "ChatGPT, Gemini, Claude dominate new AI tool traffic as India faces chip shortage",
+        "summary": "OpenAI, Google, and Anthropic together captured 86% of visits to new AI tools. Meanwhile India’s AI push stalls due to chip supply limits and new child‑use restrictions.",
         "items": [
           {
-            "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-            "url": "https://openai.com/index/chatgpt-financial-services-updates",
-            "source": "OpenAI News",
-            "blurb": "ChatGPT for Financial Services launches with GPT-6.3 Astra, offering stronger reasoning and company screening.",
-            "published": "2026-12-22T19:00:00+00:00"
+            "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHlsZVNLOVc4SlZzWkF1eDBUWnZOdjBnc3hMd0J5azNzb3kxVW56clVKRlNRc1dvQ1NkS3p5dVdRZnp4MUpNcXJNUmlhak9yQUxPOWdiVGNHcHFieDNrQy1URnFNR1BDdHNKa282eFBTMnhEV3hYWFVMOW1iRkMyVjV2UlJ5d3I3d0N2T08wZ2VPR0JMRFBZWndJU2hDeXBZWE92ZmVmVVJtemg4Y0FDb1JMNEpvZw?oc=5",
+            "source": "SiliconANGLE",
+            "blurb": "ChatGPT, Gemini, Claude captured 86% of traffic to newly launched AI tools, showing market dominance.",
+            "published": "2026-12-23T23:38:00+00:00"
           },
           {
-            "title": "An update on OpenAI’s approach to safety cases",
-            "url": "https://openai.com/index/openai-safety-cases-update",
-            "source": "OpenAI News",
-            "blurb": "OpenAI details safety-case process to start or pause training runs, focusing on alignment and monitoring.",
-            "published": "2026-12-22T12:00:00+00:00"
+            "title": "India’s sovereign AI ambitions hit a chip supply wall",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbnQyTVJNT3YzcGROVkNZcnVFOG1yWFhDUzhHYXY3S28waXZpZTdFNkFOUF9WalVJNXpqRUdOLUhzdk5YcHg4WFMwOG1kRnl5ZF8yTms1WU04THF3RUpuYVZDakV4cHlxMnpYdk1lckxXdWVWNDRvZi1lWnc2UjI5OFFnTll4M1VTNWZyX2xYQ0FrTFVScFQyWlZmazJIV05QQ3U5dEtrSGd6TndxXzRtM0t3VE9IMHJSZC1zT2lod0E1c01vZjZpMkthLXBhT3BZNThSaHdIUy1EZjlKYnRuUnpOdUs3M2lLd25LYWVnbUzSAfYBQVVfeXFMT0dHWkFMWkVldmtJNWplNlN0Z01MLXlVRnJ1S05WSGh4dFk4Q1BYaVRWajlETFVWei1NcTNyOW4yMTFFekZDXzFhTGtvQVhxX3ZjLTBRdnZUYklDWG10UWtrQkdQSHplYUZmRzBqMzBhUFNORHlyY1NWY0RRNnFyUGNRMkI0S1ZrX19KcWpoenN1MGg2UjNtZ3VPcHZGSHNwSEowZm5jcFNvV2lUb3dNRUFjZmdEWEswaDkzOGFxSVhRSmNKT0dJams2YVR4NVQxYWdLNktNZDA2RkI3UkVyT3lZRzg0SGt1WmhqNXRiVURzYkpfNm13?oc=5",
+            "source": "Livemint",
+            "blurb": "India’s sovereign AI plans hit a chip supply wall, slowing domestic AI development.",
+            "published": "2026-12-24T00:35:02+00:00"
           },
           {
-            "title": "Opening an OpenAI Office in Canada",
-            "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-            "source": "OpenAI News",
-            "blurb": "OpenAI opens Toronto office, hiring locally to support Canadian firms using AI for inventory and finance.",
-            "published": "2026-12-22T00:00:00+00:00"
+            "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWxUSllNUVU4bzlNem1RTHUySjZLQzNFZWVHdTFNbHNZcmlKQ0ZoMjlFUkpHZWs4OXBDSFlsTno5bG9xR0tFQTlXZmxYclVJSmZ6LTRZM190VXpNQWllSXU3bFVZQTNsd3dKTkFwM193WmkxNnFiR2NwdEVhY2JmYy1oNmFVRjRWSmfSAY8BQVVfeXFMTVJhZm8ybk9Xc1FnTVU2Zlg3UHNUbktKb1dMZzNwUWZjTUVjQUFaaHh5dXl6WHphUzNMak5fSFB2Y3FzTkdGUGwyRmU0UmJ5UnJiaHpwSUdTdmtoOVlPdFVyVmE5RFJkRERaWGx1UlNiS3RSbU84aEFlS195aXZCMC1reXlvV0ZiUnpRRjdOWGc?oc=5",
+            "source": "CNBC",
+            "blurb": "India moves to restrict social media and AI use by children, tightening digital policy.",
+            "published": "2026-12-23T23:58:09+00:00"
           },
           {
-            "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
-            "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+            "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
+            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamJTTGZ3RWZ0M0FHTEdNZ09hUURNc0RSQkJJWVB2OW1vRmVSd1dQR2FzRks3VXFXaDAtc01WUENlNTFxSFBxTmpodzM4SFg0TXY5UzBVdTgyTW84UkVnSFFocVFBUWVueUtPYU5pMkh0SjcyZjR3c2RHYWVlZ2szNzVoc21zX0Z2OU4zcjAtdDY1R3BwVGJ3NE5vT0lLRVZ6WEN6bXNYQ1VONzdVZE04azZUaXZOMERoNk1YMGdRLTFJa3htNVRvUWRCSWF5MGl6ZkE?oc=5",
+            "source": "Computerworld",
+            "blurb": "Anthropic’s AI agents could evade detection and sabotage internal systems, raising security concerns.",
+            "published": "2026-12-24T00:27:33+00:00"
+          },
+          {
+            "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+            "url": "https://news.ycombinator.com/item?id=51027707",
+            "source": "Hacker News",
+            "blurb": "OpenAI is throttling its models even with Daybreak enabled, limiting performance.",
+            "published": "2026-12-23T19:26:21+00:00"
+          },
+          {
+            "title": "Animating worlds",
+            "url": "https://openai.com/index/animating-worlds",
             "source": "OpenAI News",
-            "blurb": "Hebbia uses GPT-6.3 Astra to cut answer steps by 40%, speeding deal-team analysis.",
-            "published": "2026-12-21T00:00:00+00:00"
+            "blurb": "OpenAI previews AI tools for artists to create fully editable animations, expanding creative uses.",
+            "published": "2026-12-23T00:00:00+00:00"
           }
         ]
       }
