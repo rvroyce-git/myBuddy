@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:30:04+05:30",
+  "generated_at": "2026-12-24T07:45:24+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -237,51 +237,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-23T07:45:06+05:30",
-        "headline": "Today's top items from Hugging Face Daily Papers, arXiv AI/CL/LG",
-        "summary": "AI summary unavailable today; here are the top items as published.",
+        "created_at": "2026-12-24T07:45:23+05:30",
+        "headline": "New AI papers push privacy, efficiency, and trust in everyday and scientific tasks",
+        "summary": "Researchers present a privacy‑first desktop assistant, a memory‑flexible MoE model, looping for better LLM self‑assessment, a benchmark for AI‑driven scientific discovery, vision‑only video restoration, and whole‑body…",
         "items": [
           {
-            "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-            "url": "https://huggingface.co/papers/2612.34628",
+            "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
+            "url": "https://huggingface.co/papers/2612.36899",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at…",
-            "published": "2026-12-20T19:00:00+00:00"
+            "blurb": "Privacy‑first desktop AI assistant runs on‑device, reducing cloud costs and protecting user data.",
+            "published": "2026-12-21T19:00:00+00:00"
           },
           {
-            "title": "CoRePo: Co-optimized Refinement Poisoning Attacks on Sequential Recommenders",
-            "url": "https://arxiv.org/abs/2612.36097v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Poisoning attacks threaten sequential recommender systems by injecting malicious user profiles into training data to…",
-            "published": "2026-12-22T05:10:01+00:00"
-          },
-          {
-            "title": "Ichnia: From General to Medical Deep Research",
-            "url": "https://huggingface.co/papers/2612.34550",
+            "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+            "url": "https://huggingface.co/papers/2612.37744",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into…",
-            "published": "2026-12-20T19:00:00+00:00"
+            "blurb": "Nested‑MoE learns a family of models fitting different memory limits from a single pretrained checkpoint.",
+            "published": "2026-12-21T19:00:00+00:00"
           },
           {
-            "title": "Learning the Logical Construction of Concepts: Autonomous, Completely Reducible and Intervenable Hierarchies",
-            "url": "https://arxiv.org/abs/2612.36155v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Concept bottleneck models (CBMs) make intermediate concept values explicit, but predicting which concepts hold does…",
-            "published": "2026-12-22T02:43:17+00:00"
-          },
-          {
-            "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-            "url": "https://huggingface.co/papers/2612.34577",
+            "title": "Looping Can Improve LLM Self-Assessment",
+            "url": "https://huggingface.co/papers/2612.36998",
             "source": "Hugging Face Daily Papers",
-            "blurb": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments.",
-            "published": "2026-12-20T19:00:00+00:00"
+            "blurb": "Looped reasoning improves large language model self‑assessment, making confidence estimates less over‑optimistic.",
+            "published": "2026-12-21T19:00:00+00:00"
           },
           {
-            "title": "LEAH: Jointly Training LLM Agents to Act and Revise Their Harness",
-            "url": "https://arxiv.org/abs/2612.36154v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Large language model (LLM) agents rely on a harness that structures their context and mediates their interactions with…",
-            "published": "2026-12-22T02:42:08+00:00"
+            "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+            "url": "https://huggingface.co/papers/2612.37602",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "AlienLab benchmark tests AI agents’ ability to discover new scientific laws via virtual experiments.",
+            "published": "2026-12-21T19:00:00+00:00"
+          },
+          {
+            "title": "VOVR: Effective Vision-Only Video Restoration",
+            "url": "https://huggingface.co/papers/2612.37737",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "VOVR restores video using only visual data, improving temporal consistency over text‑guided methods.",
+            "published": "2026-12-21T19:00:00+00:00"
+          },
+          {
+            "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
+            "url": "https://huggingface.co/papers/2612.37522",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Study explores when and how whole‑body movement aids mobile robot manipulation tasks.",
+            "published": "2026-12-21T19:00:00+00:00"
           }
         ]
       }
