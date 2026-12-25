@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:30:43+05:30",
+  "generated_at": "2026-12-25T07:00:23+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,51 +66,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-24T07:00:12+05:30",
-        "headline": "Multiple critical exploits and malware campaigns demand immediate patches and heightened vigilance",
-        "summary": "CISA listed actively exploited CVEs, while MongoDB, Grafana, and WhatsApp‑related malware pose urgent risks. Also, compromised sites are stealing payment data and spreading Windows malware.",
+        "created_at": "2026-12-25T07:00:12+05:30",
+        "headline": "Critical zero‑day flaws in major software are being actively exploited—patch now",
+        "summary": "Active exploits target print‑server software, Windows SMB, Trellix security appliances, and MongoDB, while large data breaches raise phishing risk. Apply patches and monitor accounts.",
         "items": [
           {
-            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-            "source": "CISA Advisories",
-            "blurb": "CISA flags CVE-2026-125615 and CVE-2026-144980 as actively exploited; apply patches ASAP",
-            "published": "2026-12-23T12:00:00+00:00"
-          },
-          {
-            "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-            "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+            "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+            "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
             "source": "The Hacker News",
-            "blurb": "MongoDB Ops Manager CVE-2026-155101 lets unauthenticated password reset; update immediately",
-            "published": "2026-12-23T16:09:00+00:00"
+            "blurb": "Trellix HX appliances face three critical flaws, including CVE‑2026‑107101; attackers actively exploiting—apply vendor…",
+            "published": "2026-12-24T09:24:16+00:00"
           },
           {
-            "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-            "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-            "source": "The Hacker News",
-            "blurb": "Grafana critical SQL flaw could let any viewer run code; install latest update",
-            "published": "2026-12-23T15:43:25+00:00"
-          },
-          {
-            "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-            "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-            "source": "The Hacker News",
-            "blurb": "WA Sync malware steals WhatsApp Web sessions and passwords; beware phishing links and secure accounts",
-            "published": "2026-12-23T16:50:51+00:00"
-          },
-          {
-            "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-            "url": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+            "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+            "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
             "source": "BleepingComputer",
-            "blurb": "DigiCert checkout compromised via malicious script; monitor cards for fraud",
-            "published": "2026-12-23T17:40:49+00:00"
+            "blurb": "Windows SMB protocol has unpatched flaw allowing file read/write without credentials; enable Microsoft mitigations now.",
+            "published": "2026-12-24T10:50:25+00:00"
           },
           {
-            "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-            "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+            "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+            "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
             "source": "The Hacker News",
-            "blurb": "AI‑driven hijack spreads Windows malware on five download sites; verify sources before installing",
-            "published": "2026-12-23T15:29:06+00:00"
+            "blurb": "PaperCut NG/MF internet‑facing print servers contain multiple zero‑day bugs; threat actors exploiting—update/patch…",
+            "published": "2026-12-24T16:02:30+00:00"
+          },
+          {
+            "title": "MongoDB warns of critical flaw enabling admin password resets",
+            "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+            "source": "BleepingComputer",
+            "blurb": "MongoDB Ops Manager flaw lets attackers reset admin password; critical—install patch and rotate credentials.",
+            "published": "2026-12-24T09:49:51+00:00"
+          },
+          {
+            "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+            "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+            "source": "The Hacker News",
+            "blurb": "Card‑skimming code found on 300+ payment pages, including tax sites; monitor statements for fraud.",
+            "published": "2026-12-24T14:09:37+00:00"
+          },
+          {
+            "title": "Singapore healthcare data breach impacts 1.1 million people",
+            "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+            "source": "BleepingComputer",
+            "blurb": "Singapore NHG Health breach exposed 1.1 million records; watch for phishing attempts using leaked data.",
+            "published": "2026-12-24T20:35:45+00:00"
           }
         ]
       }
