@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:15:19+05:30",
+  "generated_at": "2026-12-25T07:30:08+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -145,51 +145,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-24T07:30:03+05:30",
-        "headline": "New models aim to clean up audio and improve video understanding",
-        "summary": "Researchers introduce universal audio restoration that repairs speech, singing, and music, and explore denoising with anonymized data. Advances also target egocentric video modeling and long video generation.",
+        "created_at": "2026-12-25T07:30:07+05:30",
+        "headline": "New benchmarks aim to better evaluate AI agents across diverse tasks",
+        "summary": "Evaluation is expanding with fresh benchmarks that test agents, coding tools, research reconstruction, and ethical reasoning. These resources provide clearer performance signals for varied AI systems.",
         "items": [
           {
-            "title": "AnyEnhance2: Controlling Generative Freedom for Faithful and Universal Audio Restoration",
-            "url": "https://arxiv.org/abs/2612.37562v1",
-            "source": "arXiv audio & video",
-            "blurb": "AnyEnhance2 uses generative models to restore diverse audio degradations, preserving content fidelity.",
-            "published": "2026-12-22T17:39:21+00:00"
+            "title": "Ethereum Foundation Releases 'EthBench' AI Performance Benchmark, Scoring 17 Models",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkSXNvRTV2WHU3ZklDT1djMnBjcGxBN2FVZG9pMzVXbVVneEVnUGF4OVlFOWVzSlRiZ21tQ0RQNnpSRGtwN21RNy03b2VSS1V3cjluTFNlQkVhYUVaRWVKSEk2MHc5bUNweHJnWVZ3YVU3R3I5QkE?oc=5",
+            "source": "BigGo Finance",
+            "blurb": "EthBench benchmark evaluates 17 AI models on Ethereum-related tasks",
+            "published": "2026-12-24T08:05:00+00:00"
           },
           {
-            "title": "Leveraging Anonymized Domain Specific Data To Improve Denoising in Spontaneous Speech",
-            "url": "https://arxiv.org/abs/2612.37452v1",
-            "source": "arXiv audio & video",
-            "blurb": "Anonymized domain data improves speech denoising, boosting clarity for real‑world online calls.",
-            "published": "2026-12-22T16:45:49+00:00"
+            "title": "The Harness: One Agent Harness for Anything that Acts",
+            "url": "https://arxiv.org/abs/2612.39739v1",
+            "source": "arXiv evaluation",
+            "blurb": "One Agent Harness unifies pixel-based agents under a single model for actions",
+            "published": "2026-12-23T18:52:51+00:00"
           },
           {
-            "title": "LAST: Towards Unifying Voice Conversion and Speaker Anonymization Across Languages",
-            "url": "https://arxiv.org/abs/2612.37696v1",
-            "source": "arXiv audio & video",
-            "blurb": "LAST unifies voice conversion and speaker anonymization, handling identity changes across languages.",
-            "published": "2026-12-22T18:44:05+00:00"
+            "title": "Einsia AI Open-Sources ProgramBench Pro to Evaluate Coding Agents' Ability to Build Real-World Software from Scratch",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN252SVVuRTFSYVJicG1XV0JhcmFJajVsd01UU0Z1VlJVbVAzbmE4Q0dNS05qMkk5V1gtdXJqV2xiaF9kbTA3RUh1NW4wMEE4RjRsMkNzMWZqV212U1I1WXhSbHhhTm40RXhIdWl6R2kxOUxMRzRyMW41V0VkRksyZXlyWXNqR1NaMmhKazktNVNLdzJaYndjcFQtTU5fNnpjUUVTbExPeXFBekdnbWhwQV80c00wcVpNQ09VWWlreG5uQ2NwN2ZybEdNbmV3bEpuRkZlbmM4WVpVUXdXd05qUEg1bmk1aFk?oc=5",
+            "source": "Kosmo Online",
+            "blurb": "ProgramBench Pro benchmarks coding agents on building real software from scratch",
+            "published": "2026-12-23T13:21:17+00:00"
           },
           {
-            "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
-            "url": "https://arxiv.org/abs/2612.37754v1",
-            "source": "arXiv audio & video",
-            "blurb": "EgoUniVerse models egocentric video, linking wearer motion, camera path, and visuals.",
-            "published": "2026-12-22T18:59:59+00:00"
+            "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+            "url": "https://arxiv.org/abs/2612.39702v1",
+            "source": "arXiv evaluation",
+            "blurb": "ResearchTree tests language models' ability to reconstruct research papers step by step",
+            "published": "2026-12-23T18:35:56+00:00"
           },
           {
-            "title": "POT-RAG: Patch-Level Optimal Transport for Retrieval-Augmented Long Video Generation",
-            "url": "https://arxiv.org/abs/2612.37429v1",
-            "source": "arXiv audio & video",
-            "blurb": "POT‑RAG adds patch‑level retrieval to generate long videos with temporal consistency.",
-            "published": "2026-12-22T16:32:55+00:00"
+            "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+            "url": "https://arxiv.org/abs/2612.39637v1",
+            "source": "arXiv evaluation",
+            "blurb": "SPAR uses peer agreement to gauge vision-language model confidence and risk",
+            "published": "2026-12-23T18:03:57+00:00"
           },
           {
-            "title": "OpenAI, Anthropic, and Meta accelerate in the race for Voice AI market share.",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOeE1zVFRwSVVqUEktVTNLMUp3RzVUanNHTFN4LVNhS0VQelpkTncyUnh2ZzBJS2dOQUNYekN0b2lEOFRnUFdjd3plV1oxQ1BDSnZybU8zWHNYdWhHZ1pxalpyYkt5SVB6ckotRFpmMWttdG9HX3pFX2lOSHpUYU5QVWQxT3UxTEYwbUxpeHRfcEoxbUtzbVZvSko1anowVEk?oc=5",
-            "source": "Vietnam.vn",
-            "blurb": "OpenAI, Anthropic, and Meta push voice AI, competing for market leadership.",
-            "published": "2026-12-24T00:16:02+00:00"
+            "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+            "url": "https://arxiv.org/abs/2612.39601v1",
+            "source": "arXiv evaluation",
+            "blurb": "SIEVE selects moral evidence schemas to improve LLM moral judgment consistency",
+            "published": "2026-12-23T17:45:10+00:00"
           }
         ]
       }
