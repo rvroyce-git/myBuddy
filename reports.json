@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:30:08+05:30",
+  "generated_at": "2026-12-25T07:45:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -202,51 +202,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-24T07:45:23+05:30",
-        "headline": "New AI papers push privacy, efficiency, and trust in everyday and scientific tasks",
-        "summary": "Researchers present a privacy‑first desktop assistant, a memory‑flexible MoE model, looping for better LLM self‑assessment, a benchmark for AI‑driven scientific discovery, vision‑only video restoration, and whole‑body…",
+        "created_at": "2026-12-25T07:45:03+05:30",
+        "headline": "AI agents are being tested on building websites, robot control, safety, and real‑world work",
+        "summary": "New benchmarks evaluate how LLM‑based agents rebuild sites, operate robots without training, and handle visual work, while research also probes safety limits and optimization tricks.",
         "items": [
           {
-            "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-            "url": "https://huggingface.co/papers/2612.36899",
+            "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+            "url": "https://huggingface.co/papers/2612.39766",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Privacy‑first desktop AI assistant runs on‑device, reducing cloud costs and protecting user data.",
-            "published": "2026-12-21T19:00:00+00:00"
+            "blurb": "WebsiteBench tests if AI agents can copy full websites by browsing for 16 hours.",
+            "published": "2026-12-22T19:00:00+00:00"
           },
           {
-            "title": "Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
-            "url": "https://huggingface.co/papers/2612.37744",
+            "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+            "url": "https://huggingface.co/papers/2612.38306",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Nested‑MoE learns a family of models fitting different memory limits from a single pretrained checkpoint.",
-            "published": "2026-12-21T19:00:00+00:00"
+            "blurb": "WorldRUA lets a language model control a robot zero‑shot, using only a built‑in world model.",
+            "published": "2026-12-22T19:00:00+00:00"
           },
           {
-            "title": "Looping Can Improve LLM Self-Assessment",
-            "url": "https://huggingface.co/papers/2612.36998",
+            "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+            "url": "https://huggingface.co/papers/2612.39625",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Looped reasoning improves large language model self‑assessment, making confidence estimates less over‑optimistic.",
-            "published": "2026-12-21T19:00:00+00:00"
+            "blurb": "Agent‑Venus explores keeping small LLM agents both capable and safe, noting a safety‑tax issue.",
+            "published": "2026-12-22T19:00:00+00:00"
           },
           {
-            "title": "AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
-            "url": "https://huggingface.co/papers/2612.37602",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "AlienLab benchmark tests AI agents’ ability to discover new scientific laws via virtual experiments.",
-            "published": "2026-12-21T19:00:00+00:00"
+            "title": "Improving Attacks on Agents with Adversarial Decision Support",
+            "url": "https://arxiv.org/abs/2612.40277v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Adversarial Decision Support shows how red‑team attacks can trick LLM agents into unsafe actions.",
+            "published": "2026-12-24T04:10:04+00:00"
           },
           {
-            "title": "VOVR: Effective Vision-Only Video Restoration",
-            "url": "https://huggingface.co/papers/2612.37737",
+            "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+            "url": "https://huggingface.co/papers/2612.39200",
             "source": "Hugging Face Daily Papers",
-            "blurb": "VOVR restores video using only visual data, improving temporal consistency over text‑guided methods.",
-            "published": "2026-12-21T19:00:00+00:00"
+            "blurb": "See2Work benchmarks agents handling multi‑step visual tasks, requiring material juggling and decision continuity.",
+            "published": "2026-12-22T19:00:00+00:00"
           },
           {
-            "title": "Whole-Body Coordination in Mobile Manipulation: When, How, and to What End?",
-            "url": "https://huggingface.co/papers/2612.37522",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Study explores when and how whole‑body movement aids mobile robot manipulation tasks.",
-            "published": "2026-12-21T19:00:00+00:00"
+            "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
+            "url": "https://arxiv.org/abs/2612.40275v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Limits of Quadratic Intuition reveals some expected large‑step LLM optimization tricks don’t work.",
+            "published": "2026-12-24T04:09:08+00:00"
           }
         ]
       }
