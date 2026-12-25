@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:45:07+05:30",
+  "generated_at": "2026-12-25T06:30:43+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-24T06:30:44+05:30",
-        "headline": "ChatGPT, Gemini, Claude dominate new AI tool traffic as India faces chip shortage",
-        "summary": "OpenAI, Google, and Anthropic together captured 86% of visits to new AI tools. Meanwhile India’s AI push stalls due to chip supply limits and new child‑use restrictions.",
+        "created_at": "2026-12-25T06:30:41+05:30",
+        "headline": "Governments and industry push new AI rules, models, and security measures",
+        "summary": "US, India, and Nvidia announce policy shifts and product focus while OpenAI tightens tool use.",
         "items": [
           {
-            "title": "ChatGPT, Gemini and Claude took 86% of new AI tool web visits, OneLittleWeb finds",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHlsZVNLOVc4SlZzWkF1eDBUWnZOdjBnc3hMd0J5azNzb3kxVW56clVKRlNRc1dvQ1NkS3p5dVdRZnp4MUpNcXJNUmlhak9yQUxPOWdiVGNHcHFieDNrQy1URnFNR1BDdHNKa282eFBTMnhEV3hYWFVMOW1iRkMyVjV2UlJ5d3I3d0N2T08wZ2VPR0JMRFBZWndJU2hDeXBZWE92ZmVmVVJtemg4Y0FDb1JMNEpvZw?oc=5",
-            "source": "SiliconANGLE",
-            "blurb": "ChatGPT, Gemini, Claude captured 86% of traffic to newly launched AI tools, showing market dominance.",
-            "published": "2026-12-23T23:38:00+00:00"
+            "title": "Trump says he will sign the bill tightening advanced AI chips exports",
+            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWJmM3ZmT1h4VGNEMVJtZWFnZ2lZLTJlWTZLS3h0bzY0b0ExU0M5N0VRaDZfb1hhSE9vVU1URkd3SUZjMnpqSGZCcVpPNi01My00WHlURmdpRFg4b2toaUpBWjZ0Rm1sODd2MUxhdDBFMlRWMnIzdFA4aVE1R2lTVFNJUEh2NFkwbDgtTXRtbTc3dnhzSW5kdjZqNXQ3am9adjlLc3pEU3lZaWdTWDdNREZXTmVKZV9IbHdLUlpR?oc=5",
+            "source": "ANI News",
+            "blurb": "Trump will sign bill tightening exports of advanced AI chips, limiting foreign access.",
+            "published": "2026-12-24T20:48:00+00:00"
           },
           {
-            "title": "India’s sovereign AI ambitions hit a chip supply wall",
-            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNbnQyTVJNT3YzcGROVkNZcnVFOG1yWFhDUzhHYXY3S28waXZpZTdFNkFOUF9WalVJNXpqRUdOLUhzdk5YcHg4WFMwOG1kRnl5ZF8yTms1WU04THF3RUpuYVZDakV4cHlxMnpYdk1lckxXdWVWNDRvZi1lWnc2UjI5OFFnTll4M1VTNWZyX2xYQ0FrTFVScFQyWlZmazJIV05QQ3U5dEtrSGd6TndxXzRtM0t3VE9IMHJSZC1zT2lod0E1c01vZjZpMkthLXBhT3BZNThSaHdIUy1EZjlKYnRuUnpOdUs3M2lLd25LYWVnbUzSAfYBQVVfeXFMT0dHWkFMWkVldmtJNWplNlN0Z01MLXlVRnJ1S05WSGh4dFk4Q1BYaVRWajlETFVWei1NcTNyOW4yMTFFekZDXzFhTGtvQVhxX3ZjLTBRdnZUYklDWG10UWtrQkdQSHplYUZmRzBqMzBhUFNORHlyY1NWY0RRNnFyUGNRMkI0S1ZrX19KcWpoenN1MGg2UjNtZ3VPcHZGSHNwSEowZm5jcFNvV2lUb3dNRUFjZmdEWEswaDkzOGFxSVhRSmNKT0dJams2YVR4NVQxYWdLNktNZDA2RkI3UkVyT3lZRzg0SGt1WmhqNXRiVURzYkpfNm13?oc=5",
-            "source": "Livemint",
-            "blurb": "India’s sovereign AI plans hit a chip supply wall, slowing domestic AI development.",
-            "published": "2026-12-24T00:35:02+00:00"
+            "title": "Sam Altman calls for creation of new federal agency for artificial intelligence",
+            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMTVNR3ZLa29lSTZDdWg1aXRDYXRGVF9ZV2tNdGJ3OW9OMEdMeVdNb3ZTbjBlLUhRMjhxdkJLRkFObGJ5T3otM205QzhpcFdHWUNfN09hR1pZZjBydkppa29HSGlNc1lWaUdodEpwYk5yTW5LVFJhUUE3aWdXeXVVNTBibGdCQ1hpc1BqX21qcnUtaUQ5bzVNSENRZmNZSHhSUHNmT2tKR1JwVWl6djB5RG5CZVpZV245bW53SEhiMXYwTkZrc3NaUlZoNnJqMkVYbWNtSEk5MEI4UFdHeV9MYV80OFZXUQ?oc=5",
+            "source": "KDNL",
+            "blurb": "Sam Altman urges creation of a new US federal agency to oversee artificial intelligence.",
+            "published": "2026-12-24T19:52:03+00:00"
           },
           {
-            "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWxUSllNUVU4bzlNem1RTHUySjZLQzNFZWVHdTFNbHNZcmlKQ0ZoMjlFUkpHZWs4OXBDSFlsTno5bG9xR0tFQTlXZmxYclVJSmZ6LTRZM190VXpNQWllSXU3bFVZQTNsd3dKTkFwM193WmkxNnFiR2NwdEVhY2JmYy1oNmFVRjRWSmfSAY8BQVVfeXFMTVJhZm8ybk9Xc1FnTVU2Zlg3UHNUbktKb1dMZzNwUWZjTUVjQUFaaHh5dXl6WHphUzNMak5fSFB2Y3FzTkdGUGwyRmU0UmJ5UnJiaHpwSUdTdmtoOVlPdFVyVmE5RFJkRERaWGx1UlNiS3RSbU84aEFlS195aXZCMC1reXlvV0ZiUnpRRjdOWGc?oc=5",
-            "source": "CNBC",
-            "blurb": "India moves to restrict social media and AI use by children, tightening digital policy.",
-            "published": "2026-12-23T23:58:09+00:00"
+            "title": "India to share AI banking surveillance expertise with UK to combat financial crimes: Report",
+            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlNHTGNqWHFsdU1nNkFraF9ZRWlWVjBZMnRFdHhJQ1ZrRkt2SEZvcVdjNUFlTWg2RHlJSkFHNmRKT2VGS0VXMFQxbXRrMWlOSHZOdUtNZFBHODRQNGtPUk41dUI4NVE0R3dvT0NJVldoajI5VHI4ZGE1c2RJSXM0WHkzSVYxYXZzVDB6QXQxcWZ4MmtaY2pmZDV2M0RSM01XTzY3S3BpUHc?oc=5",
+            "source": "Firstpost",
+            "blurb": "India will share AI banking surveillance expertise with the UK to fight financial crime.",
+            "published": "2026-12-25T00:11:44+00:00"
           },
           {
-            "title": "Anthropic’s AI agents may be able to evade detection while sabotaging internal systems",
-            "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOamJTTGZ3RWZ0M0FHTEdNZ09hUURNc0RSQkJJWVB2OW1vRmVSd1dQR2FzRks3VXFXaDAtc01WUENlNTFxSFBxTmpodzM4SFg0TXY5UzBVdTgyTW84UkVnSFFocVFBUWVueUtPYU5pMkh0SjcyZjR3c2RHYWVlZ2szNzVoc21zX0Z2OU4zcjAtdDY1R3BwVGJ3NE5vT0lLRVZ6WEN6bXNYQ1VONzdVZE04azZUaXZOMERoNk1YMGdRLTFJa3htNVRvUWRCSWF5MGl6ZkE?oc=5",
-            "source": "Computerworld",
-            "blurb": "Anthropic’s AI agents could evade detection and sabotage internal systems, raising security concerns.",
-            "published": "2026-12-24T00:27:33+00:00"
-          },
-          {
-            "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-            "url": "https://news.ycombinator.com/item?id=51027707",
+            "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+            "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
             "source": "Hacker News",
-            "blurb": "OpenAI is throttling its models even with Daybreak enabled, limiting performance.",
-            "published": "2026-12-23T19:26:21+00:00"
+            "blurb": "Nvidia CEO Jensen Huang says the company will become a frontier AI model developer.",
+            "published": "2026-12-24T11:33:09+00:00"
           },
           {
-            "title": "Animating worlds",
-            "url": "https://openai.com/index/animating-worlds",
-            "source": "OpenAI News",
-            "blurb": "OpenAI previews AI tools for artists to create fully editable animations, expanding creative uses.",
-            "published": "2026-12-23T00:00:00+00:00"
+            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+            "url": "https://github.com/openai/codex/issues/70477",
+            "source": "Hacker News",
+            "blurb": "OpenAI's Codex now refuses to generate original music in MIDI, notation, or code.",
+            "published": "2026-12-24T20:02:13+00:00"
+          },
+          {
+            "title": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5",
+            "source": "SC Media",
+            "blurb": "A coordinated campaign targets AI infrastructure on Hugging Face, raising security concerns.",
+            "published": "2026-12-24T22:37:23+00:00"
           }
         ]
       }
