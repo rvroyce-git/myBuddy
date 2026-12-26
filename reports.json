@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:00:15+05:30",
+  "generated_at": "2026-12-26T07:15:20+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -116,16 +116,23 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-25T07:15:18+05:30",
-        "headline": "Community-driven ChatGPT prompt library gains popularity, now self‑hostable",
-        "summary": "The f/prompts.chat repo offers a free, open‑source collection of ChatGPT prompts that organizations can self‑host for privacy. It has attracted 431 new stars, reaching over 181k total.",
+        "created_at": "2026-12-26T07:15:18+05:30",
+        "headline": "OmniRoute’s free, multi‑provider AI routing draws massive GitHub interest",
+        "summary": "Two AI tools are trending: OmniRoute, a free open‑source router for dozens of models, and dsh-go, a Dart library that runs AI agents on mobile to control a PC.",
         "items": [
           {
-            "title": "f/prompts.chat",
-            "url": "https://github.com/f/prompts.chat",
+            "title": "cheaper-inference/OmniRoute",
+            "url": "https://github.com/cheaper-inference/OmniRoute",
             "source": "GitHub Trending",
-            "blurb": "Free, open‑source prompt library lets teams self‑host for privacy; 431 new stars show strong interest.",
-            "published": "2026-12-24T07:09:33+00:00"
+            "blurb": "OmniRoute offers a free, OpenAI‑compatible endpoint routing 541 providers; +276 stars signal growing adoption.",
+            "published": "2026-12-26T01:36:33+00:00"
+          },
+          {
+            "title": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "source": "GitHub Trending",
+            "blurb": "dsh-go lets Dart devs run AI agents on phone to control PC; +2.3k stars.",
+            "published": "2026-12-24T19:10:15+00:00"
           }
         ]
       }
