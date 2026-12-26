@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T08:00:05+05:30",
+  "generated_at": "2026-12-26T08:15:02+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -316,16 +316,16 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-24T08:15:01+05:30",
-        "headline": "New open-source text generation model GLM-5.4 gains attention",
-        "summary": "GLM-5.4 is a text‑generation model listed on Hugging Face, with growing interest.",
+        "created_at": "2026-12-26T08:15:01+05:30",
+        "headline": "Neutrino-2 text model gains traction on Hugging Face",
+        "summary": "FermionResearch released Neutrino-2, a text-generation model that’s trending on Hugging Face with several thousand downloads.",
         "items": [
           {
-            "title": "zai-org/GLM-5.4",
-            "url": "https://huggingface.co/zai-org/GLM-5.4",
+            "title": "FermionResearch/Neutrino-2",
+            "url": "https://huggingface.co/FermionResearch/Neutrino-2",
             "source": "Hugging Face Trending",
-            "blurb": "GLM-5.4 offers text generation; it has 328 downloads and 588 likes on Hugging Face.",
-            "published": "2026-12-01T12:44:53+00:00"
+            "blurb": "Neutrino-2 is a text-generation model from FermionResearch, trending on Hugging Face.",
+            "published": "2026-12-23T13:48:21+00:00"
           }
         ]
       }
