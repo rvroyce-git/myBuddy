@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:15:20+05:30",
+  "generated_at": "2026-12-26T07:45:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -202,51 +202,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-25T07:45:03+05:30",
-        "headline": "AI agents are being tested on building websites, robot control, safety, and real‑world work",
-        "summary": "New benchmarks evaluate how LLM‑based agents rebuild sites, operate robots without training, and handle visual work, while research also probes safety limits and optimization tricks.",
+        "created_at": "2026-12-26T07:45:03+05:30",
+        "headline": "AI agents aim to self‑improve, edit worlds, and build smarter tools",
+        "summary": "New papers explore how AI agents can refine their own code, edit virtual scenes without training, and be evaluated on evolving game tasks. Others compare vision‑action models and propose faster photorealistic rendering.",
         "items": [
           {
-            "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-            "url": "https://huggingface.co/papers/2612.39766",
+            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+            "url": "https://huggingface.co/papers/2612.41450",
             "source": "Hugging Face Daily Papers",
-            "blurb": "WebsiteBench tests if AI agents can copy full websites by browsing for 16 hours.",
-            "published": "2026-12-22T19:00:00+00:00"
+            "blurb": "RSIBench studies whether AI agents can iteratively improve their own prompting and tool‑use harnesses.",
+            "published": "2026-12-23T19:00:00+00:00"
           },
           {
-            "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
-            "url": "https://huggingface.co/papers/2612.38306",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "WorldRUA lets a language model control a robot zero‑shot, using only a built‑in world model.",
-            "published": "2026-12-22T19:00:00+00:00"
-          },
-          {
-            "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-            "url": "https://huggingface.co/papers/2612.39625",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Agent‑Venus explores keeping small LLM agents both capable and safe, noting a safety‑tax issue.",
-            "published": "2026-12-22T19:00:00+00:00"
-          },
-          {
-            "title": "Improving Attacks on Agents with Adversarial Decision Support",
-            "url": "https://arxiv.org/abs/2612.40277v1",
+            "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+            "url": "https://arxiv.org/abs/2612.41455v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Adversarial Decision Support shows how red‑team attacks can trick LLM agents into unsafe actions.",
-            "published": "2026-12-24T04:10:04+00:00"
+            "blurb": "WorldShop lets users edit already‑generated parts of an AI‑created 3D world without retraining the model.",
+            "published": "2026-12-24T18:59:54+00:00"
           },
           {
-            "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
-            "url": "https://huggingface.co/papers/2612.39200",
+            "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+            "url": "https://huggingface.co/papers/2612.41291",
             "source": "Hugging Face Daily Papers",
-            "blurb": "See2Work benchmarks agents handling multi‑step visual tasks, requiring material juggling and decision continuity.",
-            "published": "2026-12-22T19:00:00+00:00"
+            "blurb": "3DGameAgentBench evaluates coding agents that build games, testing how they handle changing requirements over dialogue.",
+            "published": "2026-12-23T19:00:00+00:00"
           },
           {
-            "title": "The Limits of Quadratic Intuition: Hessian Rotation in Large-Step LLM Optimization",
-            "url": "https://arxiv.org/abs/2612.40275v1",
+            "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+            "url": "https://arxiv.org/abs/2612.41454v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Limits of Quadratic Intuition reveals some expected large‑step LLM optimization tricks don’t work.",
-            "published": "2026-12-24T04:09:08+00:00"
+            "blurb": "WAM Beats VLA compares vision‑language‑action models to world‑action models using matched backbones to isolate…",
+            "published": "2026-12-24T18:59:52+00:00"
+          },
+          {
+            "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+            "url": "https://huggingface.co/papers/2612.31967",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Organizational AGI proposes AI systems that form lasting, self‑evolving groups, mirroring human organizations.",
+            "published": "2026-12-23T19:00:00+00:00"
+          },
+          {
+            "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+            "url": "https://huggingface.co/papers/2612.41443",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "PixRenderer offers a fast, VAE‑free method to turn game engine output into photorealistic video streams.",
+            "published": "2026-12-23T19:00:00+00:00"
           }
         ]
       }
