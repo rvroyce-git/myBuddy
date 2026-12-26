@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:30:43+05:30",
+  "generated_at": "2026-12-26T07:00:15+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -59,51 +59,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-25T07:00:12+05:30",
-        "headline": "Critical zero‑day flaws in major software are being actively exploited—patch now",
-        "summary": "Active exploits target print‑server software, Windows SMB, Trellix security appliances, and MongoDB, while large data breaches raise phishing risk. Apply patches and monitor accounts.",
+        "created_at": "2026-12-26T07:00:13+05:30",
+        "headline": "Today's top items from The Hacker News, BleepingComputer",
+        "summary": "AI summary unavailable today; here are the top items as published.",
         "items": [
           {
-            "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
-            "url": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+            "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+            "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
             "source": "The Hacker News",
-            "blurb": "Trellix HX appliances face three critical flaws, including CVE‑2026‑107101; attackers actively exploiting—apply vendor…",
-            "published": "2026-12-24T09:24:16+00:00"
+            "blurb": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142…",
+            "published": "2026-12-25T22:10:54+00:00"
           },
           {
-            "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-            "url": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+            "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+            "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
             "source": "BleepingComputer",
-            "blurb": "Windows SMB protocol has unpatched flaw allowing file read/write without credentials; enable Microsoft mitigations now.",
-            "published": "2026-12-24T10:50:25+00:00"
+            "blurb": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let…",
+            "published": "2026-12-25T15:21:32+00:00"
           },
           {
-            "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-            "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+            "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
             "source": "The Hacker News",
-            "blurb": "PaperCut NG/MF internet‑facing print servers contain multiple zero‑day bugs; threat actors exploiting—update/patch…",
-            "published": "2026-12-24T16:02:30+00:00"
+            "blurb": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall…",
+            "published": "2026-12-25T18:28:52+00:00"
           },
           {
-            "title": "MongoDB warns of critical flaw enabling admin password resets",
-            "url": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-            "source": "BleepingComputer",
-            "blurb": "MongoDB Ops Manager flaw lets attackers reset admin password; critical—install patch and rotate credentials.",
-            "published": "2026-12-24T09:49:51+00:00"
-          },
-          {
-            "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-            "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+            "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
             "source": "The Hacker News",
-            "blurb": "Card‑skimming code found on 300+ payment pages, including tax sites; monitor statements for fraud.",
-            "published": "2026-12-24T14:09:37+00:00"
+            "blurb": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the…",
+            "published": "2026-12-25T17:19:21+00:00"
           },
           {
-            "title": "Singapore healthcare data breach impacts 1.1 million people",
-            "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
-            "source": "BleepingComputer",
-            "blurb": "Singapore NHG Health breach exposed 1.1 million records; watch for phishing attempts using leaked data.",
-            "published": "2026-12-24T20:35:45+00:00"
+            "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+            "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+            "source": "The Hacker News",
+            "blurb": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on…",
+            "published": "2026-12-25T15:53:47+00:00"
+          },
+          {
+            "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+            "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+            "source": "The Hacker News",
+            "blurb": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use…",
+            "published": "2026-12-25T10:01:01+00:00"
           }
         ]
       }
