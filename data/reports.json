@@ -1,0 +1,335 @@
+{
+  "generated_at": "2026-12-26T09:45:05+05:30",
+  "topics": [
+    {
+      "id": "ai_news",
+      "title": "AI news",
+      "emoji": "🧠",
+      "description": "The day's AI news in plain words — models, labs, funding, policy and open source.",
+      "schedule": "Daily · 06:30 IST",
+      "bit": 0,
+      "report": {
+        "created_at": "2026-12-26T06:30:41+05:30",
+        "headline": "AI's rapid rise sparks security alerts, industry warnings, and policy debates",
+        "summary": "Banks report AI-driven cyber threats, while leaders from OpenAI and governments warn of a turning point and geopolitical risks.",
+        "items": [
+          {
+            "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
+            "source": "Anadolu Ajansı",
+            "blurb": "Banks see rise in AI-powered cyberattacks, raising security concerns",
+            "published": "2026-12-26T00:39:15+00:00"
+          },
+          {
+            "title": "OpenAI's Sam Altman warns AI has reached turning point",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
+            "source": "1News",
+            "blurb": "Sam Altman says AI has hit a turning point, urging caution",
+            "published": "2026-12-25T23:29:54+00:00"
+          },
+          {
+            "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+            "source": "Al Jazeera",
+            "blurb": "Iran threatens to target US AI infrastructure if conflict restarts, raising geopolitical risk",
+            "published": "2026-12-25T22:19:48+00:00"
+          },
+          {
+            "title": "Consultation paper on AI favours innovation but questions remain, say experts",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONEtsQW1pQUg1T1o2UEdMa0JBdkgwNGczY1hiYkktWTBLb2JVSFZMekQ1TmQ5R0hZWXRoeWNBT1RIU3BMUHM1RC1DdXhKanFpODRBNi1aVWMwXzZySlZsSmV2ekJJNi1rLWF1UHBlRUdvWWU1bnh4RXpuaVE5cDdibl9ha3pXbERHQ0gwTmFnd3RmaTVIc3Yxay1sNU84MTNvb2tHZnIwaHlkRkFfQk1MNVltYVZkajJzSXNieUFPYm5oQVh1UUgyNnMtNEZUbGh6cm5NbGlCbzJ0MHNOcEkxd09sWFY4NDRQeVVtODA1R0HSAfYBQVVfeXFMUG9Kd0daaEt1NjZCZkE1XzVFTlZwN2s1N3hveU5qLUlrcERXRk9jTFNZck5NVVFEOXUtYmF3bUppc1JRcS1NY2c5NXR0Tk01Z2V5czVRemlWRUh1bUVEMUR6YlR5QzJNVTB6b2dmem8zNnZ1QVNxaENDUEx0VGtnempiZHByc0J6Rk50UWxpcDAtc1dFb2ZqYTBOX0JzVU44Y2tiVmFaNHhXQUhfWVVvRzFEZ243a3pIWUhLWFlFclBNd29VdVFMS0dHYnhSbGQ4MXh4OFhXX0NEcDFzU1gwdEN2anU1RW80ZDAzV2NKSnJtUTdhTXlR?oc=5",
+            "source": "The Economic Times",
+            "blurb": "Experts review AI consultation paper, noting innovation benefits but unresolved issues",
+            "published": "2026-12-26T00:30:00+00:00"
+          },
+          {
+            "title": "Faith leaders warn AI personhood would harm society",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+            "source": "NPR",
+            "blurb": "Faith leaders caution that granting AI personhood could damage society",
+            "published": "2026-12-25T22:23:20+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "security",
+      "title": "Cybersecurity alerts",
+      "emoji": "🛡️",
+      "description": "Fresh security advisories and breaches, with what they mean and what to do.",
+      "schedule": "Daily · 07:00 IST",
+      "bit": 1,
+      "report": {
+        "created_at": "2026-12-26T07:00:13+05:30",
+        "headline": "Today's top items from The Hacker News, BleepingComputer",
+        "summary": "AI summary unavailable today; here are the top items as published.",
+        "items": [
+          {
+            "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+            "url": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+            "source": "The Hacker News",
+            "blurb": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142…",
+            "published": "2026-12-25T22:10:54+00:00"
+          },
+          {
+            "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+            "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+            "source": "BleepingComputer",
+            "blurb": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let…",
+            "published": "2026-12-25T15:21:32+00:00"
+          },
+          {
+            "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
+            "url": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+            "source": "The Hacker News",
+            "blurb": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall…",
+            "published": "2026-12-25T18:28:52+00:00"
+          },
+          {
+            "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+            "url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+            "source": "The Hacker News",
+            "blurb": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the…",
+            "published": "2026-12-25T17:19:21+00:00"
+          },
+          {
+            "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version",
+            "url": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+            "source": "The Hacker News",
+            "blurb": "Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on…",
+            "published": "2026-12-25T15:53:47+00:00"
+          },
+          {
+            "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords",
+            "url": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+            "source": "The Hacker News",
+            "blurb": "Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use…",
+            "published": "2026-12-25T10:01:01+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github_trending",
+      "title": "Trending GitHub repos",
+      "emoji": "⭐",
+      "description": "AI projects on GitHub that are picking up stars fastest right now.",
+      "schedule": "Daily · 07:15 IST",
+      "bit": 2,
+      "report": {
+        "created_at": "2026-12-26T07:15:18+05:30",
+        "headline": "OmniRoute’s free, multi‑provider AI routing draws massive GitHub interest",
+        "summary": "Two AI tools are trending: OmniRoute, a free open‑source router for dozens of models, and dsh-go, a Dart library that runs AI agents on mobile to control a PC.",
+        "items": [
+          {
+            "title": "cheaper-inference/OmniRoute",
+            "url": "https://github.com/cheaper-inference/OmniRoute",
+            "source": "GitHub Trending",
+            "blurb": "OmniRoute offers a free, OpenAI‑compatible endpoint routing 541 providers; +276 stars signal growing adoption.",
+            "published": "2026-12-26T01:36:33+00:00"
+          },
+          {
+            "title": "ccch1mneyyy/dsh-Go",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "source": "GitHub Trending",
+            "blurb": "dsh-go lets Dart devs run AI agents on phone to control PC; +2.3k stars.",
+            "published": "2026-12-24T19:10:15+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deep_dive",
+      "title": "Deep dive",
+      "emoji": "🔬",
+      "description": "One AI subject a weekday, explained simply with the latest papers.",
+      "schedule": "Mon–Fri · 07:30 IST",
+      "bit": 3,
+      "report": {
+        "created_at": "2026-12-25T07:30:07+05:30",
+        "headline": "New benchmarks aim to better evaluate AI agents across diverse tasks",
+        "summary": "Evaluation is expanding with fresh benchmarks that test agents, coding tools, research reconstruction, and ethical reasoning. These resources provide clearer performance signals for varied AI systems.",
+        "items": [
+          {
+            "title": "Ethereum Foundation Releases 'EthBench' AI Performance Benchmark, Scoring 17 Models",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkSXNvRTV2WHU3ZklDT1djMnBjcGxBN2FVZG9pMzVXbVVneEVnUGF4OVlFOWVzSlRiZ21tQ0RQNnpSRGtwN21RNy03b2VSS1V3cjluTFNlQkVhYUVaRWVKSEk2MHc5bUNweHJnWVZ3YVU3R3I5QkE?oc=5",
+            "source": "BigGo Finance",
+            "blurb": "EthBench benchmark evaluates 17 AI models on Ethereum-related tasks",
+            "published": "2026-12-24T08:05:00+00:00"
+          },
+          {
+            "title": "The Harness: One Agent Harness for Anything that Acts",
+            "url": "https://arxiv.org/abs/2612.39739v1",
+            "source": "arXiv evaluation",
+            "blurb": "One Agent Harness unifies pixel-based agents under a single model for actions",
+            "published": "2026-12-23T18:52:51+00:00"
+          },
+          {
+            "title": "Einsia AI Open-Sources ProgramBench Pro to Evaluate Coding Agents' Ability to Build Real-World Software from Scratch",
+            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN252SVVuRTFSYVJicG1XV0JhcmFJajVsd01UU0Z1VlJVbVAzbmE4Q0dNS05qMkk5V1gtdXJqV2xiaF9kbTA3RUh1NW4wMEE4RjRsMkNzMWZqV212U1I1WXhSbHhhTm40RXhIdWl6R2kxOUxMRzRyMW41V0VkRksyZXlyWXNqR1NaMmhKazktNVNLdzJaYndjcFQtTU5fNnpjUUVTbExPeXFBekdnbWhwQV80c00wcVpNQ09VWWlreG5uQ2NwN2ZybEdNbmV3bEpuRkZlbmM4WVpVUXdXd05qUEg1bmk1aFk?oc=5",
+            "source": "Kosmo Online",
+            "blurb": "ProgramBench Pro benchmarks coding agents on building real software from scratch",
+            "published": "2026-12-23T13:21:17+00:00"
+          },
+          {
+            "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+            "url": "https://arxiv.org/abs/2612.39702v1",
+            "source": "arXiv evaluation",
+            "blurb": "ResearchTree tests language models' ability to reconstruct research papers step by step",
+            "published": "2026-12-23T18:35:56+00:00"
+          },
+          {
+            "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+            "url": "https://arxiv.org/abs/2612.39637v1",
+            "source": "arXiv evaluation",
+            "blurb": "SPAR uses peer agreement to gauge vision-language model confidence and risk",
+            "published": "2026-12-23T18:03:57+00:00"
+          },
+          {
+            "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
+            "url": "https://arxiv.org/abs/2612.39601v1",
+            "source": "arXiv evaluation",
+            "blurb": "SIEVE selects moral evidence schemas to improve LLM moral judgment consistency",
+            "published": "2026-12-23T17:45:10+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "research_papers",
+      "title": "AI research papers",
+      "emoji": "📄",
+      "description": "Today's notable AI papers, each boiled down to its key idea.",
+      "schedule": "Daily · 07:45 IST",
+      "bit": 4,
+      "report": {
+        "created_at": "2026-12-26T07:45:03+05:30",
+        "headline": "AI agents aim to self‑improve, edit worlds, and build smarter tools",
+        "summary": "New papers explore how AI agents can refine their own code, edit virtual scenes without training, and be evaluated on evolving game tasks. Others compare vision‑action models and propose faster photorealistic rendering.",
+        "items": [
+          {
+            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+            "url": "https://huggingface.co/papers/2612.41450",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "RSIBench studies whether AI agents can iteratively improve their own prompting and tool‑use harnesses.",
+            "published": "2026-12-23T19:00:00+00:00"
+          },
+          {
+            "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+            "url": "https://arxiv.org/abs/2612.41455v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "WorldShop lets users edit already‑generated parts of an AI‑created 3D world without retraining the model.",
+            "published": "2026-12-24T18:59:54+00:00"
+          },
+          {
+            "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+            "url": "https://huggingface.co/papers/2612.41291",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "3DGameAgentBench evaluates coding agents that build games, testing how they handle changing requirements over dialogue.",
+            "published": "2026-12-23T19:00:00+00:00"
+          },
+          {
+            "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+            "url": "https://arxiv.org/abs/2612.41454v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "WAM Beats VLA compares vision‑language‑action models to world‑action models using matched backbones to isolate…",
+            "published": "2026-12-24T18:59:52+00:00"
+          },
+          {
+            "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+            "url": "https://huggingface.co/papers/2612.31967",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Organizational AGI proposes AI systems that form lasting, self‑evolving groups, mirroring human organizations.",
+            "published": "2026-12-23T19:00:00+00:00"
+          },
+          {
+            "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+            "url": "https://huggingface.co/papers/2612.41443",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "PixRenderer offers a fast, VAE‑free method to turn game engine output into photorealistic video streams.",
+            "published": "2026-12-23T19:00:00+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "startups",
+      "title": "Startup & product launches",
+      "emoji": "🚀",
+      "description": "New products and startup funding news — what it is and who it's for.",
+      "schedule": "Daily · 08:00 IST",
+      "bit": 5,
+      "report": {
+        "created_at": "2026-12-26T08:00:03+05:30",
+        "headline": "AI models, dev tools, and voice assistants debut while startups secure fresh funding",
+        "summary": "Product Hunt sees launches of Neutrino-2 AI model, HeyMint voice assistant, Bun 1.5 compiler, Comilla lip‑typing, and Vercel Drives storage. Meanwhile, Urban Harvest founder raises Rs 210 Cr.",
+        "items": [
+          {
+            "title": "Neutrino-2",
+            "url": "https://www.producthunt.com/products/neutrino-2",
+            "source": "Product Hunt",
+            "blurb": "Neutrino-2 offers Frontier 26B reasoning in a compact 4.8 GB package.",
+            "published": "2026-12-25T03:25:06+00:00"
+          },
+          {
+            "title": "HeyMint",
+            "url": "https://www.producthunt.com/products/hey-mint",
+            "source": "Product Hunt",
+            "blurb": "HeyMint is an open‑source Mac notch voice assistant, enabling hands‑free commands.",
+            "published": "2026-12-24T21:16:34+00:00"
+          },
+          {
+            "title": "Bun 1.5",
+            "url": "https://www.producthunt.com/products/bun-4",
+            "source": "Product Hunt",
+            "blurb": "Bun 1.5 compiles TypeScript and JavaScript into native executables, speeding up deployment.",
+            "published": "2026-12-24T16:59:58+00:00"
+          },
+          {
+            "title": "Comilla",
+            "url": "https://www.producthunt.com/products/comilla",
+            "source": "Product Hunt",
+            "blurb": "Comilla lets you type on a Mac by moving lips, no microphone needed.",
+            "published": "2026-12-24T16:55:54+00:00"
+          },
+          {
+            "title": "Vercel Drives",
+            "url": "https://www.producthunt.com/products/vercel",
+            "source": "Product Hunt",
+            "blurb": "Vercel Drives provides persistent file storage for AI agents without sandbox restrictions.",
+            "published": "2026-12-24T16:22:47+00:00"
+          },
+          {
+            "title": "Urban Harvest and Deliverit Founder Announces Rs 210 Cr Funding at Rs 2,410 Cr Valuation",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVG8wS294WjlkaEg1Zng5VDR5LURRUldseGN2X2JmU1lBMWJOTVFMMnEwRUw0UlNGX0tVYno2T3p6aTJnQUJZenRLMHVieDRhVHVabXNSMWhhaHlwbkxKbkRtdUgyTGdRNXpNbjJNZmVrLXo0bmxjdS1pRk15bl9JQ2tlRWRPZExSbnVGS0RINlA5SGVFYXBTOWpvOEl2MVg0a1ZQYzBaYVdOeE9qalJaeHZ1NllKWEJDWmVCZFZBc3AzMi1JNlhoUw?oc=5",
+            "source": "BW Disrupt",
+            "blurb": "Urban Harvest founder secured Rs 210 Cr funding, valuing the company at Rs 2,410 Cr.",
+            "published": "2026-12-25T23:26:38+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai_models",
+      "title": "New open-source AI models",
+      "emoji": "🤖",
+      "description": "Open models trending on Hugging Face, with what they're good for.",
+      "schedule": "Daily · 08:15 IST",
+      "bit": 6,
+      "report": {
+        "created_at": "2026-12-26T08:15:01+05:30",
+        "headline": "Neutrino-2 text model gains traction on Hugging Face",
+        "summary": "FermionResearch released Neutrino-2, a text-generation model that’s trending on Hugging Face with several thousand downloads.",
+        "items": [
+          {
+            "title": "FermionResearch/Neutrino-2",
+            "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+            "source": "Hugging Face Trending",
+            "blurb": "Neutrino-2 is a text-generation model from FermionResearch, trending on Hugging Face.",
+            "published": "2026-12-23T13:48:21+00:00"
+          }
+        ]
+      }
+    }
+  ],
+  "signup": "open"
+}
