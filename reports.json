@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:45:04+05:30",
+  "generated_at": "2026-12-26T08:00:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -259,51 +259,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-25T08:00:03+05:30",
-        "headline": "New tools and funding boost startup ecosystem this week",
-        "summary": "Open‑source and AI‑powered apps for developers and creators launched, while several Indian startups secured multi‑crore seed rounds.",
+        "created_at": "2026-12-26T08:00:03+05:30",
+        "headline": "AI models, dev tools, and voice assistants debut while startups secure fresh funding",
+        "summary": "Product Hunt sees launches of Neutrino-2 AI model, HeyMint voice assistant, Bun 1.5 compiler, Comilla lip‑typing, and Vercel Drives storage. Meanwhile, Urban Harvest founder raises Rs 210 Cr.",
         "items": [
           {
-            "title": "Skylight",
-            "url": "https://www.producthunt.com/products/skylight-5",
+            "title": "Neutrino-2",
+            "url": "https://www.producthunt.com/products/neutrino-2",
             "source": "Product Hunt",
-            "blurb": "Skylight offers an open‑source dynamic‑island UI for Windows, Mac and Linux, enhancing notification interaction.",
-            "published": "2026-12-24T03:10:34+00:00"
+            "blurb": "Neutrino-2 offers Frontier 26B reasoning in a compact 4.8 GB package.",
+            "published": "2026-12-25T03:25:06+00:00"
           },
           {
-            "title": "PlainReq",
-            "url": "https://www.producthunt.com/products/plainreq",
+            "title": "HeyMint",
+            "url": "https://www.producthunt.com/products/hey-mint",
             "source": "Product Hunt",
-            "blurb": "PlainReq, a Git‑native .http client for VS Code and Cursor, simplifies API testing in the editor.",
-            "published": "2026-12-24T01:44:01+00:00"
+            "blurb": "HeyMint is an open‑source Mac notch voice assistant, enabling hands‑free commands.",
+            "published": "2026-12-24T21:16:34+00:00"
           },
           {
-            "title": "Fastdive",
-            "url": "https://www.producthunt.com/products/fastdive",
+            "title": "Bun 1.5",
+            "url": "https://www.producthunt.com/products/bun-4",
             "source": "Product Hunt",
-            "blurb": "Fastdive lets Mac users control the computer by screen‑seeing AI, automating repetitive tasks.",
-            "published": "2026-12-23T20:16:52+00:00"
+            "blurb": "Bun 1.5 compiles TypeScript and JavaScript into native executables, speeding up deployment.",
+            "published": "2026-12-24T16:59:58+00:00"
           },
           {
-            "title": "Clips Collect",
-            "url": "https://www.producthunt.com/products/clips-collect",
+            "title": "Comilla",
+            "url": "https://www.producthunt.com/products/comilla",
             "source": "Product Hunt",
-            "blurb": "Clips Collect creates chord diagrams synced to guitar videos, helping musicians learn songs faster.",
-            "published": "2026-12-23T20:02:40+00:00"
+            "blurb": "Comilla lets you type on a Mac by moving lips, no microphone needed.",
+            "published": "2026-12-24T16:55:54+00:00"
           },
           {
-            "title": "n8n Werk",
-            "url": "https://www.producthunt.com/products/n8n-io",
+            "title": "Vercel Drives",
+            "url": "https://www.producthunt.com/products/vercel",
             "source": "Product Hunt",
-            "blurb": "n8n Werk provides an open‑source workspace to run coding agents and bots together, streamlining automation.",
-            "published": "2026-12-23T18:21:45+00:00"
+            "blurb": "Vercel Drives provides persistent file storage for AI agents without sandbox restrictions.",
+            "published": "2026-12-24T16:22:47+00:00"
           },
           {
-            "title": "Five Lasercut Raises Rs 20 Crore in Funding Round Led by Negen Capital",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbVpQdE1FNndtNVdRMmN0TDhlRUpHQnFPa3ZfSEdiS1gyczZseEZOQTE5S19pTmh1S19uV2xMbWRaME9oUFFlU3RwU3VYUGZiSVlNa3NVcjd6ejYtbzkzaVY3alVnRUlwNjYxYXB2aEc5NlFzRnc3aW5uUDZzSzdtTlYxWjRMVG1XVS1Mc1IxZDJpSm5ZVlpmMzJOTWwwVUlwREE5XzhpZnJURnVYc2lqcA?oc=5",
-            "source": "Indian Startup Times",
-            "blurb": "Five Lasercut raised Rs 20 crore, backing its laser‑cutting platform for makers and designers.",
-            "published": "2026-12-24T13:00:19+00:00"
+            "title": "Urban Harvest and Deliverit Founder Announces Rs 210 Cr Funding at Rs 2,410 Cr Valuation",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVG8wS294WjlkaEg1Zng5VDR5LURRUldseGN2X2JmU1lBMWJOTVFMMnEwRUw0UlNGX0tVYno2T3p6aTJnQUJZenRLMHVieDRhVHVabXNSMWhhaHlwbkxKbkRtdUgyTGdRNXpNbjJNZmVrLXo0bmxjdS1pRk15bl9JQ2tlRWRPZExSbnVGS0RINlA5SGVFYXBTOWpvOEl2MVg0a1ZQYzBaYVdOeE9qalJaeHZ1NllKWEJDWmVCZFZBc3AzMi1JNlhoUw?oc=5",
+            "source": "BW Disrupt",
+            "blurb": "Urban Harvest founder secured Rs 210 Cr funding, valuing the company at Rs 2,410 Cr.",
+            "published": "2026-12-25T23:26:38+00:00"
           }
         ]
       }
