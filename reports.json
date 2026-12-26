@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:45:23+05:30",
+  "generated_at": "2026-12-26T06:30:43+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,44 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-25T06:30:41+05:30",
-        "headline": "Governments and industry push new AI rules, models, and security measures",
-        "summary": "US, India, and Nvidia announce policy shifts and product focus while OpenAI tightens tool use.",
+        "created_at": "2026-12-26T06:30:41+05:30",
+        "headline": "AI's rapid rise sparks security alerts, industry warnings, and policy debates",
+        "summary": "Banks report AI-driven cyber threats, while leaders from OpenAI and governments warn of a turning point and geopolitical risks.",
         "items": [
           {
-            "title": "Trump says he will sign the bill tightening advanced AI chips exports",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWJmM3ZmT1h4VGNEMVJtZWFnZ2lZLTJlWTZLS3h0bzY0b0ExU0M5N0VRaDZfb1hhSE9vVU1URkd3SUZjMnpqSGZCcVpPNi01My00WHlURmdpRFg4b2toaUpBWjZ0Rm1sODd2MUxhdDBFMlRWMnIzdFA4aVE1R2lTVFNJUEh2NFkwbDgtTXRtbTc3dnhzSW5kdjZqNXQ3am9adjlLc3pEU3lZaWdTWDdNREZXTmVKZV9IbHdLUlpR?oc=5",
-            "source": "ANI News",
-            "blurb": "Trump will sign bill tightening exports of advanced AI chips, limiting foreign access.",
-            "published": "2026-12-24T20:48:00+00:00"
+            "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
+            "source": "Anadolu Ajansı",
+            "blurb": "Banks see rise in AI-powered cyberattacks, raising security concerns",
+            "published": "2026-12-26T00:39:15+00:00"
           },
           {
-            "title": "Sam Altman calls for creation of new federal agency for artificial intelligence",
-            "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMTVNR3ZLa29lSTZDdWg1aXRDYXRGVF9ZV2tNdGJ3OW9OMEdMeVdNb3ZTbjBlLUhRMjhxdkJLRkFObGJ5T3otM205QzhpcFdHWUNfN09hR1pZZjBydkppa29HSGlNc1lWaUdodEpwYk5yTW5LVFJhUUE3aWdXeXVVNTBibGdCQ1hpc1BqX21qcnUtaUQ5bzVNSENRZmNZSHhSUHNmT2tKR1JwVWl6djB5RG5CZVpZV245bW53SEhiMXYwTkZrc3NaUlZoNnJqMkVYbWNtSEk5MEI4UFdHeV9MYV80OFZXUQ?oc=5",
-            "source": "KDNL",
-            "blurb": "Sam Altman urges creation of a new US federal agency to oversee artificial intelligence.",
-            "published": "2026-12-24T19:52:03+00:00"
+            "title": "OpenAI's Sam Altman warns AI has reached turning point",
+            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
+            "source": "1News",
+            "blurb": "Sam Altman says AI has hit a turning point, urging caution",
+            "published": "2026-12-25T23:29:54+00:00"
           },
           {
-            "title": "India to share AI banking surveillance expertise with UK to combat financial crimes: Report",
-            "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlNHTGNqWHFsdU1nNkFraF9ZRWlWVjBZMnRFdHhJQ1ZrRkt2SEZvcVdjNUFlTWg2RHlJSkFHNmRKT2VGS0VXMFQxbXRrMWlOSHZOdUtNZFBHODRQNGtPUk41dUI4NVE0R3dvT0NJVldoajI5VHI4ZGE1c2RJSXM0WHkzSVYxYXZzVDB6QXQxcWZ4MmtaY2pmZDV2M0RSM01XTzY3S3BpUHc?oc=5",
-            "source": "Firstpost",
-            "blurb": "India will share AI banking surveillance expertise with the UK to fight financial crime.",
-            "published": "2026-12-25T00:11:44+00:00"
+            "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
+            "source": "Al Jazeera",
+            "blurb": "Iran threatens to target US AI infrastructure if conflict restarts, raising geopolitical risk",
+            "published": "2026-12-25T22:19:48+00:00"
           },
           {
-            "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-            "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-            "source": "Hacker News",
-            "blurb": "Nvidia CEO Jensen Huang says the company will become a frontier AI model developer.",
-            "published": "2026-12-24T11:33:09+00:00"
+            "title": "Consultation paper on AI favours innovation but questions remain, say experts",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONEtsQW1pQUg1T1o2UEdMa0JBdkgwNGczY1hiYkktWTBLb2JVSFZMekQ1TmQ5R0hZWXRoeWNBT1RIU3BMUHM1RC1DdXhKanFpODRBNi1aVWMwXzZySlZsSmV2ekJJNi1rLWF1UHBlRUdvWWU1bnh4RXpuaVE5cDdibl9ha3pXbERHQ0gwTmFnd3RmaTVIc3Yxay1sNU84MTNvb2tHZnIwaHlkRkFfQk1MNVltYVZkajJzSXNieUFPYm5oQVh1UUgyNnMtNEZUbGh6cm5NbGlCbzJ0MHNOcEkxd09sWFY4NDRQeVVtODA1R0HSAfYBQVVfeXFMUG9Kd0daaEt1NjZCZkE1XzVFTlZwN2s1N3hveU5qLUlrcERXRk9jTFNZck5NVVFEOXUtYmF3bUppc1JRcS1NY2c5NXR0Tk01Z2V5czVRemlWRUh1bUVEMUR6YlR5QzJNVTB6b2dmem8zNnZ1QVNxaENDUEx0VGtnempiZHByc0J6Rk50UWxpcDAtc1dFb2ZqYTBOX0JzVU44Y2tiVmFaNHhXQUhfWVVvRzFEZ243a3pIWUhLWFlFclBNd29VdVFMS0dHYnhSbGQ4MXh4OFhXX0NEcDFzU1gwdEN2anU1RW80ZDAzV2NKSnJtUTdhTXlR?oc=5",
+            "source": "The Economic Times",
+            "blurb": "Experts review AI consultation paper, noting innovation benefits but unresolved issues",
+            "published": "2026-12-26T00:30:00+00:00"
           },
           {
-            "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
-            "url": "https://github.com/openai/codex/issues/70477",
-            "source": "Hacker News",
-            "blurb": "OpenAI's Codex now refuses to generate original music in MIDI, notation, or code.",
-            "published": "2026-12-24T20:02:13+00:00"
-          },
-          {
-            "title": "Coordinated campaign targets artificial intelligence infrastructure via Hugging Face",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZXpFVFYwN0gwLWo2OEYzTDk4RXFmLUV5SW84Rmw3eGJDODRJQVhzWjNUMmJPdE1TVUZ6UXE4bV9NXzdVYXA2TWRYcTRGOGUtbHAzNmxRdGRDU3VGeFZaYnFSUkxBNmFKQllSZkpSZ0lubF9qQnFxdTVZSTRIdEV4NThzcUMtWUNMRWtjaHM5QVBjZnJBV3FTNTRxTlRqLTQ1OVV2djA0c2JERWhpOHIyV05sVlU?oc=5",
-            "source": "SC Media",
-            "blurb": "A coordinated campaign targets AI infrastructure on Hugging Face, raising security concerns.",
-            "published": "2026-12-24T22:37:23+00:00"
+            "title": "Faith leaders warn AI personhood would harm society",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
+            "source": "NPR",
+            "blurb": "Faith leaders caution that granting AI personhood could damage society",
+            "published": "2026-12-25T22:23:20+00:00"
           }
         ]
       }
