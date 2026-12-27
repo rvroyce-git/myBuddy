@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:45:05+05:30",
+  "generated_at": "2026-12-27T06:30:45+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,44 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-26T06:30:41+05:30",
-        "headline": "AI's rapid rise sparks security alerts, industry warnings, and policy debates",
-        "summary": "Banks report AI-driven cyber threats, while leaders from OpenAI and governments warn of a turning point and geopolitical risks.",
+        "created_at": "2026-12-27T06:30:44+05:30",
+        "headline": "New frontier AI models hit laptop size while AI solves deep math mystery",
+        "summary": "Open-source laptop-sized models arrive, a 72‑million‑parameter reasoning model launches, and AI cracks a famous math problem, though experts can’t verify the proof. AI also reshapes oncology nursing and education in…",
         "items": [
           {
-            "title": "Banks face surge in cyberattacks powered by artificial intelligence: Report",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSW96a25BOEJZcGFRLXlMTVpmcFRMcklhRFBsX2ZNeWNfS0N4RXZkTkIxTktmek9HdGY4REg4b3EtUXRHUnBCSS1jSXlCcVdvejR0S29pRjN6dEs4YkxZTlNNNFNHb3pPS05WdzNxSjhYRjdrU0VwcFBPRzNJOGVyenlBVEhNSUx3OS1hcklJcUpncHRoblREemNyRWN0MUZOcTRoMkhvLXFtVE9KTnNfcDdodjd4UQ?oc=5",
-            "source": "Anadolu Ajansı",
-            "blurb": "Banks see rise in AI-powered cyberattacks, raising security concerns",
-            "published": "2026-12-26T00:39:15+00:00"
+            "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+            "source": "Hacker News",
+            "blurb": "Laptop-sized open AI models debut, making powerful tools portable for developers and users.",
+            "published": "2026-12-26T16:19:19+00:00"
           },
           {
-            "title": "OpenAI's Sam Altman warns AI has reached turning point",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSFFJUTQyakN4WUYtSURHNndmdldaOFdZNC1BSTFjTzZQaDBCY1pjTmk0UHZKbjJtWTgyMlNubmFqTTd2SFBCS3o5MWZWMzd5MjE1RURZZEJHaGVEZzd3RVQ1YkFRRUNoLVk2b0Q5eHNGenBEVl9yNmpDaV9aVnltcTRjcFZrUmVlam02SW05WU5QUkU?oc=5",
-            "source": "1News",
-            "blurb": "Sam Altman says AI has hit a turning point, urging caution",
-            "published": "2026-12-25T23:29:54+00:00"
+            "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+            "url": "https://github.com/CyberTofue/Superintelligence-1",
+            "source": "Hacker News",
+            "blurb": "Superintelligence 1 releases a 72.9 million‑parameter reasoning model, pushing frontier capabilities.",
+            "published": "2026-12-26T15:29:30+00:00"
           },
           {
-            "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPS3pSU18zb0c0a0o4cmhia1IzSl9kQmNaZWl6TkttcXh5MnhMUlVqZmlzZThWMEQ0c0tCZFNldFF3VXJTcE1sTV91TWpOOHVMb25oMEFTT0FiZHgyWWpwRlJxX2otNnJNTzI2M2ZXb18zd1dXNUVUd2FTS2QzeUh5b2tITURwZUlGYlZxcGtIc293Q0Z5dVdoVFY2UC11b3ZjbWRKalpqeGowaXN4VHfSAbMBQVVfeXFMUEYzUF9oNEo0VjZITlIzQjN6VHd2WHlyblZPcU52M2NVbUdjcDF0bS16M1ZHbUYzTHlHR2t5Z3o5SGtIQnRkWWEyQXdrNEItSmJBRkdwVHFmNEdpNHNWeHZpYU9feFFPX0JsZi1XNkxrVnhJeG52bFB2NnR2SDdmTjhaUEZUbnN1Tkg1Z3U5NnRZOXZhdTVtOHU5VWRERjE0ZXlnWDNvYlROeWc0dG9uN2JhTTA?oc=5",
-            "source": "Al Jazeera",
-            "blurb": "Iran threatens to target US AI infrastructure if conflict restarts, raising geopolitical risk",
-            "published": "2026-12-25T22:19:48+00:00"
+            "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5",
+            "source": "Science Daily",
+            "blurb": "AI solves a major math mystery, but the proof remains unintelligible to humans.",
+            "published": "2026-12-26T17:48:38+00:00"
           },
           {
-            "title": "Consultation paper on AI favours innovation but questions remain, say experts",
-            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONEtsQW1pQUg1T1o2UEdMa0JBdkgwNGczY1hiYkktWTBLb2JVSFZMekQ1TmQ5R0hZWXRoeWNBT1RIU3BMUHM1RC1DdXhKanFpODRBNi1aVWMwXzZySlZsSmV2ekJJNi1rLWF1UHBlRUdvWWU1bnh4RXpuaVE5cDdibl9ha3pXbERHQ0gwTmFnd3RmaTVIc3Yxay1sNU84MTNvb2tHZnIwaHlkRkFfQk1MNVltYVZkajJzSXNieUFPYm5oQVh1UUgyNnMtNEZUbGh6cm5NbGlCbzJ0MHNOcEkxd09sWFY4NDRQeVVtODA1R0HSAfYBQVVfeXFMUG9Kd0daaEt1NjZCZkE1XzVFTlZwN2s1N3hveU5qLUlrcERXRk9jTFNZck5NVVFEOXUtYmF3bUppc1JRcS1NY2c5NXR0Tk01Z2V5czVRemlWRUh1bUVEMUR6YlR5QzJNVTB6b2dmem8zNnZ1QVNxaENDUEx0VGtnempiZHByc0J6Rk50UWxpcDAtc1dFb2ZqYTBOX0JzVU44Y2tiVmFaNHhXQUhfWVVvRzFEZ243a3pIWUhLWFlFclBNd29VdVFMS0dHYnhSbGQ4MXh4OFhXX0NEcDFzU1gwdEN2anU1RW80ZDAzV2NKSnJtUTdhTXlR?oc=5",
-            "source": "The Economic Times",
-            "blurb": "Experts review AI consultation paper, noting innovation benefits but unresolved issues",
-            "published": "2026-12-26T00:30:00+00:00"
+            "title": "ONS President Names AI the Defining 2026 Shift for Oncology Nurses",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnpqam9LRFZ5bTQ0YUUwOTgxVGJhNEMtUXlvSG9NVE53OXVSb1FoYXIxX0dVVmI4Ml9PdVY2NUplbTgzWnZlcG5vM0MwT0sydGU5N0tiam9JZWVlZURVNW1VR3ZxVkF3N3ZuUFFvUXFoZXVRdF9IQ2EzdTFNNXJkc0NPNEE2N0NRdVd2MjlFMVdFOTZLazdtMnlTbG15bTZva3VHZw?oc=5",
+            "source": "Oncology Nursing News",
+            "blurb": "Oncology Nursing Society names AI the defining 2026 shift for oncology nurses.",
+            "published": "2026-12-26T19:16:16+00:00"
           },
           {
-            "title": "Faith leaders warn AI personhood would harm society",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd0VOMUtBNTVWVG5VVEhjSGNJc1NVWDBidkp0cjZFU1p5Q0ExUEpNQjl0TEtJeDh5YUFnQjZiX1RkTXlwMDFzY1A2R05CdHdYRzVUZzlGZE4zcjN3b2hreGpsZXBkeU5VRF8zelgtVy1mSlE1V3RFNXlzVmpuSXVkM2RQdXpGNGgwYlg4WE9YSGlRdlpQU3NaSnJKRnZDUk5kOW01Mw?oc=5",
-            "source": "NPR",
-            "blurb": "Faith leaders caution that granting AI personhood could damage society",
-            "published": "2026-12-25T22:23:20+00:00"
+            "title": "From AI learning to music, nurturing young talent in Bihar and Arunachal",
+            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjFFeFhPdXEwejNNV2ZabW9YS0lnT2RlRjJCeGgzaXRkcGZnamlqSjNKdXFJQ2lYNFdKY2hCZzI3Z0Vqc0hLb0thYXo3YlVpRW9mMjdBbk1oQ1NaaGNIanpsdjN0dERyT2szci1rMXVTNEU3N3BDVTlHeWJUdkV2b3AwTFBCWUhreDFHRkd3QjdwSEZqZEVOeGJLcmV3R1VSZ3llY043alBvSWotUU55MHpPVGFWeWI5dHRuSnpMNkREZWF1bnhNRUJZbmxVYWNPM2Z1ZllR?oc=5",
+            "source": "ANI News",
+            "blurb": "AI programs teach music and tech to youth in Bihar and Arunachal, nurturing talent.",
+            "published": "2026-12-26T17:52:00+00:00"
+          },
+          {
+            "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
+            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5",
+            "source": "13newsnow.com",
+            "blurb": "Pope Leo warns that artificial intelligence poses moral and societal dangers in his Christmas message.",
+            "published": "2026-12-26T23:32:00+00:00"
           }
         ]
       }
