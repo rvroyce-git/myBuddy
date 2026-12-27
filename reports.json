@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:15:19+05:30",
+  "generated_at": "2026-12-27T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -252,51 +252,37 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-26T08:00:03+05:30",
-        "headline": "AI models, dev tools, and voice assistants debut while startups secure fresh funding",
-        "summary": "Product Hunt sees launches of Neutrino-2 AI model, HeyMint voice assistant, Bun 1.5 compiler, Comilla lip‑typing, and Vercel Drives storage. Meanwhile, Urban Harvest founder raises Rs 210 Cr.",
+        "created_at": "2026-12-27T08:00:04+05:30",
+        "headline": "Google rolls out AI agents; Tradomate raises $2.5M; SolidCraft debuts open CAD",
+        "summary": "Google introduced Stitch Skills and Flow Agent to simplify coding and video creation. Indian fintech Tradomate closed a $2.5 million seed round, while SolidCraft launched an open‑source 3D CAD tool for developers.",
         "items": [
           {
-            "title": "Neutrino-2",
-            "url": "https://www.producthunt.com/products/neutrino-2",
-            "source": "Product Hunt",
-            "blurb": "Neutrino-2 offers Frontier 26B reasoning in a compact 4.8 GB package.",
-            "published": "2026-12-25T03:25:06+00:00"
+            "title": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5",
+            "source": "Indian Startup News",
+            "blurb": "Tradomate raised $2.5 million seed, gaining SEBI broker licence to expand fintech services.",
+            "published": "2026-12-26T12:25:06+00:00"
           },
           {
-            "title": "HeyMint",
-            "url": "https://www.producthunt.com/products/hey-mint",
+            "title": "Google Stitch Skills",
+            "url": "https://www.producthunt.com/products/stitch-by-google",
             "source": "Product Hunt",
-            "blurb": "HeyMint is an open‑source Mac notch voice assistant, enabling hands‑free commands.",
-            "published": "2026-12-24T21:16:34+00:00"
+            "blurb": "Google Stitch Skills gives AI coding agents access to Google’s Stitch, boosting developer productivity.",
+            "published": "2026-12-25T19:48:52+00:00"
           },
           {
-            "title": "Bun 1.5",
-            "url": "https://www.producthunt.com/products/bun-4",
+            "title": "Google Flow Agent",
+            "url": "https://www.producthunt.com/products/google-flow",
             "source": "Product Hunt",
-            "blurb": "Bun 1.5 compiles TypeScript and JavaScript into native executables, speeding up deployment.",
-            "published": "2026-12-24T16:59:58+00:00"
+            "blurb": "Google Flow Agent creates 60‑second videos with voice and music in a single chat.",
+            "published": "2026-12-25T12:39:59+00:00"
           },
           {
-            "title": "Comilla",
-            "url": "https://www.producthunt.com/products/comilla",
+            "title": "SolidCraft",
+            "url": "https://www.producthunt.com/products/solidcraft",
             "source": "Product Hunt",
-            "blurb": "Comilla lets you type on a Mac by moving lips, no microphone needed.",
-            "published": "2026-12-24T16:55:54+00:00"
-          },
-          {
-            "title": "Vercel Drives",
-            "url": "https://www.producthunt.com/products/vercel",
-            "source": "Product Hunt",
-            "blurb": "Vercel Drives provides persistent file storage for AI agents without sandbox restrictions.",
-            "published": "2026-12-24T16:22:47+00:00"
-          },
-          {
-            "title": "Urban Harvest and Deliverit Founder Announces Rs 210 Cr Funding at Rs 2,410 Cr Valuation",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVG8wS294WjlkaEg1Zng5VDR5LURRUldseGN2X2JmU1lBMWJOTVFMMnEwRUw0UlNGX0tVYno2T3p6aTJnQUJZenRLMHVieDRhVHVabXNSMWhhaHlwbkxKbkRtdUgyTGdRNXpNbjJNZmVrLXo0bmxjdS1pRk15bl9JQ2tlRWRPZExSbnVGS0RINlA5SGVFYXBTOWpvOEl2MVg0a1ZQYzBaYVdOeE9qalJaeHZ1NllKWEJDWmVCZFZBc3AzMi1JNlhoUw?oc=5",
-            "source": "BW Disrupt",
-            "blurb": "Urban Harvest founder secured Rs 210 Cr funding, valuing the company at Rs 2,410 Cr.",
-            "published": "2026-12-25T23:26:38+00:00"
+            "blurb": "SolidCraft offers open‑source 3D CAD for developers and coding agents, enabling custom design workflows.",
+            "published": "2026-12-25T04:18:39+00:00"
           }
         ]
       }
