@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T09:45:05+05:30",
+  "generated_at": "2026-12-28T06:30:46+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-27T06:30:44+05:30",
-        "headline": "New frontier AI models hit laptop size while AI solves deep math mystery",
-        "summary": "Open-source laptop-sized models arrive, a 72‑million‑parameter reasoning model launches, and AI cracks a famous math problem, though experts can’t verify the proof. AI also reshapes oncology nursing and education in…",
+        "created_at": "2026-12-28T06:30:44+05:30",
+        "headline": "Amazon may let Meta and OpenAI agents, while Saudi and India set AI rules",
+        "summary": "Amazon is considering letting Meta and OpenAI run shopping agents on its platform. Saudi Arabia and India also issue new AI policies, and chip makers Nvidia and Intel report hardware advances.",
         "items": [
           {
-            "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-            "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+            "title": "Amazon Could Open Door to Meta and OpenAI Shopping Agents",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGdzS3NfMl9rOUxmLUdoQTdaWTg2NkpZS3Y3c2trX1ZMVnZtdUIzUzZ5ZGplQ0k3ZmRIX0thejlsejVmRTlfVWlueGpobUtGY2F3MGEwMElwNE9UWEUwbWk1NzVmQTZDd0RpWmFtTW56eTJyWG5XVjl4bEcwS0d4UFQ5OC1uN19Pd2tzOWxuZm15ZHg1dS04SE40ZnA0SFE1TU5MVXhXcFBuY2VtOUdzNXRwX1E4Zw?oc=5",
+            "source": "PYMNTS.com",
+            "blurb": "Amazon may let Meta and OpenAI shopping agents operate on its site, expanding AI commerce",
+            "published": "2026-12-28T00:39:40+00:00"
+          },
+          {
+            "title": "Saudi AI-First policy for public bodies issued",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LalAwMnEyWVV6WkJjYjBRSVVQSjdWUGRKcVRLSWN2UzFSancyeG1EMUhWc3Q3WjRhTUJiNVdwSVNwd0NuYWJSeWdpWG90Ri1nbl9XVGVJVWV1Q1RjSi1kS0tnSFB2enlpWUwzR1RIV0NjU0ZaVWZsY0Noaw?oc=5",
+            "source": "CASRAI",
+            "blurb": "Saudi Arabia issues an AI‑First policy for public bodies, mandating AI use in government",
+            "published": "2026-12-28T00:34:51+00:00"
+          },
+          {
+            "title": "AI firms are not intermediaries, says Vaishnaw as India weighs new tech rules",
+            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdkVwYnVqdktubmNqQ1ByaEN2ZFRKNmRkZGYtcnVTVEZZQVVxZG9ybXJ3azFOZkFwNzFuODFCREFLaW1udXVJb3gtYUlqMWJJUlQwUjBDcld0cXI2Y3FFVExpZ1R4MjFPSkVobEg0RGNiRHBTVmp6U014b3dqVDM5VjAta3RsSzBDbDZnaC1TTTRxNDIzR0RrWHRjWkNaSmZQZGJiRzQ1TWV2MHFHbHJuc0NUTVdva3RyaElKc2k3ZTREZEVFMDRaUU9qc1hiS1ZvQ0pGOFFMUGtSX3JWN2N5YjN1TURQaXNmOE5SZ09QMkXSAfYBQVVfeXFMTlVtUU0zb29FN0o3Nm1oVWJRdGg4c0FkMDd1ekVpV1RrTGNEVV9WYW1kbUptTFBIUWEyY0xuYTdkUzd2VGZ4R2dCb2hHU3F4THFURVN1cWtXUTZmYmFRb05GYjd3dVBvdnFUQllZRHAwUmkycXdqTkpwUThRMkZRTjBRanMtVXV1ODE1TXFXcDF6REZCbmwwNkpENVRvX3dwSldjQmxhRUdJa1lRaGpfZ3RZaEJMekdQX3BlaWlRUEI1TFVHZFZfOTRaM0NhWVdpdTF3a0M3NFRfLXVONFpKQUxWdjVnclZ0TF9HbmtmMWQtcnlJTlVn?oc=5",
+            "source": "Livemint",
+            "blurb": "India's Vaishnaw says AI firms are not intermediaries as the country debates new tech rules",
+            "published": "2026-12-28T00:10:03+00:00"
+          },
+          {
+            "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+            "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
             "source": "Hacker News",
-            "blurb": "Laptop-sized open AI models debut, making powerful tools portable for developers and users.",
-            "published": "2026-12-26T16:19:19+00:00"
+            "blurb": "Nvidia's AI chips now consume 6–9% of global EUV lithography capacity, up from 1%",
+            "published": "2026-12-27T13:29:24+00:00"
           },
           {
-            "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-            "url": "https://github.com/CyberTofue/Superintelligence-1",
+            "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
             "source": "Hacker News",
-            "blurb": "Superintelligence 1 releases a 72.9 million‑parameter reasoning model, pushing frontier capabilities.",
-            "published": "2026-12-26T15:29:30+00:00"
+            "blurb": "Intel launches GPU D270, ready for evolving AI models, expanding its AI hardware lineup",
+            "published": "2026-12-27T04:46:00+00:00"
           },
           {
-            "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
-            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tcGIyRUJ3OWwtamszUk13YUkzNlBxcl9zZnZIampzYzhJSUw1aElkRE1yczUtRldEUTZfeHhKc0xyN2ZrdUhDWUJXZHVJWlpEU0xJVjlXWXMzX0c0YkZxd1VfT3lUWUVuUU9UZVBfcw?oc=5",
-            "source": "Science Daily",
-            "blurb": "AI solves a major math mystery, but the proof remains unintelligible to humans.",
-            "published": "2026-12-26T17:48:38+00:00"
-          },
-          {
-            "title": "ONS President Names AI the Defining 2026 Shift for Oncology Nurses",
-            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQTnpqam9LRFZ5bTQ0YUUwOTgxVGJhNEMtUXlvSG9NVE53OXVSb1FoYXIxX0dVVmI4Ml9PdVY2NUplbTgzWnZlcG5vM0MwT0sydGU5N0tiam9JZWVlZURVNW1VR3ZxVkF3N3ZuUFFvUXFoZXVRdF9IQ2EzdTFNNXJkc0NPNEE2N0NRdVd2MjlFMVdFOTZLazdtMnlTbG15bTZva3VHZw?oc=5",
-            "source": "Oncology Nursing News",
-            "blurb": "Oncology Nursing Society names AI the defining 2026 shift for oncology nurses.",
-            "published": "2026-12-26T19:16:16+00:00"
-          },
-          {
-            "title": "From AI learning to music, nurturing young talent in Bihar and Arunachal",
-            "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObjFFeFhPdXEwejNNV2ZabW9YS0lnT2RlRjJCeGgzaXRkcGZnamlqSjNKdXFJQ2lYNFdKY2hCZzI3Z0Vqc0hLb0thYXo3YlVpRW9mMjdBbk1oQ1NaaGNIanpsdjN0dERyT2szci1rMXVTNEU3N3BDVTlHeWJUdkV2b3AwTFBCWUhreDFHRkd3QjdwSEZqZEVOeGJLcmV3R1VSZ3llY043alBvSWotUU55MHpPVGFWeWI5dHRuSnpMNkREZWF1bnhNRUJZbmxVYWNPM2Z1ZllR?oc=5",
-            "source": "ANI News",
-            "blurb": "AI programs teach music and tech to youth in Bihar and Arunachal, nurturing talent.",
-            "published": "2026-12-26T17:52:00+00:00"
-          },
-          {
-            "title": "Pope Leo sounds alarm on artificial intelligence during Christmas message",
-            "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPUmJmZnpnTkg3b0ZxYWdXV2pOcnF4bUdvRGFyTFRQdWZLdDdsWEFaYk9WWl9Nd3BHaTNVQ1hCWDg5SnlrWEQtVGVCZ1hVOXc2ZDNldGZXYTNwRzVGVjlTZ2JLRnlCbS1ldGd6VjVUMzRIWHE1X3p5LTMzMzFMR19FWk5TSnhzWk1VSnAyR3U3Rk9KUG9GTGN3dkp5VnlDWTBCd2FPWU00cEtCQ0xLeDRHSkxDU1Z5aHNabHhCbnpZMlBDaVdXWGF5T29wd0czc1ZBY1ZBRGlXU1hBNVc3eS0xMXVheXNaV1p4cWtOYTdTV1NlWDg0UGRB?oc=5",
-            "source": "13newsnow.com",
-            "blurb": "Pope Leo warns that artificial intelligence poses moral and societal dangers in his Christmas message.",
-            "published": "2026-12-26T23:32:00+00:00"
+            "title": "AI debt insurance cost surges to record level",
+            "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+            "source": "Hacker News",
+            "blurb": "AI debt‑insurance costs hit a record surge, raising concerns for lenders",
+            "published": "2026-12-27T19:28:49+00:00"
           }
         ]
       }
