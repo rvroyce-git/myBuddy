@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:30:46+05:30",
+  "generated_at": "2026-12-28T07:00:14+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,44 +66,23 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-27T07:00:12+05:30",
-        "headline": "Major breaches hit payment services and crypto exchange, plus a security update",
-        "summary": "Nexi, Supré, and Coinbase suffered data or fund theft, while Orlando Health faced an AI-driven outage. Update Kali Linux for latest patches.",
+        "created_at": "2026-12-28T07:00:12+05:30",
+        "headline": "Two telecom breaches expose UK and Canadian customers' personal data",
+        "summary": "Vodafone breach may reveal bank details of up to 25,000 UK users; Rogers breach affects its internet and TV customers.",
         "items": [
           {
-            "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-            "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+            "title": "Vodafone data breach exposes banking details of some UK customers",
+            "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
             "source": "BleepingComputer",
-            "blurb": "Coinbase exploit led to $80 million crypto withdrawals; breach shows platform vulnerability.",
-            "published": "2026-12-26T15:32:34+00:00"
+            "blurb": "Vodafone breach exposes banking details; monitor UK accounts for unauthorized activity.",
+            "published": "2026-12-27T16:40:59+00:00"
           },
           {
-            "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
-            "url": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
-            "source": "The Hacker News",
-            "blurb": "Nexi breach exposed card data from ~42,000 transactions, including some CVVs.",
-            "published": "2026-12-26T08:47:44+00:00"
-          },
-          {
-            "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
-            "url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
-            "source": "The Hacker News",
-            "blurb": "WebRTC skimmer stole credit card info of over 32,000 Supré shoppers.",
-            "published": "2026-12-26T06:46:11+00:00"
-          },
-          {
-            "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
-            "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+            "title": "Rogers warns of data breach impacting internet and TV customers",
+            "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
             "source": "BleepingComputer",
-            "blurb": "Orlando Health IT systems taken offline by AI-powered ARTEX cyberattack.",
-            "published": "2026-12-26T16:49:38+00:00"
-          },
-          {
-            "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
-            "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
-            "source": "BleepingComputer",
-            "blurb": "Kali Linux 2026.4 released with security updates; users should upgrade.",
-            "published": "2026-12-26T14:31:40+00:00"
+            "blurb": "Rogers breach accesses internal system with customer info; watch for phishing attempts.",
+            "published": "2026-12-27T15:37:46+00:00"
           }
         ]
       }
