@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:00:14+05:30",
+  "generated_at": "2026-12-28T07:30:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -117,51 +117,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-25T07:30:07+05:30",
-        "headline": "New benchmarks aim to better evaluate AI agents across diverse tasks",
-        "summary": "Evaluation is expanding with fresh benchmarks that test agents, coding tools, research reconstruction, and ethical reasoning. These resources provide clearer performance signals for varied AI systems.",
+        "created_at": "2026-12-28T07:30:02+05:30",
+        "headline": "RAG advances boost efficiency, domain focus, and multimodal capabilities",
+        "summary": "Retrieval‑augmented generation combines external data with language models. New work improves long‑context handling, domain‑specific use, biomedical tutoring, multimodal memory, and evaluation benchmarks.",
         "items": [
           {
-            "title": "Ethereum Foundation Releases 'EthBench' AI Performance Benchmark, Scoring 17 Models",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkSXNvRTV2WHU3ZklDT1djMnBjcGxBN2FVZG9pMzVXbVVneEVnUGF4OVlFOWVzSlRiZ21tQ0RQNnpSRGtwN21RNy03b2VSS1V3cjluTFNlQkVhYUVaRWVKSEk2MHc5bUNweHJnWVZ3YVU3R3I5QkE?oc=5",
-            "source": "BigGo Finance",
-            "blurb": "EthBench benchmark evaluates 17 AI models on Ethereum-related tasks",
-            "published": "2026-12-24T08:05:00+00:00"
+            "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
+            "url": "https://arxiv.org/abs/2612.39410v1",
+            "source": "arXiv RAG",
+            "blurb": "E-LongRAG filters retrieved passages after search, keeping long context while cutting inference cost.",
+            "published": "2026-12-23T16:04:14+00:00"
           },
           {
-            "title": "The Harness: One Agent Harness for Anything that Acts",
-            "url": "https://arxiv.org/abs/2612.39739v1",
-            "source": "arXiv evaluation",
-            "blurb": "One Agent Harness unifies pixel-based agents under a single model for actions",
-            "published": "2026-12-23T18:52:51+00:00"
+            "title": "REFINE: RAG-based LLM Framework for Network Configuration",
+            "url": "https://arxiv.org/abs/2612.41101v1",
+            "source": "arXiv RAG",
+            "blurb": "REFINE applies RAG to network configuration, tailoring LLM output for specialized technical tasks.",
+            "published": "2026-12-24T15:11:43+00:00"
           },
           {
-            "title": "Einsia AI Open-Sources ProgramBench Pro to Evaluate Coding Agents' Ability to Build Real-World Software from Scratch",
-            "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNN252SVVuRTFSYVJicG1XV0JhcmFJajVsd01UU0Z1VlJVbVAzbmE4Q0dNS05qMkk5V1gtdXJqV2xiaF9kbTA3RUh1NW4wMEE4RjRsMkNzMWZqV212U1I1WXhSbHhhTm40RXhIdWl6R2kxOUxMRzRyMW41V0VkRksyZXlyWXNqR1NaMmhKazktNVNLdzJaYndjcFQtTU5fNnpjUUVTbExPeXFBekdnbWhwQV80c00wcVpNQ09VWWlreG5uQ2NwN2ZybEdNbmV3bEpuRkZlbmM4WVpVUXdXd05qUEg1bmk1aFk?oc=5",
-            "source": "Kosmo Online",
-            "blurb": "ProgramBench Pro benchmarks coding agents on building real software from scratch",
-            "published": "2026-12-23T13:21:17+00:00"
+            "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
+            "url": "https://arxiv.org/abs/2612.39217v1",
+            "source": "arXiv RAG",
+            "blurb": "BioBot uses RAG to answer biomedical questions, grounding answers in up‑to‑date literature.",
+            "published": "2026-12-23T14:40:28+00:00"
           },
           {
-            "title": "ResearchTree: Measuring the Research Horizon of Language Models",
-            "url": "https://arxiv.org/abs/2612.39702v1",
-            "source": "arXiv evaluation",
-            "blurb": "ResearchTree tests language models' ability to reconstruct research papers step by step",
-            "published": "2026-12-23T18:35:56+00:00"
+            "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+            "url": "https://arxiv.org/abs/2612.39079v1",
+            "source": "arXiv RAG",
+            "blurb": "Causal Hypergraph Memory adds higher‑order relations for multimodal, multilingual RAG agents.",
+            "published": "2026-12-23T13:21:44+00:00"
           },
           {
-            "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
-            "url": "https://arxiv.org/abs/2612.39637v1",
-            "source": "arXiv evaluation",
-            "blurb": "SPAR uses peer agreement to gauge vision-language model confidence and risk",
-            "published": "2026-12-23T18:03:57+00:00"
+            "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
+            "url": "https://arxiv.org/abs/2612.38955v1",
+            "source": "arXiv RAG",
+            "blurb": "DocLayout‑MM‑RAG Bench provides a benchmark for document‑structure RAG with provenance links.",
+            "published": "2026-12-23T12:11:58+00:00"
           },
           {
-            "title": "SIEVE: Schema-Adaptive Moral Evidence Selection for Large Language Models",
-            "url": "https://arxiv.org/abs/2612.39601v1",
-            "source": "arXiv evaluation",
-            "blurb": "SIEVE selects moral evidence schemas to improve LLM moral judgment consistency",
-            "published": "2026-12-23T17:45:10+00:00"
+            "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
+            "url": "https://arxiv.org/abs/2612.40836v1",
+            "source": "arXiv RAG",
+            "blurb": "TailNLG benchmarks verbalizing rare entities, helping RAG turn knowledge graphs into readable text.",
+            "published": "2026-12-24T11:46:06+00:00"
           }
         ]
       }
