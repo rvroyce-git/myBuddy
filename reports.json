@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:30:04+05:30",
+  "generated_at": "2026-12-28T08:00:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -231,37 +231,51 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-27T08:00:04+05:30",
-        "headline": "Google rolls out AI agents; Tradomate raises $2.5M; SolidCraft debuts open CAD",
-        "summary": "Google introduced Stitch Skills and Flow Agent to simplify coding and video creation. Indian fintech Tradomate closed a $2.5 million seed round, while SolidCraft launched an open‑source 3D CAD tool for developers.",
+        "created_at": "2026-12-28T08:00:04+05:30",
+        "headline": "New AI tools and browser launch, plus major funding rounds shake startup scene",
+        "summary": "Product Hunt launches include Tower of HN (reads HN comments), Blood Browser (tiny headless browser), Learning Loop Lab (AI diagrams) and whatthefuck.in (daily split charts). SiMa.ai lands LG‑backed Series C; Austrian…",
         "items": [
           {
-            "title": "Bengaluru's fintech startup Tradomate raises $2.5 million after winning SEBI broker licence",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWllYZjhwSVB2TEdnd29YNzJiV25aVjhXUjZWYVI2RWpReXpLTzMzNHI0elhLck1LZEhlVUNmbzNyQ21McVdOaWhhdm1WZHBkY1RtaFAwQmxGSHJBR3ljOTRmWERTRUVxcmRJcnNsT2FIZFNHaThQQXRKRFM5V1EtdEowTkhkb0U4N0h3NHVnVUJNeENtYTBSX3FEVFIzaXU2MGlPam82SWltWThxcTl1YXFpQXIyMWJLQ3BhTXk3YjRfWmExVFEyVkg0ZnBvc1px0gHQAUFVX3lxTE9aWVhmOHBJUHZMR2d3b1g3MmJXblpWOFdSNlZhUjZFalF5ektPMzM0cjR6WEtyTUtkSGVVQ2ZvM3JDbUxxV05paGF2bVZkcGRjVG1oUDBCbEZIckFHeWM5NGZYRFNFRXFyZElyc2xPYUhkU0dpOFBBdEpEUzlXUS10SjBOSGRvRTg3SHc0dWdVQk14Q21hMFJfcURUUjNpdTYwaU9qbzZJaW1ZOHFxOXVhcWlBcjIxYktDcGFNeTdiNF9aYTFUUTJWSDRmcG9zWnE?oc=5",
-            "source": "Indian Startup News",
-            "blurb": "Tradomate raised $2.5 million seed, gaining SEBI broker licence to expand fintech services.",
-            "published": "2026-12-26T12:25:06+00:00"
+            "title": "Tower of HN",
+            "url": "https://www.producthunt.com/products/tower-of-hn",
+            "source": "Product Hunt",
+            "blurb": "Tower of HN reads Hacker News comments aloud, letting users listen while browsing.",
+            "published": "2026-12-27T05:57:05+00:00"
           },
           {
-            "title": "Google Stitch Skills",
-            "url": "https://www.producthunt.com/products/stitch-by-google",
+            "title": "Blood Browser",
+            "url": "https://www.producthunt.com/products/blood-browser",
             "source": "Product Hunt",
-            "blurb": "Google Stitch Skills gives AI coding agents access to Google’s Stitch, boosting developer productivity.",
-            "published": "2026-12-25T19:48:52+00:00"
+            "blurb": "Blood Browser is a 26 MB headless browser built from scratch, enabling lightweight web automation.",
+            "published": "2026-12-27T04:13:34+00:00"
           },
           {
-            "title": "Google Flow Agent",
-            "url": "https://www.producthunt.com/products/google-flow",
+            "title": "Learning Loop Lab",
+            "url": "https://www.producthunt.com/products/learning-loop-lab",
             "source": "Product Hunt",
-            "blurb": "Google Flow Agent creates 60‑second videos with voice and music in a single chat.",
-            "published": "2026-12-25T12:39:59+00:00"
+            "blurb": "Learning Loop Lab offers AI‑generated moving diagrams, helping creators visualize concepts quickly.",
+            "published": "2026-12-26T18:28:51+00:00"
           },
           {
-            "title": "SolidCraft",
-            "url": "https://www.producthunt.com/products/solidcraft",
+            "title": "whatthefuck.in",
+            "url": "https://www.producthunt.com/products/whatthefuck-in",
             "source": "Product Hunt",
-            "blurb": "SolidCraft offers open‑source 3D CAD for developers and coding agents, enabling custom design workflows.",
-            "published": "2026-12-25T04:18:39+00:00"
+            "blurb": "whatthefuck.in posts a new daily chart cutting everyday items in half, a quirky data visual.",
+            "published": "2026-12-26T16:46:28+00:00"
+          },
+          {
+            "title": "LG Backs SiMa.ai’s $150M Series C, Amount Undisclosed",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1UaGYwbHRoUXMxbnNfamYta0hMbU16MmdvVkpmNVgyRi11dUVaSkhoWGxSTnNzMjk0TjFOV1hOUFp3cU1EZ29VYVRvRHZiUk1tR3c0WUZvdnNvelNyT1MtT0lwTHhOcmNoTFpDSWxsYVYxS3k2aEUycDlSZ0w?oc=5",
+            "source": "shattered.io",
+            "blurb": "SiMa.ai secured a Series C round backed by LG, signaling confidence in its AI chip platform.",
+            "published": "2026-12-28T01:48:53+00:00"
+          },
+          {
+            "title": "Austrian Start-Up Funding Doubles, Nearing 600 Million Euros With Fonio",
+            "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE44M1luQkVXdldyNFBYcHI3UXZHdnZIUlhoc0pfTkJVXzdpZU9aVEV1OU1rMXk3ZTd4SnlRVUU1SklqTkwyMVM5X2liU3BDdmlUM01COGluOUFrejB0ZkdCZEc3dFFZaUtFUTNZYzVYV3loN2pJMWVxVUF3?oc=5",
+            "source": "www.trendingtopics.eu",
+            "blurb": "Austrian startup funding approaches €600 million, boosted by Fonio, showing rapid ecosystem growth.",
+            "published": "2026-12-27T23:01:00+00:00"
           }
         ]
       }
