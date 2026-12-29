@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T01:00:01+05:30",
+  "generated_at": "2026-12-29T06:30:47+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-28T06:30:44+05:30",
-        "headline": "Amazon may let Meta and OpenAI agents, while Saudi and India set AI rules",
-        "summary": "Amazon is considering letting Meta and OpenAI run shopping agents on its platform. Saudi Arabia and India also issue new AI policies, and chip makers Nvidia and Intel report hardware advances.",
+        "created_at": "2026-12-29T06:30:44+05:30",
+        "headline": "Mistral AI breach forces credential reset amid rising AI security threats",
+        "summary": "Mistral AI disclosed a breach, prompting users to change passwords. Meanwhile, China reports a trojan targeting AI tools, India plans wider government AI use, and firms adjust hiring and legal practices.",
         "items": [
           {
-            "title": "Amazon Could Open Door to Meta and OpenAI Shopping Agents",
-            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNGdzS3NfMl9rOUxmLUdoQTdaWTg2NkpZS3Y3c2trX1ZMVnZtdUIzUzZ5ZGplQ0k3ZmRIX0thejlsejVmRTlfVWlueGpobUtGY2F3MGEwMElwNE9UWEUwbWk1NzVmQTZDd0RpWmFtTW56eTJyWG5XVjl4bEcwS0d4UFQ5OC1uN19Pd2tzOWxuZm15ZHg1dS04SE40ZnA0SFE1TU5MVXhXcFBuY2VtOUdzNXRwX1E4Zw?oc=5",
+            "title": "Mistral AI discloses breach, asks users to rotate credentials",
+            "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+            "source": "Hacker News",
+            "blurb": "Mistral AI reports a breach, urging users to rotate credentials immediately.",
+            "published": "2026-12-28T18:06:20+00:00"
+          },
+          {
+            "title": "8:00 36Kr Daily Briefing | China-Detected Trojan Virus Targeting AI Development Environments, \"Sheep a Sheep\" Listed as Person Subject to Execution With Official Response, Artificial Intelligence…",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56bmQxNDR4bERFcEhnYU5scmJORnRfODdaMHNwQ21EQUZCczB0V2I2RWNQZ3N3S0k1TkZIdXZidXEyTlE3NGNKbElrbHBOc2hGQ3Vv?oc=5",
+            "source": "Google News AI",
+            "blurb": "China detects a trojan virus targeting AI development environments, raising security concerns.",
+            "published": "2026-12-29T00:13:06+00:00"
+          },
+          {
+            "title": "Centre plans wider use of AI across government in 2027",
+            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRVB6MFFDWUtzWHdubnZKOXE3YlZ0VEdEYjZmV2pSdTZBUjJfZWxDaVh0Q2s4blhGdlBqTXR4Uk9lZldab243Zk5YcmlzWnhDaTd3R0I1UGFxMTBNSTB2eHVHVnI0bWtGNFVXUk1FYTV5NFJRei1fVjE2TV9zZTJneWxubVFzNC15QktpSGZwZEpCQ1ZiUlNwcE5GOTQ1VnJGZGZPSHRWbW12S1BuTmx2T04ySHVNYzZBV1JISzVTdUZSc3VJTVVxRkxLaXFsWEFOTzhZ0gHYAUFVX3lxTE5XanJSdHA5dDR1Q25MT3AyTm9aQ3JTYWRBUGVDSWp6eWVRbGNzZEZSZ1Jvbm1VQ2czdFpZQThQd0FMSG9iVFpERjR3dlAyQVlCeEtWSkZlUE9aVmVhX04tSko5VXRCWm43MlROWnJzTEQ4dWlDaW9OOXhZS01PMHlIcUowOWtxQ3l0eGpiR1JwcnNjZlFDRlFXMU5laWtieDhoU0N4dlc2RGNkN2JtLXhOa3BSQmQxeEJ4eENKU3FaZVhFQnlDWDBCX3ZmMmNxRnVpTzJocC1xTA?oc=5",
+            "source": "The Economic Times",
+            "blurb": "India's centre plans broader AI use across government services starting in 2027.",
+            "published": "2026-12-29T00:30:00+00:00"
+          },
+          {
+            "title": "AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers",
+            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORGU2SDF5S0J6V0FlczUwM1A1RFpqakVtOUhWM3NjLXQ3ekFpVVhhZUFjdzFxd0Y4S2w4cDhfT2FGNXJQeDhlUmtHUEN3WXF4Qm40SXM1WWU4ME0wemJ1dFZ1dnA2LW9zVFNfdVhydFZFdTJJckxqZ24yX1JJR1pnWC1RYmhza3JJbUxCMHZxVFVxaDNvOGRWVzBtWldJa2YyWm8zazVKZ3RnY2ZObGtHakhRMkVvd1FQYUdYeWI2Y0pYREFvSllV?oc=5",
             "source": "PYMNTS.com",
-            "blurb": "Amazon may let Meta and OpenAI shopping agents operate on its site, expanding AI commerce",
-            "published": "2026-12-28T00:39:40+00:00"
+            "blurb": "Tech companies say AI drives hiring fewer programmers and more senior managers.",
+            "published": "2026-12-29T00:24:43+00:00"
           },
           {
-            "title": "Saudi AI-First policy for public bodies issued",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9LalAwMnEyWVV6WkJjYjBRSVVQSjdWUGRKcVRLSWN2UzFSancyeG1EMUhWc3Q3WjRhTUJiNVdwSVNwd0NuYWJSeWdpWG90Ri1nbl9XVGVJVWV1Q1RjSi1kS0tnSFB2enlpWUwzR1RIV0NjU0ZaVWZsY0Noaw?oc=5",
-            "source": "CASRAI",
-            "blurb": "Saudi Arabia issues an AI‑First policy for public bodies, mandating AI use in government",
-            "published": "2026-12-28T00:34:51+00:00"
+            "title": "AI Is Changing Construction Disputes. Are We Keeping Up?",
+            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmd1SDRVRzBuX0ZVZkhCaEtJd0tiT2hodTdHOFZmM0ZmbEI3UWNmUGNwMWlSTExkaC1fTEFya29PS0NYcVE3elRLenQxMkZDWWozeU41YjdrYXhnTTVCcmFUMmIyT19VMFNteDhhRHEzU19iWUVXZDFNeGVYQU1DbDduSDUxMGt4cVRKSW9DWjdDNjVqcmxQM0FfbHFRZi1fWDNiWEN4UDB6OXY0SUstM2JHdlRwREt6ZExWc0RMd2hHV0duVmNDSkhQRk1GTDdM?oc=5",
+            "source": "Legal 500",
+            "blurb": "AI tools are reshaping how construction disputes are handled, prompting legal adaptation.",
+            "published": "2026-12-29T00:31:47+00:00"
           },
           {
-            "title": "AI firms are not intermediaries, says Vaishnaw as India weighs new tech rules",
-            "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQdkVwYnVqdktubmNqQ1ByaEN2ZFRKNmRkZGYtcnVTVEZZQVVxZG9ybXJ3azFOZkFwNzFuODFCREFLaW1udXVJb3gtYUlqMWJJUlQwUjBDcld0cXI2Y3FFVExpZ1R4MjFPSkVobEg0RGNiRHBTVmp6U014b3dqVDM5VjAta3RsSzBDbDZnaC1TTTRxNDIzR0RrWHRjWkNaSmZQZGJiRzQ1TWV2MHFHbHJuc0NUTVdva3RyaElKc2k3ZTREZEVFMDRaUU9qc1hiS1ZvQ0pGOFFMUGtSX3JWN2N5YjN1TURQaXNmOE5SZ09QMkXSAfYBQVVfeXFMTlVtUU0zb29FN0o3Nm1oVWJRdGg4c0FkMDd1ekVpV1RrTGNEVV9WYW1kbUptTFBIUWEyY0xuYTdkUzd2VGZ4R2dCb2hHU3F4THFURVN1cWtXUTZmYmFRb05GYjd3dVBvdnFUQllZRHAwUmkycXdqTkpwUThRMkZRTjBRanMtVXV1ODE1TXFXcDF6REZCbmwwNkpENVRvX3dwSldjQmxhRUdJa1lRaGpfZ3RZaEJMekdQX3BlaWlRUEI1TFVHZFZfOTRaM0NhWVdpdTF3a0M3NFRfLXVONFpKQUxWdjVnclZ0TF9HbmtmMWQtcnlJTlVn?oc=5",
-            "source": "Livemint",
-            "blurb": "India's Vaishnaw says AI firms are not intermediaries as the country debates new tech rules",
-            "published": "2026-12-28T00:10:03+00:00"
-          },
-          {
-            "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-            "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-            "source": "Hacker News",
-            "blurb": "Nvidia's AI chips now consume 6–9% of global EUV lithography capacity, up from 1%",
-            "published": "2026-12-27T13:29:24+00:00"
-          },
-          {
-            "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-            "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-            "source": "Hacker News",
-            "blurb": "Intel launches GPU D270, ready for evolving AI models, expanding its AI hardware lineup",
-            "published": "2026-12-27T04:46:00+00:00"
-          },
-          {
-            "title": "AI debt insurance cost surges to record level",
-            "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-            "source": "Hacker News",
-            "blurb": "AI debt‑insurance costs hit a record surge, raising concerns for lenders",
-            "published": "2026-12-27T19:28:49+00:00"
+            "title": "AI in 2026: Promise meets peril amid market, safety and security risks - Technology News",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVM4Q0JiZXY5NXJtd3M4SDJPNHNsUXRUZFdJWG9rNXVpb3cwa1BUUEtscklTTlhSLTBydFg4Szg2RVMtM0JyVHY1aThqLU4yODAzb3dwZHA5My1qOWRCdkI2YzFyN2J6LVpRdk9ZMXJ3MUFnV1JTdjNaZXFaRlNlMVNabmx1RGZSV3hFOFloeVVZdnVqV2ZZVU1YcG1TNXlTQUJIWHczVkozM1JNbExfUENwODFrN29iREdhWTdUbkpSem10?oc=5",
+            "source": "Financial Express",
+            "blurb": "2026 outlook notes AI market growth but warns of safety and security risks.",
+            "published": "2026-12-29T00:49:04+00:00"
           }
         ]
       }
