@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:00:05+05:30",
+  "generated_at": "2026-12-29T08:15:03+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -309,23 +309,23 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-28T08:15:02+05:30",
-        "headline": "Two new open-source AI models for speech and multimodal tasks trend on Hugging Face",
-        "summary": "TelegramMessenger released TinyASR for automatic speech recognition, while inclusionAI introduced Ling-3.3-flash for image-text-to-text generation. Both are gaining attention on Hugging Face.",
+        "created_at": "2026-12-29T08:15:01+05:30",
+        "headline": "New open-source AI models for image-to-text and speech emerge",
+        "summary": "Tencent released an image‑text‑to‑text model, while Neuphonic launched a compact text‑to‑speech system.",
         "items": [
           {
-            "title": "inclusionAI/Ling-3.3-flash",
-            "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+            "title": "tencent/Hy4.1-flash",
+            "url": "https://huggingface.co/tencent/Hy4.1-flash",
             "source": "Hugging Face Trending",
-            "blurb": "Ling-3.3-flash: image-text-to-text model, trending for multimodal generation.",
-            "published": "2026-12-24T06:30:25+00:00"
+            "blurb": "Tencent’s Hy4.1‑flash converts images and text into textual output, enabling multimodal queries.",
+            "published": "2026-12-22T12:27:47+00:00"
           },
           {
-            "title": "TelegramMessenger/TinyASR",
-            "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+            "title": "neuphonic/neutts-mini-1",
+            "url": "https://huggingface.co/neuphonic/neutts-mini-1",
             "source": "Hugging Face Trending",
-            "blurb": "TinyASR: speech-to-text model for automatic speech recognition, gaining likes.",
-            "published": "2026-12-17T03:48:21+00:00"
+            "blurb": "Neuphonic’s neutts‑mini‑1 generates speech from text, offering a lightweight voice solution.",
+            "published": "2026-12-15T14:57:55+00:00"
           }
         ]
       }
