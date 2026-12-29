@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:30:06+05:30",
+  "generated_at": "2026-12-29T07:45:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -202,51 +202,44 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-26T07:45:03+05:30",
-        "headline": "AI agents aim to self‑improve, edit worlds, and build smarter tools",
-        "summary": "New papers explore how AI agents can refine their own code, edit virtual scenes without training, and be evaluated on evolving game tasks. Others compare vision‑action models and propose faster photorealistic rendering.",
+        "created_at": "2026-12-29T07:45:03+05:30",
+        "headline": "New AI papers tackle speed, memory, and reliability for real‑time and large‑scale models",
+        "summary": "Researchers propose methods to cut latency, shrink memory use, and fix hardware inconsistencies, aiming to make AI systems faster, larger, and more dependable.",
         "items": [
           {
-            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-            "url": "https://huggingface.co/papers/2612.41450",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "RSIBench studies whether AI agents can iteratively improve their own prompting and tool‑use harnesses.",
-            "published": "2026-12-23T19:00:00+00:00"
-          },
-          {
-            "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
-            "url": "https://arxiv.org/abs/2612.41455v1",
+            "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
+            "url": "https://arxiv.org/abs/2612.41976v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "WorldShop lets users edit already‑generated parts of an AI‑created 3D world without retraining the model.",
-            "published": "2026-12-24T18:59:54+00:00"
+            "blurb": "Pairing fast small models with slower planners via asymmetric self‑play reduces real‑time latency",
+            "published": "2026-12-25T09:11:00+00:00"
           },
           {
-            "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-            "url": "https://huggingface.co/papers/2612.41291",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "3DGameAgentBench evaluates coding agents that build games, testing how they handle changing requirements over dialogue.",
-            "published": "2026-12-23T19:00:00+00:00"
-          },
-          {
-            "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-            "url": "https://arxiv.org/abs/2612.41454v1",
+            "title": "ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving",
+            "url": "https://arxiv.org/abs/2612.41967v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "WAM Beats VLA compares vision‑language‑action models to world‑action models using matched backbones to isolate…",
-            "published": "2026-12-24T18:59:52+00:00"
+            "blurb": "Elastic sharing of expert weights and KV state frees GPU memory for more active experts",
+            "published": "2026-12-25T09:02:38+00:00"
           },
           {
-            "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-            "url": "https://huggingface.co/papers/2612.31967",
+            "title": "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
+            "url": "https://arxiv.org/abs/2612.41960v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Latency‑aware plan prefetching and re‑grounding lets hierarchical robot agents avoid stale plans",
+            "published": "2026-12-25T08:52:16+00:00"
+          },
+          {
+            "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+            "url": "https://huggingface.co/papers/2612.41334",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Organizational AGI proposes AI systems that form lasting, self‑evolving groups, mirroring human organizations.",
+            "blurb": "NumericBridge identifies and mitigates GPU‑NPU prediction differences, easing large‑model deployment",
             "published": "2026-12-23T19:00:00+00:00"
           },
           {
-            "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-            "url": "https://huggingface.co/papers/2612.41443",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "PixRenderer offers a fast, VAE‑free method to turn game engine output into photorealistic video streams.",
-            "published": "2026-12-23T19:00:00+00:00"
+            "title": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
+            "url": "https://arxiv.org/abs/2612.41959v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Token‑level calibrated adaptive decoding speeds diffusion language models by reducing denoising steps",
+            "published": "2026-12-25T08:51:49+00:00"
           }
         ]
       }
