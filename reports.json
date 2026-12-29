@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T07:00:16+05:30",
+  "generated_at": "2026-12-29T07:30:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -145,51 +145,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-28T07:30:02+05:30",
-        "headline": "RAG advances boost efficiency, domain focus, and multimodal capabilities",
-        "summary": "Retrieval‑augmented generation combines external data with language models. New work improves long‑context handling, domain‑specific use, biomedical tutoring, multimodal memory, and evaluation benchmarks.",
+        "created_at": "2026-12-29T07:30:05+05:30",
+        "headline": "AI agents are evolving to plan, improve themselves, and control robots",
+        "summary": "Agents now use scene‑graph abstractions to understand worlds, can self‑improve their toolkits, and are being applied to robot manipulation and cloud services.",
         "items": [
           {
-            "title": "E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation",
-            "url": "https://arxiv.org/abs/2612.39410v1",
-            "source": "arXiv RAG",
-            "blurb": "E-LongRAG filters retrieved passages after search, keeping long context while cutting inference cost.",
-            "published": "2026-12-23T16:04:14+00:00"
+            "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
+            "url": "https://arxiv.org/abs/2612.41457v1",
+            "source": "arXiv agents",
+            "blurb": "Scene graphs become world‑state abstractions, letting agents plan actions across changing views.",
+            "published": "2026-12-24T18:59:57+00:00"
           },
           {
-            "title": "REFINE: RAG-based LLM Framework for Network Configuration",
-            "url": "https://arxiv.org/abs/2612.41101v1",
-            "source": "arXiv RAG",
-            "blurb": "REFINE applies RAG to network configuration, tailoring LLM output for specialized technical tasks.",
-            "published": "2026-12-24T15:11:43+00:00"
+            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+            "url": "https://arxiv.org/abs/2612.41450v1",
+            "source": "arXiv agents",
+            "blurb": "RSIBench explores agents recursively improving their own toolkits for better performance.",
+            "published": "2026-12-24T18:59:37+00:00"
           },
           {
-            "title": "BioBot: An AI-Powered, Retrieval-Augmented Question-Answering System for Evidence-Grounded Biomedical Learning",
-            "url": "https://arxiv.org/abs/2612.39217v1",
-            "source": "arXiv RAG",
-            "blurb": "BioBot uses RAG to answer biomedical questions, grounding answers in up‑to‑date literature.",
-            "published": "2026-12-23T14:40:28+00:00"
+            "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+            "url": "https://arxiv.org/abs/2612.41437v1",
+            "source": "arXiv agents",
+            "blurb": "RUA‑R1 scales reinforcement learning across simulators, enabling robot agents to learn manipulation without demos.",
+            "published": "2026-12-24T18:58:11+00:00"
           },
           {
-            "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
-            "url": "https://arxiv.org/abs/2612.39079v1",
-            "source": "arXiv RAG",
-            "blurb": "Causal Hypergraph Memory adds higher‑order relations for multimodal, multilingual RAG agents.",
-            "published": "2026-12-23T13:21:44+00:00"
+            "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
+            "url": "https://arxiv.org/abs/2612.41434v1",
+            "source": "arXiv agents",
+            "blurb": "ProDigi aims for dexterous robot manipulation using agentic policies that adapt via vision.",
+            "published": "2026-12-24T18:57:01+00:00"
           },
           {
-            "title": "DocLayout-MM-RAG Bench: A Provenance-Linked Benchmark for Document-Structure Representation, Supporting-Evidence Retrieval, and Answer Generation",
-            "url": "https://arxiv.org/abs/2612.38955v1",
-            "source": "arXiv RAG",
-            "blurb": "DocLayout‑MM‑RAG Bench provides a benchmark for document‑structure RAG with provenance links.",
-            "published": "2026-12-23T12:11:58+00:00"
+            "title": "Amazon Bedrock Managed Agents for OpenAI Enters Preview",
+            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zQ28wNmYwcG1UWnJIck5XWmpCb05FTl9TWU9fWDhucHNUa3FqUU5iYm9BUDRiTjJnLWtEVkhOZDhMYVRfcnphbVYyMTBTbFpoaVZxVlZmanhKM09keDdGOUZod2YyUVNWOXBnWDlTQjlBRmZwMkFHNQ?oc=5",
+            "source": "Emergent",
+            "blurb": "Amazon Bedrock launches managed OpenAI agents, offering easy integration for developers.",
+            "published": "2026-12-29T00:58:21+00:00"
           },
           {
-            "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
-            "url": "https://arxiv.org/abs/2612.40836v1",
-            "source": "arXiv RAG",
-            "blurb": "TailNLG benchmarks verbalizing rare entities, helping RAG turn knowledge graphs into readable text.",
-            "published": "2026-12-24T11:46:06+00:00"
+            "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+            "url": "https://arxiv.org/abs/2612.41435v1",
+            "source": "arXiv agents",
+            "blurb": "Ramulus coordinates multiple agents to pursue long‑term research questions from idea to closure.",
+            "published": "2026-12-24T18:57:07+00:00"
           }
         ]
       }
