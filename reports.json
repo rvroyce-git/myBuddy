@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:30:47+05:30",
+  "generated_at": "2026-12-29T07:00:16+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,23 +66,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-28T07:00:12+05:30",
-        "headline": "Two telecom breaches expose UK and Canadian customers' personal data",
-        "summary": "Vodafone breach may reveal bank details of up to 25,000 UK users; Rogers breach affects its internet and TV customers.",
+        "created_at": "2026-12-29T07:00:14+05:30",
+        "headline": "Critical exploits hit SonicWall, HaloPSA, and Python packages—patch and stay vigilant",
+        "summary": "CISA flags actively exploited flaws in SonicWall appliances and Movable Type, while zero‑day attacks target self‑hosted HaloPSA. Malicious PyPI and npm packages also pose fresh credential‑stealing risks.",
         "items": [
           {
-            "title": "Vodafone data breach exposes banking details of some UK customers",
-            "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-            "source": "BleepingComputer",
-            "blurb": "Vodafone breach exposes banking details; monitor UK accounts for unauthorized activity.",
-            "published": "2026-12-27T16:40:59+00:00"
+            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "source": "CISA Advisories",
+            "blurb": "CISA adds three actively exploited CVEs, including SonicWall SMA1000 auth bypass—apply vendor patches now.",
+            "published": "2026-12-28T12:00:00+00:00"
           },
           {
-            "title": "Rogers warns of data breach impacting internet and TV customers",
-            "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+            "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+            "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
             "source": "BleepingComputer",
-            "blurb": "Rogers breach accesses internal system with customer info; watch for phishing attempts.",
-            "published": "2026-12-27T15:37:46+00:00"
+            "blurb": "HaloPSA self‑hosted servers face zero‑day code execution; users should go offline and patch immediately.",
+            "published": "2026-12-28T19:59:35+00:00"
+          },
+          {
+            "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+            "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+            "source": "The Hacker News",
+            "blurb": "Backdoored adalflow 1.1/x releases on PyPI deliver credential stealer that survives uninstall—avoid installing.",
+            "published": "2026-12-28T16:09:24+00:00"
+          },
+          {
+            "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
+            "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+            "source": "The Hacker News",
+            "blurb": "CryRaster hides a 64 MB Windows RAT in npm package SVG logos—do not install those packages.",
+            "published": "2026-12-28T16:04:50+00:00"
+          },
+          {
+            "title": "Japan suspends some online services after My Number Portal breach",
+            "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+            "source": "BleepingComputer",
+            "blurb": "Japan’s My Number portal breach exposed 300,000 records; monitor for phishing attempts.",
+            "published": "2026-12-28T22:51:08+00:00"
+          },
+          {
+            "title": "Mistral AI discloses breach, asks users to rotate credentials",
+            "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+            "source": "BleepingComputer",
+            "blurb": "Mistral AI breach forces credential rotation for Vibe sandbox users—reset passwords now.",
+            "published": "2026-12-28T15:45:22+00:00"
           }
         ]
       }
