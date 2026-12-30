@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:00:17+05:30",
+  "generated_at": "2026-12-30T07:15:19+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -123,16 +123,30 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-27T07:15:17+05:30",
-        "headline": "Claude AI marketing toolkit surges with 4,444 new stars",
-        "summary": "coreyhaines31/marketingskills offers JavaScript tools for CRO, copywriting, SEO, and growth engineering for Claude code and AI agents. It’s trending after gaining 4,444 stars, now at 68,664 total.",
+        "created_at": "2026-12-30T07:15:17+05:30",
+        "headline": "AI tools surge: top GitHub repos see hundreds of new stars",
+        "summary": "Hermes‑Agent, Archify, and RAGFlow each added over 400 stars, showing strong interest in AI agents, diagramming and retrieval‑augmented generation.",
         "items": [
           {
-            "title": "coreyhaines31/marketingskills",
-            "url": "https://github.com/coreyhaines31/marketingskills",
+            "title": "NousResearch/hermes-agent",
+            "url": "https://github.com/NousResearch/hermes-agent",
             "source": "GitHub Trending",
-            "blurb": "Marketing toolkit for Claude AI agents, helps CRO, copywriting, SEO; trending with 4,444 new stars",
-            "published": "2026-12-25T20:59:32+00:00"
+            "blurb": "Hermes‑Agent, a Python AI assistant, gained 549 stars; useful for developers building adaptable agents.",
+            "published": "2026-12-30T01:43:47+00:00"
+          },
+          {
+            "title": "tt-a1i/archify",
+            "url": "https://github.com/tt-a1i/archify",
+            "source": "GitHub Trending",
+            "blurb": "Archify turns ideas or code into interactive diagrams, earned 405 stars; helps engineers visualize projects quickly.",
+            "published": "2026-12-29T20:57:50+00:00"
+          },
+          {
+            "title": "infiniflow/ragflow",
+            "url": "https://github.com/infiniflow/ragflow",
+            "source": "GitHub Trending",
+            "blurb": "RAGFlow, a Go‑based RAG engine, added 415 stars; serves AI teams needing searchable context databases.",
+            "published": "2026-12-30T01:44:38+00:00"
           }
         ]
       }
