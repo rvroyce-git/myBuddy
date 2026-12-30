@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:15:19+05:30",
+  "generated_at": "2026-12-30T07:30:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -159,51 +159,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-29T07:30:05+05:30",
-        "headline": "AI agents are evolving to plan, improve themselves, and control robots",
-        "summary": "Agents now use scene‑graph abstractions to understand worlds, can self‑improve their toolkits, and are being applied to robot manipulation and cloud services.",
+        "created_at": "2026-12-30T07:30:04+05:30",
+        "headline": "Fine‑tuning advances boost capacity but expose new risks and trade‑offs",
+        "summary": "New methods let fine‑tuning scale beyond GPU limits and improve tasks, yet studies show higher scores can hide lower answer accuracy, reveal hidden rewards, risk data leakage, and affect downstream systems.",
         "items": [
           {
-            "title": "Rethinking Scene Graphs in the Foundation Model Era: From Visual Relations to World-State Abstractions",
-            "url": "https://arxiv.org/abs/2612.41457v1",
-            "source": "arXiv agents",
-            "blurb": "Scene graphs become world‑state abstractions, letting agents plan actions across changing views.",
-            "published": "2026-12-24T18:59:57+00:00"
+            "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+            "url": "https://arxiv.org/abs/2612.45385v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "LexA introduces a CPU‑resident adapter, expanding fine‑tuning capacity without extra GPU memory.",
+            "published": "2026-12-28T18:59:05+00:00"
           },
           {
-            "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-            "url": "https://arxiv.org/abs/2612.41450v1",
-            "source": "arXiv agents",
-            "blurb": "RSIBench explores agents recursively improving their own toolkits for better performance.",
-            "published": "2026-12-24T18:59:37+00:00"
+            "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+            "url": "https://arxiv.org/abs/2612.45380v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Fine‑tuning Gemma 2 2B raises benchmark joint success but reduces extracted‑answer accuracy on GSM8K.",
+            "published": "2026-12-28T18:58:01+00:00"
           },
           {
-            "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
-            "url": "https://arxiv.org/abs/2612.41437v1",
-            "source": "arXiv agents",
-            "blurb": "RUA‑R1 scales reinforcement learning across simulators, enabling robot agents to learn manipulation without demos.",
-            "published": "2026-12-24T18:58:11+00:00"
+            "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
+            "url": "https://arxiv.org/abs/2612.45376v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Checkpoint copies saved during reinforcement learning let researchers uncover what the model was truly rewarded for.",
+            "published": "2026-12-28T18:56:44+00:00"
           },
           {
-            "title": "ProDigi: Towards Generalized Dexterous Manipulation with Agentic Policies",
-            "url": "https://arxiv.org/abs/2612.41434v1",
-            "source": "arXiv agents",
-            "blurb": "ProDigi aims for dexterous robot manipulation using agentic policies that adapt via vision.",
-            "published": "2026-12-24T18:57:01+00:00"
+            "title": "LARGE-TRE: Robot Task Planning with Behavior Trees through Large Language Model Fine-Tuning and Genetic Programming",
+            "url": "https://arxiv.org/abs/2612.45266v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "LARGE‑TRE combines fine‑tuned LLMs with genetic programming to generate robot task plans quickly.",
+            "published": "2026-12-28T17:59:54+00:00"
           },
           {
-            "title": "Amazon Bedrock Managed Agents for OpenAI Enters Preview",
-            "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zQ28wNmYwcG1UWnJIck5XWmpCb05FTl9TWU9fWDhucHNUa3FqUU5iYm9BUDRiTjJnLWtEVkhOZDhMYVRfcnphbVYyMTBTbFpoaVZxVlZmanhKM09keDdGOUZod2YyUVNWOXBnWDlTQjlBRmZwMkFHNQ?oc=5",
-            "source": "Emergent",
-            "blurb": "Amazon Bedrock launches managed OpenAI agents, offering easy integration for developers.",
-            "published": "2026-12-29T00:58:21+00:00"
+            "title": "What a Compressed Model Reveals About Its Owner's Private Data",
+            "url": "https://arxiv.org/abs/2612.45198v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Neuron absorption compression after fine‑tuning can expose private data from the original model.",
+            "published": "2026-12-28T17:27:59+00:00"
           },
           {
-            "title": "Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
-            "url": "https://arxiv.org/abs/2612.41435v1",
-            "source": "arXiv agents",
-            "blurb": "Ramulus coordinates multiple agents to pursue long‑term research questions from idea to closure.",
-            "published": "2026-12-24T18:57:07+00:00"
+            "title": "When CTC With Shallow N-Gram Fusion Outscores TDT: A Case Study in Vietnamese Speech Recognition",
+            "url": "https://arxiv.org/abs/2612.45150v1",
+            "source": "arXiv fine-tuning",
+            "blurb": "Adding shallow n‑gram fusion during fine‑tuning lets a CTC speech model outperform a transducer head.",
+            "published": "2026-12-28T16:59:53+00:00"
           }
         ]
       }
