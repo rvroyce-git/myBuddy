@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:45:04+05:30",
+  "generated_at": "2026-12-30T08:00:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -273,51 +273,37 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-29T08:00:04+05:30",
-        "headline": "NFL stars back $84 M football safety startup VICIS",
-        "summary": "Product launches this week include a meeting‑note app, an embroidery tool, and a beat‑manager for macOS. Funding highlights are a $84 M football‑safety round, a pre‑seed healthtech raise, and ₹135 Crore Series C for…",
+        "created_at": "2026-12-30T08:00:03+05:30",
+        "headline": "Physical Intelligence raises $1.5B while new dev tools launch on Product Hunt",
+        "summary": "Physical Intelligence secured a massive $1.5 billion round, and three developer‑focused products debuted.",
         "items": [
           {
-            "title": "Aaron Rodgers backed an $84,000,000 football safety startup alongside Russell Wilson, supporting VICIS’ e",
-            "url": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQWFFjSHBRSTRXQV9OSVk3ZTJWVTQzWlpyZG43UkpnVUhoTURldm9sS1ZwOUdUVERZd0tWd2JoN3ZKUGtWQnNGOVU1cmVuZnc5S1dmRkV2aGdzQmNpd0d2NXUyZ2FpVmhNSVllUFdockppamljX1djWmVpTXlCcVFITy1zaWg1Ul9zbHlpbjFEdEduRzlya3B0MVRJQkdtWVFXOWhNU05vQmFMMFhQUUpFQXNsNkJwY0tJakZkOVV2dTc5MUJiYlcxamxvZFpraTJ1WExMYkRSbGV5cGEtbFZuSGZvSjhCeWhGQzBTb1k2NGctTFRmbHlNOTJRbDJOOXFhR1VidWh4Z0o1U1doZ2NIWUwzS0JldjVpSDJBNzRBSktFa3JWQ0Y5enpJMFJYQzc3dGhxLVllSmdTRzFvRkpfZE13bVpNazRXRUhtYmxWVkcwVXBDdm9ZeUlKcUdWc2V0MVhMbE5kZlNrMkUxYUHSAfMCQVVfeXFMTU1YYUloOWYwRXEtXzhUNWRRWFhZTmxYMjRoZE5JdDBoaV9VOUtQUklQQXRZcEhuRW1tUzUybUJuVU4ydUVQOXY2d0hNOENzeHlhWG03OWtVZi1ocUoxcm9xSGpjcURyRkF4aDhiSDBCcm9aOFlrSVV3TUQwUzlOY25BVlAyVnhyaEFubDdKQkRia1FLOXI1elJtSkZfT0VLQW9ZOGQwQ0VEbEdlRWx0T3ZGSUl2SWVvU2J1dzFTRWpfcUdKbEJEZWFBTEVTYTRPLUJFdExSLS1EWDVfc2I1VFBidHdueWlNVFNhRVkzRVliWUF3MHB2NWVoWHJMV3lnU2ZkcW9QVDBtNXJPTFZHYUcyR3hPdTN3amJqaFAwNm4yOGVBa09ER1VnSC1HckRNeVcydEM3ZkJGYi0wa1gteGtSbGJiWWRrcW5fWXhCbGRGb0R0bjZhZ2FiOGF0VEFBNWZHQzBQZEptRURlT3VoWVdXS2s?oc=5",
-            "source": "The Times of India",
-            "blurb": "$84 M football safety startup backed by Aaron Rodgers and Russell Wilson to protect players.",
-            "published": "2026-12-28T15:00:00+00:00"
+            "title": "Physical Intelligence Raises $1.5 Billion in Funding Round",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DUzFGX1RrN3lPQV8yOWhUdGpFTEZoSHhkaldYY1p6ZnllaTZXSEJBNFVsVGdFWW9EMl9sOTlrNTRuY2ljdDJyeGVMb3Fac1dwdFlNam1lWjQ?oc=5",
+            "source": "TOKENPOST",
+            "blurb": "Physical Intelligence raised $1.5 billion, boosting its AI hardware ambitions.",
+            "published": "2026-12-30T00:28:00+00:00"
           },
           {
-            "title": "Zouk Raises ₹135 Crore in Series C Funding Led by Tata Capital Growth Fund",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ0g5SEdSQWkwLXlKaU5ZX3BmNVh3Q21EUVZwYkFmT1gtZTJ1UEZOOVBNbEs3VGZvS0IwVWY5RENTVlVCZ1d5dFNacXF2UVZraG55OExzcFJDdDVzeEVqTTIweHUtVnRSeW8wa3planpiZ3MtVmZ5SEc1ME45RUVJZ3pjbnBVczliejA0d0JVeERXSGNBWS1TMUloRG5JbDFkUGFwSDZ1WFk0UWU5VVM0X0liMDlzSWVqdGczMlhqeGtZMVdZWU5LeA?oc=5",
-            "source": "Indian Startup Times",
-            "blurb": "Zouk raised ₹135 Crore Series C funding led by Tata Capital Growth Fund.",
-            "published": "2026-12-28T14:10:32+00:00"
-          },
-          {
-            "title": "Saudi Healthtech wafi health Closes Pre-Seed Round as Revenue Grows Fivefold",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkEybzB3VnJJTVhhX0tad3dRWVJzWXEwUHI1RTk4YTJzbVJtR0t4RzhWdE9GOTBKUkdYZ3Rwcl9ZLXRvNG1iUGNCZG1zdENSNldqaW0yY1pJQnpZRGZrTVF0N2NlZnkzakNraTMwRWpvVjBMbkxPVGxiNXhENUtGSTVTMVRiRjNEak9FZjBrbjR6Q0NiNlc4ME93bWlmN0ZmencxMWZn?oc=5",
-            "source": "Arageek",
-            "blurb": "wafi health closed pre‑seed round as revenue grew fivefold, advancing Saudi healthtech.",
-            "published": "2026-12-28T15:25:15+00:00"
-          },
-          {
-            "title": "Willow Notetaker for iOS",
-            "url": "https://www.producthunt.com/products/willow-voice",
+            "title": "Trinkets",
+            "url": "https://www.producthunt.com/products/trinkets",
             "source": "Product Hunt",
-            "blurb": "Willow Notetaker for iOS lets users capture meeting notes on the go.",
-            "published": "2026-12-28T06:49:33+00:00"
+            "blurb": "Trinkets offers tiny animated SVG illustrations for designers needing lightweight graphics.",
+            "published": "2026-12-29T07:28:34+00:00"
           },
           {
-            "title": "ZigZag",
-            "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+            "title": "Andromedus",
+            "url": "https://www.producthunt.com/products/andromedus",
             "source": "Product Hunt",
-            "blurb": "ZigZag provides modern machine‑embroidery tools for designers seeking faster creation.",
-            "published": "2026-12-28T06:19:57+00:00"
+            "blurb": "Andromedus provides an open‑source realtime TypeScript database for developers building fast apps.",
+            "published": "2026-12-29T07:27:25+00:00"
           },
           {
-            "title": "Grind",
-            "url": "https://www.producthunt.com/products/grind-4",
+            "title": "Nuko",
+            "url": "https://www.producthunt.com/products/nuko",
             "source": "Product Hunt",
-            "blurb": "Grind is a macOS app for organizing beats and loops efficiently.",
-            "published": "2026-12-27T22:42:07+00:00"
+            "blurb": "Nuko is a browser‑based motion design tool that leverages AI for quick animations.",
+            "published": "2026-12-29T06:38:25+00:00"
           }
         ]
       }
