@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:00:04+05:30",
+  "generated_at": "2026-12-30T08:15:02+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -316,23 +316,16 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-29T08:15:01+05:30",
-        "headline": "New open-source AI models for image-to-text and speech emerge",
-        "summary": "Tencent released an image‑text‑to‑text model, while Neuphonic launched a compact text‑to‑speech system.",
+        "created_at": "2026-12-30T08:15:01+05:30",
+        "headline": "New open-source text-to-video model MAGI-2 gains attention",
+        "summary": "sand-ai released MAGI-2, a text-to-video model on Hugging Face. It has attracted 80 downloads and over 500 likes.",
         "items": [
           {
-            "title": "tencent/Hy4.1-flash",
-            "url": "https://huggingface.co/tencent/Hy4.1-flash",
+            "title": "sand-ai/MAGI-2",
+            "url": "https://huggingface.co/sand-ai/MAGI-2",
             "source": "Hugging Face Trending",
-            "blurb": "Tencent’s Hy4.1‑flash converts images and text into textual output, enabling multimodal queries.",
-            "published": "2026-12-22T12:27:47+00:00"
-          },
-          {
-            "title": "neuphonic/neutts-mini-1",
-            "url": "https://huggingface.co/neuphonic/neutts-mini-1",
-            "source": "Hugging Face Trending",
-            "blurb": "Neuphonic’s neutts‑mini‑1 generates speech from text, offering a lightweight voice solution.",
-            "published": "2026-12-15T14:57:55+00:00"
+            "blurb": "MAGI-2: text-to-video model, trending on Hugging Face with 80 downloads and 524 likes",
+            "published": "2026-12-20T10:55:29+00:00"
           }
         ]
       }
