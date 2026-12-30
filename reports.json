@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:00:06+05:30",
+  "generated_at": "2026-12-30T06:30:47+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,51 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-29T06:30:44+05:30",
-        "headline": "Mistral AI breach forces credential reset amid rising AI security threats",
-        "summary": "Mistral AI disclosed a breach, prompting users to change passwords. Meanwhile, China reports a trojan targeting AI tools, India plans wider government AI use, and firms adjust hiring and legal practices.",
+        "created_at": "2026-12-30T06:30:45+05:30",
+        "headline": "New AI models launch while governments grapple with liability and privacy",
+        "summary": "Google unveiled Gemini Titanium, Nano Banana 3, and Lyria 4 models; a tiny open-source TTS model appeared; India moves to assign AI liability; Sony adds non‑opt‑out AI rules; privacy concerns rise from camera‑worn…",
         "items": [
           {
-            "title": "Mistral AI discloses breach, asks users to rotate credentials",
-            "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+            "title": "The latest AI news we announced in December 2026",
+            "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+            "source": "Google AI Blog",
+            "blurb": "Google launches Gemini Titanium, Nano Banana 3, and Lyria 4 models, expanding its AI suite.",
+            "published": "2026-12-29T15:00:00+00:00"
+          },
+          {
+            "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+            "url": "https://github.com/simeronAI/marlin",
             "source": "Hacker News",
-            "blurb": "Mistral AI reports a breach, urging users to rotate credentials immediately.",
-            "published": "2026-12-28T18:06:20+00:00"
+            "blurb": "Marlin‑4B 2.6 GB model outperforms larger Mistral 24B and Gemma 12B at 115 T/s.",
+            "published": "2026-12-29T15:45:09+00:00"
           },
           {
-            "title": "8:00 36Kr Daily Briefing | China-Detected Trojan Virus Targeting AI Development Environments, \"Sheep a Sheep\" Listed as Person Subject to Execution With Official Response, Artificial Intelligence…",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE56bmQxNDR4bERFcEhnYU5scmJORnRfODdaMHNwQ21EQUZCczB0V2I2RWNQZ3N3S0k1TkZIdXZidXEyTlE3NGNKbElrbHBOc2hGQ3Vv?oc=5",
-            "source": "Google News AI",
-            "blurb": "China detects a trojan virus targeting AI development environments, raising security concerns.",
-            "published": "2026-12-29T00:13:06+00:00"
+            "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+            "url": "https://kantiai.com/",
+            "source": "Hacker News",
+            "blurb": "Open‑source Kanti TTS models (Tiny 254 KB, Small 5.4 MB) deliver high‑quality speech on CPU.",
+            "published": "2026-12-29T14:34:56+00:00"
           },
           {
-            "title": "Centre plans wider use of AI across government in 2027",
-            "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRVB6MFFDWUtzWHdubnZKOXE3YlZ0VEdEYjZmV2pSdTZBUjJfZWxDaVh0Q2s4blhGdlBqTXR4Uk9lZldab243Zk5YcmlzWnhDaTd3R0I1UGFxMTBNSTB2eHVHVnI0bWtGNFVXUk1FYTV5NFJRei1fVjE2TV9zZTJneWxubVFzNC15QktpSGZwZEpCQ1ZiUlNwcE5GOTQ1VnJGZGZPSHRWbW12S1BuTmx2T04ySHVNYzZBV1JISzVTdUZSc3VJTVVxRkxLaXFsWEFOTzhZ0gHYAUFVX3lxTE5XanJSdHA5dDR1Q25MT3AyTm9aQ3JTYWRBUGVDSWp6eWVRbGNzZEZSZ1Jvbm1VQ2czdFpZQThQd0FMSG9iVFpERjR3dlAyQVlCeEtWSkZlUE9aVmVhX04tSko5VXRCWm43MlROWnJzTEQ4dWlDaW9OOXhZS01PMHlIcUowOWtxQ3l0eGpiR1JwcnNjZlFDRlFXMU5laWtieDhoU0N4dlc2RGNkN2JtLXhOa3BSQmQxeEJ4eENKU3FaZVhFQnlDWDBCX3ZmMmNxRnVpTzJocC1xTA?oc=5",
+            "title": "India seeks to assign liability for AI-related harm",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHJGT015OXJDU0JhWmVldkl5SHNFLXkyUXFXczBXUG9EcVIwMmxyME84NTZGUUhHSHN1dWdVWWk2Z1Z1RnJjS1M3dXEyMEw1b1p4MUVkVDF3R0c2M01sUFZYZ28ycE9GT3pPQW5NUUdDaXgzaUZ6Sldqc2JyN2NRVzFXOTRWQ2x0MnlXU09KUzE5TE83aUNPVGNqLVlQTDB1bEFKWmVPV1pnc0lFdUpFaDM4UzJnVml4VlHSAVpBVV95cUxNNC1PNnptOTNWWWpMOTlYTmhxb096bWFLZ0FxUHl0UzRfX0tZNjhxRUJHQ0J2UXR6d0V5bkNBdUNUazNRY3hjTUFxWmZKaUg1R2swLS1Ibm1aUGc?oc=5",
+            "source": "MLex",
+            "blurb": "India proposes rules to assign liability for harms caused by AI systems.",
+            "published": "2026-12-30T00:20:41+00:00"
+          },
+          {
+            "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+            "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+            "source": "Hacker News",
+            "blurb": "Sony's PlayStation privacy policy adds AI rules that users cannot opt out of.",
+            "published": "2026-12-29T11:37:46+00:00"
+          },
+          {
+            "title": "Waiters wear cameras to train AI models, raising questions over privacy and consent",
+            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1dfMVRuZ1JNY1BPZDR6NG04UmcwelNWTWF0dER0WUh1UmlRNUoxQXFtR1VQNU9NdnFUWkRPMUZWajNDdnpRd2RXanJTME5yZ3dYcHJXNmZoQi1udWlqX2VxNndRQWxkVG0xY3JXVGE1blBLUVJfZVI4SXo3SG9oMVluUkZET19YUnZCaGtjRXlxQm1ZMXc5M3BjQ0FMX2NhNldtSjMyaERZaWlXS3NfRG1sUE1YSkR6X0VlamVmZEFzdEZNSENPdTB6TGk5ZHdWcnNGaVkzUTZRY09ZV04zUWEwU1U0aXM2a2hYenZUTmJJWlQxaUhNZ9IB_gFBVV95cUxNczhCRTJybWp5aUV1WE13WXFRY0VRT3BwYTZiN0R0Y2szUjJLMWZjdThHWGFXb1htV3pSVXZtX0JtYWdwQVdISGtaSjF4TWh5TTQ4UEJUVmtPZmFIcTREeExrY21LOTBQalF1MWh3Z2UyRGZBYXczRG5tU0paTEliYWxxdklfUWRycnphbFN3SU1XWlQ3Y2tjeU8wZm8zM215bGpxNjFaN25DRDd5dnZBeXkxcEEzd2dtbnRyZVFOeF9DeWlLZndFRVlHQ2NjLVQ5cW1SUkJYdmc5U0FHZDFwM2hqN05DRGRpWTdvNGplYzRTSFhHU0VjcFVEaHpQQQ?oc=5",
             "source": "The Economic Times",
-            "blurb": "India's centre plans broader AI use across government services starting in 2027.",
-            "published": "2026-12-29T00:30:00+00:00"
-          },
-          {
-            "title": "AI Leads Tech Companies to Seek Fewer Programmers, More Senior Managers",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORGU2SDF5S0J6V0FlczUwM1A1RFpqakVtOUhWM3NjLXQ3ekFpVVhhZUFjdzFxd0Y4S2w4cDhfT2FGNXJQeDhlUmtHUEN3WXF4Qm40SXM1WWU4ME0wemJ1dFZ1dnA2LW9zVFNfdVhydFZFdTJJckxqZ24yX1JJR1pnWC1RYmhza3JJbUxCMHZxVFVxaDNvOGRWVzBtWldJa2YyWm8zazVKZ3RnY2ZObGtHakhRMkVvd1FQYUdYeWI2Y0pYREFvSllV?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "Tech companies say AI drives hiring fewer programmers and more senior managers.",
-            "published": "2026-12-29T00:24:43+00:00"
-          },
-          {
-            "title": "AI Is Changing Construction Disputes. Are We Keeping Up?",
-            "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQmd1SDRVRzBuX0ZVZkhCaEtJd0tiT2hodTdHOFZmM0ZmbEI3UWNmUGNwMWlSTExkaC1fTEFya29PS0NYcVE3elRLenQxMkZDWWozeU41YjdrYXhnTTVCcmFUMmIyT19VMFNteDhhRHEzU19iWUVXZDFNeGVYQU1DbDduSDUxMGt4cVRKSW9DWjdDNjVqcmxQM0FfbHFRZi1fWDNiWEN4UDB6OXY0SUstM2JHdlRwREt6ZExWc0RMd2hHV0duVmNDSkhQRk1GTDdM?oc=5",
-            "source": "Legal 500",
-            "blurb": "AI tools are reshaping how construction disputes are handled, prompting legal adaptation.",
-            "published": "2026-12-29T00:31:47+00:00"
-          },
-          {
-            "title": "AI in 2026: Promise meets peril amid market, safety and security risks - Technology News",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZVM4Q0JiZXY5NXJtd3M4SDJPNHNsUXRUZFdJWG9rNXVpb3cwa1BUUEtscklTTlhSLTBydFg4Szg2RVMtM0JyVHY1aThqLU4yODAzb3dwZHA5My1qOWRCdkI2YzFyN2J6LVpRdk9ZMXJ3MUFnV1JTdjNaZXFaRlNlMVNabmx1RGZSV3hFOFloeVVZdnVqV2ZZVU1YcG1TNXlTQUJIWHczVkozM1JNbExfUENwODFrN29iREdhWTdUbkpSem10?oc=5",
-            "source": "Financial Express",
-            "blurb": "2026 outlook notes AI market growth but warns of safety and security risks.",
-            "published": "2026-12-29T00:49:04+00:00"
+            "blurb": "Waiters wearing cameras to train AI raise privacy and consent concerns.",
+            "published": "2026-12-30T00:30:00+00:00"
           }
         ]
       }
