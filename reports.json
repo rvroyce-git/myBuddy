@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T07:30:05+05:30",
+  "generated_at": "2026-12-30T07:45:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -216,44 +216,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-29T07:45:03+05:30",
-        "headline": "New AI papers tackle speed, memory, and reliability for real‑time and large‑scale models",
-        "summary": "Researchers propose methods to cut latency, shrink memory use, and fix hardware inconsistencies, aiming to make AI systems faster, larger, and more dependable.",
+        "created_at": "2026-12-30T07:45:03+05:30",
+        "headline": "New AI papers boost real‑time speech, training stability, and LLM reliability",
+        "summary": "Researchers released an open‑source full‑duplex speech model, a method to train transformers faster with high learning rates, and analyses of LLM memory, guardrails, and looped architectures.",
         "items": [
           {
-            "title": "Real-Time Computer Use Agents with Asymmetric Self-Play",
-            "url": "https://arxiv.org/abs/2612.41976v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Pairing fast small models with slower planners via asymmetric self‑play reduces real‑time latency",
-            "published": "2026-12-25T09:11:00+00:00"
-          },
-          {
-            "title": "ReFrame: Elastic Expert-KV Memory Sharing for Mixture-of-Experts Serving",
-            "url": "https://arxiv.org/abs/2612.41967v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Elastic sharing of expert weights and KV state frees GPU memory for more active experts",
-            "published": "2026-12-25T09:02:38+00:00"
-          },
-          {
-            "title": "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
-            "url": "https://arxiv.org/abs/2612.41960v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Latency‑aware plan prefetching and re‑grounding lets hierarchical robot agents avoid stale plans",
-            "published": "2026-12-25T08:52:16+00:00"
-          },
-          {
-            "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
-            "url": "https://huggingface.co/papers/2612.41334",
+            "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+            "url": "https://huggingface.co/papers/2612.44721",
             "source": "Hugging Face Daily Papers",
-            "blurb": "NumericBridge identifies and mitigates GPU‑NPU prediction differences, easing large‑model deployment",
-            "published": "2026-12-23T19:00:00+00:00"
+            "blurb": "LLaDA3.0-Live offers open‑source real‑time speech‑to‑speech interaction using a 7.9B model.",
+            "published": "2026-12-27T19:00:00+00:00"
           },
           {
-            "title": "Beyond Global Thresholds: Token-Level Calibrated Adaptive Parallel Decoding for Diffusion Language Models",
-            "url": "https://arxiv.org/abs/2612.41959v1",
+            "title": "Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates",
+            "url": "https://arxiv.org/abs/2612.45945v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Token‑level calibrated adaptive decoding speeds diffusion language models by reducing denoising steps",
-            "published": "2026-12-25T08:51:49+00:00"
+            "blurb": "X0R adds rescaled token embeddings each layer, letting transformers train at higher learning rates.",
+            "published": "2026-12-29T04:56:02+00:00"
+          },
+          {
+            "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
+            "url": "https://arxiv.org/abs/2612.45942v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Study finds LLM guardrails can overturn correct judgments in later layers, proposing fixes.",
+            "published": "2026-12-29T04:55:10+00:00"
+          },
+          {
+            "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
+            "url": "https://arxiv.org/abs/2612.45943v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "MemGist proposes autonomous hybrid memory to improve LLM efficiency for long‑term tasks.",
+            "published": "2026-12-29T04:55:20+00:00"
+          },
+          {
+            "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+            "url": "https://huggingface.co/papers/2612.45387",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "Shared predictive brain enables coordinated multi‑robot manipulation while keeping individual controllers.",
+            "published": "2026-12-27T19:00:00+00:00"
+          },
+          {
+            "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+            "url": "https://arxiv.org/abs/2612.45939v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Research isolates looped transformer parameter reuse, questioning its impact on reasoning length.",
+            "published": "2026-12-29T04:52:33+00:00"
           }
         ]
       }
