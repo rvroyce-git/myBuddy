@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T06:30:47+05:30",
+  "generated_at": "2026-12-30T07:00:17+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -66,51 +66,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-29T07:00:14+05:30",
-        "headline": "Critical exploits hit SonicWall, HaloPSA, and Python packages—patch and stay vigilant",
-        "summary": "CISA flags actively exploited flaws in SonicWall appliances and Movable Type, while zero‑day attacks target self‑hosted HaloPSA. Malicious PyPI and npm packages also pose fresh credential‑stealing risks.",
+        "created_at": "2026-12-30T07:00:14+05:30",
+        "headline": "Multiple critical flaws across AI, web, and virtualization tools demand immediate patches",
+        "summary": "Active exploits hit ByteDance’s AI agent, GLPI services, PaperCut, QEMU, Linux kernel, and Laravel Livewire. Apply the latest updates and patches without delay.",
         "items": [
           {
-            "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+            "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+            "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+            "source": "BleepingComputer",
+            "blurb": "Critical RCE flaw (CVE‑2026‑81735) in ByteDance UI‑TARS AI agent being exploited; update immediately.",
+            "published": "2026-12-29T19:17:32+00:00"
+          },
+          {
+            "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
             "source": "CISA Advisories",
-            "blurb": "CISA adds three actively exploited CVEs, including SonicWall SMA1000 auth bypass—apply vendor patches now.",
-            "published": "2026-12-28T12:00:00+00:00"
+            "blurb": "CISA added CVE‑2020‑15175 and CVE‑2026‑52728 to KEV catalog; patch GLPI and plugins now.",
+            "published": "2026-12-29T12:00:00+00:00"
           },
           {
-            "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-            "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+            "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+            "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
             "source": "BleepingComputer",
-            "blurb": "HaloPSA self‑hosted servers face zero‑day code execution; users should go offline and patch immediately.",
-            "published": "2026-12-28T19:59:35+00:00"
+            "blurb": "PaperCut released emergency updates for NG and MF after zero‑day attacks; apply patches ASAP.",
+            "published": "2026-12-29T20:36:45+00:00"
           },
           {
-            "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-            "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+            "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+            "url": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
             "source": "The Hacker News",
-            "blurb": "Backdoored adalflow 1.1/x releases on PyPI deliver credential stealer that survives uninstall—avoid installing.",
-            "published": "2026-12-28T16:09:24+00:00"
+            "blurb": "QEMU VM escape flaw forces VPS reboot; shut down and restart VMs, then apply fix.",
+            "published": "2026-12-29T16:07:53+00:00"
           },
           {
-            "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-            "url": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
+            "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+            "url": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
             "source": "The Hacker News",
-            "blurb": "CryRaster hides a 64 MB Windows RAT in npm package SVG logos—do not install those packages.",
-            "published": "2026-12-28T16:04:50+00:00"
+            "blurb": "Linux kernel BunkerBuster (CVE‑2026‑157642) bypasses IPv6 firewalls; update kernel to mitigate.",
+            "published": "2026-12-29T12:46:39+00:00"
           },
           {
-            "title": "Japan suspends some online services after My Number Portal breach",
-            "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-            "source": "BleepingComputer",
-            "blurb": "Japan’s My Number portal breach exposed 300,000 records; monitor for phishing attempts.",
-            "published": "2026-12-28T22:51:08+00:00"
-          },
-          {
-            "title": "Mistral AI discloses breach, asks users to rotate credentials",
-            "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-            "source": "BleepingComputer",
-            "blurb": "Mistral AI breach forces credential rotation for Vibe sandbox users—reset passwords now.",
-            "published": "2026-12-28T15:45:22+00:00"
+            "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+            "url": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+            "source": "The Hacker News",
+            "blurb": "Laravel Livewire patched critical remote‑code execution flaw; upgrade to latest version.",
+            "published": "2026-12-29T12:31:15+00:00"
           }
         ]
       }
