@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:45:04+05:30",
+  "generated_at": "2026-12-31T08:00:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -266,37 +266,44 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-30T08:00:03+05:30",
-        "headline": "Physical Intelligence raises $1.5B while new dev tools launch on Product Hunt",
-        "summary": "Physical Intelligence secured a massive $1.5 billion round, and three developer‑focused products debuted.",
+        "created_at": "2026-12-31T08:00:03+05:30",
+        "headline": "New AI‑powered tools debut, from USB management to app generation",
+        "summary": "Product Hunt showcases several AI‑driven launches: an AI USB hub, security tool Outpost, CPM‑o Desktop chat, Wislet weather islands, and workflou’s AI‑written app viewer.",
         "items": [
           {
-            "title": "Physical Intelligence Raises $1.5 Billion in Funding Round",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DUzFGX1RrN3lPQV8yOWhUdGpFTEZoSHhkaldYY1p6ZnllaTZXSEJBNFVsVGdFWW9EMl9sOTlrNTRuY2ljdDJyeGVMb3Fac1dwdFlNam1lWjQ?oc=5",
-            "source": "TOKENPOST",
-            "blurb": "Physical Intelligence raised $1.5 billion, boosting its AI hardware ambitions.",
-            "published": "2026-12-30T00:28:00+00:00"
+            "title": "AI USB Hub",
+            "url": "https://www.producthunt.com/products/ai-usb-hub",
+            "source": "Product Hunt",
+            "blurb": "AI USB Hub lets users reboot USB devices via an AI agent, simplifying hardware management.",
+            "published": "2026-12-30T05:44:16+00:00"
           },
           {
-            "title": "Trinkets",
-            "url": "https://www.producthunt.com/products/trinkets",
+            "title": "Outpost",
+            "url": "https://www.producthunt.com/products/outpost-7",
             "source": "Product Hunt",
-            "blurb": "Trinkets offers tiny animated SVG illustrations for designers needing lightweight graphics.",
-            "published": "2026-12-29T07:28:34+00:00"
+            "blurb": "Outpost provides security for software‑building machines, protecting CI/CD infrastructure from attacks.",
+            "published": "2026-12-30T03:24:33+00:00"
           },
           {
-            "title": "Andromedus",
-            "url": "https://www.producthunt.com/products/andromedus",
+            "title": "workflou",
+            "url": "https://www.producthunt.com/products/workflou",
             "source": "Product Hunt",
-            "blurb": "Andromedus provides an open‑source realtime TypeScript database for developers building fast apps.",
-            "published": "2026-12-29T07:27:25+00:00"
+            "blurb": "workflou shows how AI‑generated apps work, helping developers understand AI‑written code.",
+            "published": "2026-12-29T21:55:23+00:00"
           },
           {
-            "title": "Nuko",
-            "url": "https://www.producthunt.com/products/nuko",
+            "title": "CPM-o Desktop",
+            "url": "https://www.producthunt.com/products/minicpm-4-0",
             "source": "Product Hunt",
-            "blurb": "Nuko is a browser‑based motion design tool that leverages AI for quick animations.",
-            "published": "2026-12-29T06:38:25+00:00"
+            "blurb": "CPM‑o Desktop lets users converse with their AI agent while it runs tasks.",
+            "published": "2026-12-30T02:56:05+00:00"
+          },
+          {
+            "title": "Wislet",
+            "url": "https://www.producthunt.com/products/wislet",
+            "source": "Product Hunt",
+            "blurb": "Wislet turns weather data into a tiny 3D island, giving a visual, interactive forecast.",
+            "published": "2026-12-30T02:29:43+00:00"
           }
         ]
       }
