@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:30:05+05:30",
+  "generated_at": "2026-12-31T07:45:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -209,51 +209,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2026-12-30T07:45:03+05:30",
-        "headline": "New AI papers boost real‑time speech, training stability, and LLM reliability",
-        "summary": "Researchers released an open‑source full‑duplex speech model, a method to train transformers faster with high learning rates, and analyses of LLM memory, guardrails, and looped architectures.",
+        "created_at": "2026-12-31T07:45:03+05:30",
+        "headline": "New AI papers push multimodal agents, smarter web tools, and efficient memory",
+        "summary": "Researchers unveil a multimodal assistant that can see and act, a SQL‑based web‑agent interface, and hybrid memory for long‑term LLM use, plus advances in video physics and training efficiency.",
         "items": [
           {
-            "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
-            "url": "https://huggingface.co/papers/2612.44721",
+            "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+            "url": "https://huggingface.co/papers/2612.43893",
             "source": "Hugging Face Daily Papers",
-            "blurb": "LLaDA3.0-Live offers open‑source real‑time speech‑to‑speech interaction using a 7.9B model.",
-            "published": "2026-12-27T19:00:00+00:00"
+            "blurb": "Multimodal agent that processes text, images, video, audio and can call tools, aiming for real‑world usefulness.",
+            "published": "2026-12-28T19:00:00+00:00"
           },
           {
-            "title": "Re-injecting the Normalized Token Embedding Stabilizes Transformer Training at High Learning Rates",
-            "url": "https://arxiv.org/abs/2612.45945v1",
+            "title": "SQLAct: SQL as the Action Space for Web Agents",
+            "url": "https://arxiv.org/abs/2612.47759v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "X0R adds rescaled token embeddings each layer, letting transformers train at higher learning rates.",
-            "published": "2026-12-29T04:56:02+00:00"
-          },
-          {
-            "title": "Why Do LLM Guardrails Overturn Correct Decisions? Diagnosing and Repairing Late-Layer Errors",
-            "url": "https://arxiv.org/abs/2612.45942v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "Study finds LLM guardrails can overturn correct judgments in later layers, proposing fixes.",
-            "published": "2026-12-29T04:55:10+00:00"
+            "blurb": "SQLAct lets web agents issue SQL commands, offering a concise yet expressive way to control websites.",
+            "published": "2026-12-30T05:02:53+00:00"
           },
           {
             "title": "MemGist: Towards Autonomous Hybrid Memory for Large Language Models",
-            "url": "https://arxiv.org/abs/2612.45943v1",
-            "source": "arXiv AI/CL/LG",
-            "blurb": "MemGist proposes autonomous hybrid memory to improve LLM efficiency for long‑term tasks.",
-            "published": "2026-12-29T04:55:20+00:00"
-          },
-          {
-            "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
-            "url": "https://huggingface.co/papers/2612.45387",
+            "url": "https://huggingface.co/papers/2612.45943",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Shared predictive brain enables coordinated multi‑robot manipulation while keeping individual controllers.",
-            "published": "2026-12-27T19:00:00+00:00"
+            "blurb": "MemGist proposes a hybrid memory that integrates with LLM computation for reliable long‑term interaction.",
+            "published": "2026-12-28T19:00:00+00:00"
           },
           {
-            "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
-            "url": "https://arxiv.org/abs/2612.45939v1",
+            "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+            "url": "https://huggingface.co/papers/2612.47147",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "PixelWorld introduces pixel programming to generate videos that obey physical rules, improving realism.",
+            "published": "2026-12-28T19:00:00+00:00"
+          },
+          {
+            "title": "From $\\mathcal{A}$ to $(\\mathcal{A} \\mid \\boldsymbol{s})$: State-Conditioned Optimization Algorithm Design with Large Language Models",
+            "url": "https://arxiv.org/abs/2612.47763v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Research isolates looped transformer parameter reuse, questioning its impact on reasoning length.",
-            "published": "2026-12-29T04:52:33+00:00"
+            "blurb": "State‑conditioned optimization designs algorithms that adapt to changing problem states, rather than fixed solvers.",
+            "published": "2026-12-30T05:04:38+00:00"
+          },
+          {
+            "title": "LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+            "url": "https://huggingface.co/papers/2612.46746",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "LossSlice separates context access from token updates, keeping long‑range information while reducing computation.",
+            "published": "2026-12-28T19:00:00+00:00"
           }
         ]
       }
