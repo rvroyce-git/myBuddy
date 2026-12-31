@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T22:00:07+05:30",
+  "generated_at": "2026-12-31T06:30:45+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,51 +9,44 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-30T06:30:45+05:30",
-        "headline": "New AI models launch while governments grapple with liability and privacy",
-        "summary": "Google unveiled Gemini Titanium, Nano Banana 3, and Lyria 4 models; a tiny open-source TTS model appeared; India moves to assign AI liability; Sony adds non‑opt‑out AI rules; privacy concerns rise from camera‑worn…",
+        "created_at": "2026-12-31T06:30:43+05:30",
+        "headline": "Governments adopt sovereign AI, SpaceX trains models, while Meta faces backlash",
+        "summary": "India's government plans sovereign AI for paperwork, raising privacy worries. SpaceX used Anthropic AI for its Grok system, and Meta's AI chief apologizes after controversial remarks.",
         "items": [
           {
-            "title": "The latest AI news we announced in December 2026",
-            "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
-            "source": "Google AI Blog",
-            "blurb": "Google launches Gemini Titanium, Nano Banana 3, and Lyria 4 models, expanding its AI suite.",
-            "published": "2026-12-29T15:00:00+00:00"
-          },
-          {
-            "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-            "url": "https://github.com/simeronAI/marlin",
-            "source": "Hacker News",
-            "blurb": "Marlin‑4B 2.6 GB model outperforms larger Mistral 24B and Gemma 12B at 115 T/s.",
-            "published": "2026-12-29T15:45:09+00:00"
-          },
-          {
-            "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-            "url": "https://kantiai.com/",
-            "source": "Hacker News",
-            "blurb": "Open‑source Kanti TTS models (Tiny 254 KB, Small 5.4 MB) deliver high‑quality speech on CPU.",
-            "published": "2026-12-29T14:34:56+00:00"
-          },
-          {
-            "title": "India seeks to assign liability for AI-related harm",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHJGT015OXJDU0JhWmVldkl5SHNFLXkyUXFXczBXUG9EcVIwMmxyME84NTZGUUhHSHN1dWdVWWk2Z1Z1RnJjS1M3dXEyMEw1b1p4MUVkVDF3R0c2M01sUFZYZ28ycE9GT3pPQW5NUUdDaXgzaUZ6Sldqc2JyN2NRVzFXOTRWQ2x0MnlXU09KUzE5TE83aUNPVGNqLVlQTDB1bEFKWmVPV1pnc0lFdUpFaDM4UzJnVml4VlHSAVpBVV95cUxNNC1PNnptOTNWWWpMOTlYTmhxb096bWFLZ0FxUHl0UzRfX0tZNjhxRUJHQ0J2UXR6d0V5bkNBdUNUazNRY3hjTUFxWmZKaUg1R2swLS1Ibm1aUGc?oc=5",
-            "source": "MLex",
-            "blurb": "India proposes rules to assign liability for harms caused by AI systems.",
-            "published": "2026-12-30T00:20:41+00:00"
-          },
-          {
-            "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-            "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
-            "source": "Hacker News",
-            "blurb": "Sony's PlayStation privacy policy adds AI rules that users cannot opt out of.",
-            "published": "2026-12-29T11:37:46+00:00"
-          },
-          {
-            "title": "Waiters wear cameras to train AI models, raising questions over privacy and consent",
-            "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1dfMVRuZ1JNY1BPZDR6NG04UmcwelNWTWF0dER0WUh1UmlRNUoxQXFtR1VQNU9NdnFUWkRPMUZWajNDdnpRd2RXanJTME5yZ3dYcHJXNmZoQi1udWlqX2VxNndRQWxkVG0xY3JXVGE1blBLUVJfZVI4SXo3SG9oMVluUkZET19YUnZCaGtjRXlxQm1ZMXc5M3BjQ0FMX2NhNldtSjMyaERZaWlXS3NfRG1sUE1YSkR6X0VlamVmZEFzdEZNSENPdTB6TGk5ZHdWcnNGaVkzUTZRY09ZV04zUWEwU1U0aXM2a2hYenZUTmJJWlQxaUhNZ9IB_gFBVV95cUxNczhCRTJybWp5aUV1WE13WXFRY0VRT3BwYTZiN0R0Y2szUjJLMWZjdThHWGFXb1htV3pSVXZtX0JtYWdwQVdISGtaSjF4TWh5TTQ4UEJUVmtPZmFIcTREeExrY21LOTBQalF1MWh3Z2UyRGZBYXczRG5tU0paTEliYWxxdklfUWRycnphbFN3SU1XWlQ3Y2tjeU8wZm8zM215bGpxNjFaN25DRDd5dnZBeXkxcEEzd2dtbnRyZVFOeF9DeWlLZndFRVlHQ2NjLVQ5cW1SUkJYdmc5U0FHZDFwM2hqN05DRGRpWTdvNGplYzRTSFhHU0VjcFVEaHpQQQ?oc=5",
+            "title": "Govt wants to use sovereign AI models for official paperwork amid data privacy concerns",
+            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcGJjQ1Y1aWdIYTZ4VDZrY3V1bXdiSnV2UXU1cHBsNzFjZy1vbGNXZTNfZ2FUSXVwbTVzRklpdkZ3cWtjR1JHVmJRNnhyWXkxU0lmQzFWZHl5S1N2UDRNRmdVZWlMUTh4b0pSYXozQ1NjSDB0QXJpaWs0WFBndmk2MDYyUV9VWjB6LVhkancyeHhPX1FGWDhSaDAtRWlvLVo5RlRSZXAwMzV5T2ZTMFNPMGRWWVZqcEZydC1scnRhc1k0U1JiOWpSQldJRWlXdkw1NDNqRVhwb2pfZnZjOEF0Q0dIZkRseG96NVJ3bUtDRE1Jc3JueDRzcE83WE9wVVnSAYQCQVVfeXFMTVY5bDEzSVN1YjJSeVpTeWFhb05idU9waXJxVG9tUUp1U1FzV3d6SE5feEVtUTBaT0ZiN1JseGNVbnlBQlBpWjFUN2V5QUpPWk9GcGN3ZkFqd1o2ZkJSSjBuZ0FWdVFqaTRZMHpvQVUtQkpuWnVyckYycDExLTBTNjBINTRQcDFObFE0eEdta0Rod0lzMlFWRWM2UkplVjhkV2FsY0RScFB4NGwxMDg2MzJfeW9ra1Z3MVdsQm5qN0RQbUxtMEtMNUhLdHgzVjJnOVBxX1JMNTAzenA4STdCOFlxZTJ0RUF1VFh1S0hrdm8zNHBzMnpmVzR4NldZcDRyamlGSkU?oc=5",
             "source": "The Economic Times",
-            "blurb": "Waiters wearing cameras to train AI raise privacy and consent concerns.",
-            "published": "2026-12-30T00:30:00+00:00"
+            "blurb": "India plans sovereign AI models for official paperwork, citing data privacy concerns.",
+            "published": "2026-12-31T00:30:00+00:00"
+          },
+          {
+            "title": "SpaceX used Anthropic AI to train Grok",
+            "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+            "source": "Hacker News",
+            "blurb": "SpaceX employed Anthropic AI to train its Grok system, boosting space tech capabilities.",
+            "published": "2026-12-30T18:09:34+00:00"
+          },
+          {
+            "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
+            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
+            "source": "The Guardian",
+            "blurb": "Meta AI chief apologizes after saying AI is superior to ‘stupid’ humans, using a slur.",
+            "published": "2026-12-31T00:03:00+00:00"
+          },
+          {
+            "title": "AI could hit 15-20L tech jobs, create 40L new roles: GOI | The Daily Guardian - newspaper",
+            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDFVTTlaNUVBdVZLZEZ1RlJBbXFwaUxwemVCTTlKS0RQb3ZUbzlQZHdlSGd4bnFqWXlEVWdJeDBzTVp0UURKX0hwcFJtUVQ3SE1PcUM2cDBRa2owQWxINVZjemZEM0hwajRkcndZUnNENXNoUDBTREtEOXliaGpWUHBvWWcwLWJrTUVtdE94OTdaX3V6RXA5UUpMREVPREFTdDhQOVlreEREZmJyNzFnNWJ0dTM?oc=5",
+            "source": "Magzter",
+            "blurb": "India predicts AI could affect 15‑20 L tech jobs and create 40 L new roles.",
+            "published": "2026-12-30T23:13:02+00:00"
+          },
+          {
+            "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG5jOFA1SEVZX2FkeWhsNnRKVmN6MWlQZ1A1ejNraEJOa1lvU3ZYWmRMLUhSWVh0NTl0OGdJWUhIWjJGdi1pdjdtWWY3QkpZekpsMmhVaDR2VlNZQzQxQUp5T2M4a2lKa00yR21GZ0pwVzlkNVJLYlZIRlBiNjRtS3RqaWlFb2RURUgzMDZNdkpleGZpMnJxY013SS1HMlYyM2wwVTZVbi1IOUg0MnUwNXRwSmVQb3lTTlUySw?oc=5",
+            "source": "PYMNTS.com",
+            "blurb": "Seasoned users report trusting ChatGPT and Gemini for personal money decisions.",
+            "published": "2026-12-30T22:04:53+00:00"
           }
         ]
       }
