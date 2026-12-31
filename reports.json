@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T08:00:05+05:30",
+  "generated_at": "2026-12-31T08:15:02+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -316,16 +316,16 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-30T08:15:01+05:30",
-        "headline": "New open-source text-to-video model MAGI-2 gains attention",
-        "summary": "sand-ai released MAGI-2, a text-to-video model on Hugging Face. It has attracted 80 downloads and over 500 likes.",
+        "created_at": "2026-12-31T08:15:01+05:30",
+        "headline": "MiniCPM-o-5_5 draws attention on Hugging Face",
+        "summary": "The openbmb MiniCPM-o-5_5 model is trending, noted for its any-to-any capability.",
         "items": [
           {
-            "title": "sand-ai/MAGI-2",
-            "url": "https://huggingface.co/sand-ai/MAGI-2",
+            "title": "openbmb/MiniCPM-o-5_5",
+            "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
             "source": "Hugging Face Trending",
-            "blurb": "MAGI-2: text-to-video model, trending on Hugging Face with 80 downloads and 524 likes",
-            "published": "2026-12-20T10:55:29+00:00"
+            "blurb": "any-to-any model gaining traction, 702 downloads and 762 likes on Hugging Face",
+            "published": "2026-12-28T07:14:29+00:00"
           }
         ]
       }
