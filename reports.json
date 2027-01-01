@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T06:30:50+05:30",
+  "generated_at": "2027-01-01T07:00:17+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -59,51 +59,51 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2026-12-31T07:00:13+05:30",
-        "headline": "Critical flaws in Citrix NetScaler, Ubiquiti UniFi and other products are being actively exploited",
-        "summary": "Active attacks target Citrix NetScaler, Ubiquiti UniFi, and other widely used services. Apply patches, update devices, and stay alert to phishing.",
+        "created_at": "2027-01-01T07:00:15+05:30",
+        "headline": "Active exploits hit HaloPSA, VMware, Trellix; ZeroTier breach prompts network rebuild",
+        "summary": "CISA flags actively exploited flaws in HaloPSA, Trellix HX, VMware vCenter and PaperCut. ZeroTier warns of a breach and advises recreating networks; GitHub, Zoho and Google also issue updates.",
         "items": [
           {
-            "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-            "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-            "source": "The Hacker News",
-            "blurb": "Citrix NetScaler authentication bypass exploited; apply the latest patch immediately.",
-            "published": "2026-12-30T15:18:58+00:00"
-          },
-          {
-            "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-            "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-            "source": "The Hacker News",
-            "blurb": "Ubiquiti UniFi routers/authentication bypass (CVE‑2026‑162355, CVSS 9.6); install updates now.",
-            "published": "2026-12-30T15:07:26+00:00"
-          },
-          {
-            "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+            "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+            "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
             "source": "CISA Advisories",
-            "blurb": "CISA added eight actively exploited CVEs (e.g., CVE‑2026‑13403, CVE‑2026‑94182); patch affected software.",
-            "published": "2026-12-30T12:00:00+00:00"
+            "blurb": "CISA adds CVE-2026-160777 HaloPSA authentication bypass; actively exploited.",
+            "published": "2026-12-31T12:00:00+00:00"
           },
           {
-            "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-            "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+            "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
             "source": "The Hacker News",
-            "blurb": "iPhone malware P7 hides C2 in logos; update iOS and monitor for unknown apps.",
-            "published": "2026-12-30T07:57:59+00:00"
+            "blurb": "Eight active flaws hit Trellix HX Console, VMware vCenter, PaperCut NG/MF.",
+            "published": "2026-12-31T08:48:35+00:00"
           },
           {
-            "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-            "url": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+            "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+            "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
             "source": "The Hacker News",
-            "blurb": "HaloPSA ticket API abused by AI‑assisted actor; watch for suspicious tickets.",
-            "published": "2026-12-31T01:14:13+00:00"
+            "blurb": "ZeroTier breach via suspected zero‑day; users urged to recreate networks.",
+            "published": "2026-12-31T15:17:26+00:00"
           },
           {
-            "title": "Princess Cruises phishing emails use real customer booking data",
-            "url": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+            "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+            "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+            "source": "The Hacker News",
+            "blurb": "GitHub patched a potential issue that could compromise Actions CI/CD workflows.",
+            "published": "2026-12-31T11:54:01+00:00"
+          },
+          {
+            "title": "Zoho confirms data breach after hackers compromise employee accounts",
+            "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
             "source": "BleepingComputer",
-            "blurb": "Princess Cruises phishing uses real booking data; verify sender before sharing credit info.",
-            "published": "2026-12-30T16:31:42+00:00"
+            "blurb": "Zoho breach after social‑engineering attack on employee accounts; data exposed.",
+            "published": "2026-12-31T14:45:30+00:00"
+          },
+          {
+            "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+            "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+            "source": "The Hacker News",
+            "blurb": "Google rolls out post‑quantum TLS for Android 12+ devices.",
+            "published": "2026-12-31T08:34:19+00:00"
           }
         ]
       }
