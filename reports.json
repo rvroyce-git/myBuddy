@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:45:05+05:30",
+  "generated_at": "2027-01-01T08:00:10+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -252,44 +252,37 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2026-12-31T08:00:03+05:30",
-        "headline": "New AI‑powered tools debut, from USB management to app generation",
-        "summary": "Product Hunt showcases several AI‑driven launches: an AI USB hub, security tool Outpost, CPM‑o Desktop chat, Wislet weather islands, and workflou’s AI‑written app viewer.",
+        "created_at": "2027-01-01T08:00:04+05:30",
+        "headline": "New AI tools for media creation and security debut on Product Hunt",
+        "summary": "Product Hunt highlighted three fresh tools: Unsloth Creative Studio for local AI‑generated media, 0security for open‑source AI security agents, and blood‑dav, a single‑binary WebDAV solution.",
         "items": [
           {
-            "title": "AI USB Hub",
-            "url": "https://www.producthunt.com/products/ai-usb-hub",
+            "title": "Unsloth Creative Studio",
+            "url": "https://www.producthunt.com/products/unsloth",
             "source": "Product Hunt",
-            "blurb": "AI USB Hub lets users reboot USB devices via an AI agent, simplifying hardware management.",
-            "published": "2026-12-30T05:44:16+00:00"
+            "blurb": "Unsloth Creative Studio lets creators generate images, video, and audio locally with AI, avoiding cloud costs.",
+            "published": "2026-12-31T04:02:02+00:00"
           },
           {
-            "title": "Outpost",
-            "url": "https://www.producthunt.com/products/outpost-7",
+            "title": "0security",
+            "url": "https://www.producthunt.com/products/0security",
             "source": "Product Hunt",
-            "blurb": "Outpost provides security for software‑building machines, protecting CI/CD infrastructure from attacks.",
-            "published": "2026-12-30T03:24:33+00:00"
+            "blurb": "0security offers open‑source AI agents that automatically detect and patch security vulnerabilities.",
+            "published": "2026-12-30T17:01:50+00:00"
           },
           {
-            "title": "workflou",
-            "url": "https://www.producthunt.com/products/workflou",
+            "title": "blood-dav",
+            "url": "https://www.producthunt.com/products/blood-dav",
             "source": "Product Hunt",
-            "blurb": "workflou shows how AI‑generated apps work, helping developers understand AI‑written code.",
-            "published": "2026-12-29T21:55:23+00:00"
+            "blurb": "blood‑dav provides a single binary WebDAV server written in the Blood language for simple deployment.",
+            "published": "2026-12-30T13:38:47+00:00"
           },
           {
-            "title": "CPM-o Desktop",
-            "url": "https://www.producthunt.com/products/minicpm-4-0",
-            "source": "Product Hunt",
-            "blurb": "CPM‑o Desktop lets users converse with their AI agent while it runs tasks.",
-            "published": "2026-12-30T02:56:05+00:00"
-          },
-          {
-            "title": "Wislet",
-            "url": "https://www.producthunt.com/products/wislet",
-            "source": "Product Hunt",
-            "blurb": "Wislet turns weather data into a tiny 3D island, giving a visual, interactive forecast.",
-            "published": "2026-12-30T02:29:43+00:00"
+            "title": "UAE Startup Funding 2025: $3.52B Raised",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfVUtONkFrM1VlR3M5Rjc0RmtnYm0xREdmcHNjTG9SaUhxaUhrV2htSXdfWl9NUGJiZDAwQ0xTT2VfeE5LaXNyaW5uRWNmS2hXbllVTXdmcUp0MDBp?oc=5",
+            "source": "Arageek",
+            "blurb": "UAE startups raised $3.52 B in 2025, showing strong regional investor activity.",
+            "published": "2026-12-31T18:34:34+00:00"
           }
         ]
       }
