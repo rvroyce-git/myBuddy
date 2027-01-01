@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T23:00:01+05:30",
+  "generated_at": "2027-01-01T06:30:50+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,44 +9,44 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2026-12-31T06:30:43+05:30",
-        "headline": "Governments adopt sovereign AI, SpaceX trains models, while Meta faces backlash",
-        "summary": "India's government plans sovereign AI for paperwork, raising privacy worries. SpaceX used Anthropic AI for its Grok system, and Meta's AI chief apologizes after controversial remarks.",
+        "created_at": "2027-01-01T06:30:48+05:30",
+        "headline": "Open‑weight 2.66‑trillion‑parameter model released, boosting accessible AI power",
+        "summary": "Hacker News reports a new 2.66 T‑parameter open‑weight model, while India plans to multiply government AI labs, SpaceXSI tests its Grok 5 beta, and sovereign funds shift capital toward Asia’s AI sector.",
         "items": [
           {
-            "title": "Govt wants to use sovereign AI models for official paperwork amid data privacy concerns",
-            "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQcGJjQ1Y1aWdIYTZ4VDZrY3V1bXdiSnV2UXU1cHBsNzFjZy1vbGNXZTNfZ2FUSXVwbTVzRklpdkZ3cWtjR1JHVmJRNnhyWXkxU0lmQzFWZHl5S1N2UDRNRmdVZWlMUTh4b0pSYXozQ1NjSDB0QXJpaWs0WFBndmk2MDYyUV9VWjB6LVhkancyeHhPX1FGWDhSaDAtRWlvLVo5RlRSZXAwMzV5T2ZTMFNPMGRWWVZqcEZydC1scnRhc1k0U1JiOWpSQldJRWlXdkw1NDNqRVhwb2pfZnZjOEF0Q0dIZkRseG96NVJ3bUtDRE1Jc3JueDRzcE83WE9wVVnSAYQCQVVfeXFMTVY5bDEzSVN1YjJSeVpTeWFhb05idU9waXJxVG9tUUp1U1FzV3d6SE5feEVtUTBaT0ZiN1JseGNVbnlBQlBpWjFUN2V5QUpPWk9GcGN3ZkFqd1o2ZkJSSjBuZ0FWdVFqaTRZMHpvQVUtQkpuWnVyckYycDExLTBTNjBINTRQcDFObFE0eEdta0Rod0lzMlFWRWM2UkplVjhkV2FsY0RScFB4NGwxMDg2MzJfeW9ra1Z3MVdsQm5qN0RQbUxtMEtMNUhLdHgzVjJnOVBxX1JMNTAzenA4STdCOFlxZTJ0RUF1VFh1S0hrdm8zNHBzMnpmVzR4NldZcDRyamlGSkU?oc=5",
-            "source": "The Economic Times",
-            "blurb": "India plans sovereign AI models for official paperwork, citing data privacy concerns.",
-            "published": "2026-12-31T00:30:00+00:00"
-          },
-          {
-            "title": "SpaceX used Anthropic AI to train Grok",
-            "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+            "title": "River-1-Base: 2.66T-parameter open-weight model",
+            "url": "https://river.ai/river-1-base",
             "source": "Hacker News",
-            "blurb": "SpaceX employed Anthropic AI to train its Grok system, boosting space tech capabilities.",
-            "published": "2026-12-30T18:09:34+00:00"
+            "blurb": "River‑1‑Base releases a 2.66 trillion‑parameter open‑weight model, expanding large‑scale AI access.",
+            "published": "2026-12-31T18:35:42+00:00"
           },
           {
-            "title": "Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur",
-            "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNeFNSNlpoWjU3U0ZOcU84QkVjMURuaXBpQldLY0NmMEVic1ZPMHZFdHJOOEdsUDI2VU5hS21ESDVzcjYxbUhaVmJsQmx3YlhId01HTUxial9ERllxd3Z2b25VVGdQMXA1TG9UeDRPZGdrSXlhT1RRQkRXVks3RGlDUHpCNkFtRlNFOE43Yw?oc=5",
-            "source": "The Guardian",
-            "blurb": "Meta AI chief apologizes after saying AI is superior to ‘stupid’ humans, using a slur.",
-            "published": "2026-12-31T00:03:00+00:00"
+            "title": "Centre plans to expand government-funded AI labs eightfold by 2027",
+            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYlBCQUlpc1RXT3BzX1dmWEFicEpTUmpibnpHOHZiLTF5djdvTWpXcVVmMV9NZ0V2djdjWnYxZFd6clNOci1DaFBzR2dJcDJNRXBhYXQteFdzM3JQaHd3eXZDa3Q4LXRrQ3BIOTVWZGZ5dTJSZjJ3MURaazM0dVV1UFdqMUozZWdvVGNEckFscmNIQ3Q4R2MydjdSelk1VzQwMTBxOWhIc2Zac0R3cGMyLWJiZVZKbHlSeXVjUlk5NDFNMHhMbDJYZHlBbUFKeHRrOTZJQTdMdDRCUlRIRDFqNlppRdIB6AFBVV95cUxQRUNfam1OREdrZHFaSE5nS3Q5RTI0YWhLS1pOUmx5WlRYRUtzdmt1T0dvQXNLZGpHdVBYcTMybGFDY240TzZmZ21qaGZNZnh4SDNuRktHSHZPeXN4VDVmSWc5WlhrV1czenQ2eVVVQ1dCMDdpd3p6N2RCSUpkOUc0bV9RbWh1cU5lemhCNEI1d1ZGcFZHUHV0bGJvc05IUkx1YmRoc3dyUGt2N1BOc1BzMndUd09qY3RrQ0VJWE4wUTVXeWpGQ18wSzVGMmxoQlJyNnNBVVRTMlpwd05XLUZvWjlnTFdzU3c1?oc=5",
+            "source": "The Economic Times",
+            "blurb": "India’s government aims to increase AI labs eightfold by 2027, boosting national research capacity.",
+            "published": "2027-01-01T00:30:00+00:00"
           },
           {
-            "title": "AI could hit 15-20L tech jobs, create 40L new roles: GOI | The Daily Guardian - newspaper",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWDFVTTlaNUVBdVZLZEZ1RlJBbXFwaUxwemVCTTlKS0RQb3ZUbzlQZHdlSGd4bnFqWXlEVWdJeDBzTVp0UURKX0hwcFJtUVQ3SE1PcUM2cDBRa2owQWxINVZjemZEM0hwajRkcndZUnNENXNoUDBTREtEOXliaGpWUHBvWWcwLWJrTUVtdE94OTdaX3V6RXA5UUpMREVPREFTdDhQOVlreEREZmJyNzFnNWJ0dTM?oc=5",
-            "source": "Magzter",
-            "blurb": "India predicts AI could affect 15‑20 L tech jobs and create 40 L new roles.",
-            "published": "2026-12-30T23:13:02+00:00"
+            "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
+            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5",
+            "source": "SiliconANGLE",
+            "blurb": "SpaceXSI launches Grok 5 beta, claiming top performance on SpaceX and Tesla engineering tests.",
+            "published": "2026-12-31T22:35:00+00:00"
           },
           {
-            "title": "Seasoned AI Users Trust ChatGPT and Gemini for Money Decisions",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbG5jOFA1SEVZX2FkeWhsNnRKVmN6MWlQZ1A1ejNraEJOa1lvU3ZYWmRMLUhSWVh0NTl0OGdJWUhIWjJGdi1pdjdtWWY3QkpZekpsMmhVaDR2VlNZQzQxQUp5T2M4a2lKa00yR21GZ0pwVzlkNVJLYlZIRlBiNjRtS3RqaWlFb2RURUgzMDZNdkpleGZpMnJxY013SS1HMlYyM2wwVTZVbi1IOUg0MnUwNXRwSmVQb3lTTlUySw?oc=5",
-            "source": "PYMNTS.com",
-            "blurb": "Seasoned users report trusting ChatGPT and Gemini for personal money decisions.",
-            "published": "2026-12-30T22:04:53+00:00"
+            "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
+            "source": "Reuters",
+            "blurb": "Sovereign funds reduce US holdings, redirecting more capital to Asian markets and AI investments.",
+            "published": "2027-01-01T00:05:03+00:00"
+          },
+          {
+            "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+            "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+            "source": "Hacker News",
+            "blurb": "AI audits of scientific papers spark debate over errors versus fraud, highlighting need for verification tools.",
+            "published": "2026-12-31T22:05:10+00:00"
           }
         ]
       }
