@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:15:19+05:30",
+  "generated_at": "2027-01-01T07:30:06+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -138,51 +138,51 @@
       "schedule": "Mon–Fri · 07:30 IST",
       "bit": 3,
       "report": {
-        "created_at": "2026-12-31T07:30:04+05:30",
-        "headline": "Video AI advances focus on physics, control, and 360° realism",
-        "summary": "New research and tools aim to make AI‑generated video more physically accurate, controllable, and immersive, from 3‑D‑aware PixelWorld to 360° PwP and action‑driven CompWorld, while platforms like Adobe Firefly, ZenMux…",
+        "created_at": "2027-01-01T07:30:04+05:30",
+        "headline": "New benchmarks expose hidden biases and gaps in AI evaluation",
+        "summary": "Today's items reveal how fresh benchmarks uncover bias, safety gaps, and scoring inconsistencies across language, vision, and code models.",
         "items": [
           {
-            "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
-            "url": "https://arxiv.org/abs/2612.47147v1",
-            "source": "arXiv audio & video",
-            "blurb": "PixelWorld aims to generate videos that obey physics by separating 3D simulation from diffusion rendering.",
-            "published": "2026-12-29T18:44:12+00:00"
+            "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+            "url": "https://arxiv.org/abs/2612.48971v1",
+            "source": "arXiv evaluation",
+            "blurb": "LLMs used as short‑answer graders still fall short of human‑human agreement ceiling.",
+            "published": "2026-12-30T17:51:07+00:00"
           },
           {
-            "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360$^\\circ$ Video from Any View via Perspective-Only Adaptation",
-            "url": "https://arxiv.org/abs/2612.46997v1",
-            "source": "arXiv audio & video",
-            "blurb": "PwP creates 360° videos from limited perspective data, easing domain adaptation for driving scenes.",
-            "published": "2026-12-29T17:28:34+00:00"
+            "title": "Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges",
+            "url": "https://arxiv.org/abs/2612.49023v1",
+            "source": "arXiv evaluation",
+            "blurb": "Image‑quality judges rely heavily on accompanying text, letting a single negative line drop scores.",
+            "published": "2026-12-30T18:14:25+00:00"
           },
           {
-            "title": "CompWorld: Compositional Action Control for Video World Models",
-            "url": "https://arxiv.org/abs/2612.46951v1",
-            "source": "arXiv audio & video",
-            "blurb": "CompWorld lets users control video simulations with varied actions like keyboard, mouse, and robot arms.",
-            "published": "2026-12-29T17:01:57+00:00"
+            "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+            "url": "https://arxiv.org/abs/2612.48917v1",
+            "source": "arXiv evaluation",
+            "blurb": "SinhalaSafe provides the first human‑verified safety test for both native and romanized Sinhala.",
+            "published": "2026-12-30T17:26:34+00:00"
           },
           {
-            "title": "Adobe Firefly AI Video Generator: Models, Editing and Audio",
-            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PdnVzOTExV2VwYTVpYjVKSjJTWGY0M05RZERsQ0pkTk5ieUlZeWNQSU5tRVE1NXpqOFRjdkJTamZpNHBiNEJJcGZKWFZIc016T1hyYW1OWkF1ZVNkUFk3eE9LOFU5di04eXg0bTE1a1JnX09YZHfSAXtBVV95cUxQNVdsRjRQVkZuUFJkN3RRbUkxSWtxSWNPNlNhdWpqZTJ5VHpqdUdsR0Jsclh3TmVaWVpkNmYzS3hGN3UxckJNbEhiQzZ3ZmU1RDF4cm1nUkd5Rzl5RXE4NjFjb1lpcmFyblk1MnZtNlQ5dGw2ZVBjUHlvTE0?oc=5",
-            "source": "ProVideo Coalition",
-            "blurb": "Adobe Firefly adds AI video generation with editing and audio features.",
-            "published": "2026-12-30T15:03:16+00:00"
+            "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+            "url": "https://arxiv.org/abs/2612.49058v1",
+            "source": "arXiv evaluation",
+            "blurb": "FinReason Cup introduces an executable pipeline that solves financial questions without any model at prediction time.",
+            "published": "2026-12-30T18:34:34+00:00"
           },
           {
-            "title": "ZenMux Adds Seedance 2.6 Video Generation Model to Its API Platform",
-            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLWtYNTlONHhoam5taVhMTjJhVUlnZE50M1VYVGpiblpwY04yTVRVeElZSFBhajJuN3lMSkpwRXNURGZmejAzenBDc2R4Y2ZVQ2hoY0tMazhjZF83THQ3aUViUWxWNUt5SDJ5OWlhNXgxYXFaMGpsSnE3eVVpeHh6MUtSc29rNEtwdmJDZFF6bm80eTQ1WmI1cGhOaHh5TzZKNjV3MkZoRnVlU3E0bUVza2RjUFFtNEE1bGZWeXJEeFYtanJDOUhzSw?oc=5",
-            "source": "The Des Moines Register",
-            "blurb": "ZenMux offers Seedance 2.6 video model via its API, expanding accessible AI video tools.",
-            "published": "2026-12-30T15:06:03+00:00"
+            "title": "SWE-Bench Pro: The New Benchmark for Evaluating AI Code Engineering Capabilities",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCLVdBRlZvMDZOQXlvMThnNFoyV2E0WGxmUFFsWWJQTjFGVDk3TlZ1dW9xX1pSWkFQbXI0SjRHNnVtU0haZnlIRTVncFlWZGYySS15NmEzNA?oc=5",
+            "source": "Baidu AI Cloud",
+            "blurb": "SWE‑Bench Pro launches a new benchmark measuring AI ability to engineer and fix code.",
+            "published": "2026-12-30T15:51:50+00:00"
           },
           {
-            "title": "AI Video Generation in 2026: Where Seedance Stands and What to Expect from Seedance 3.0",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOFVhV1hUcUZKYW9zdnZ2SFFad1k4VDNZdHpWYXQySEpQdUFBTWI3Qk5ZRlc0UnEwWnM2SU0zLXotLWdvZDhILWN0VWd0YXFpYzljOFNWNmpRVVdyMUwwczdMaEMxWW1aMERFNHY2QW9sbkgxUXBWcWp0c2R5bVpGSTBtR2JMRzBLZlRsQ1V2aVBWWHlCQ0lXd25acmxSdFkwb0lRUEJBWDNBRXdUMWUtRQ?oc=5",
-            "source": "Techloy",
-            "blurb": "Techloy previews Seedance 3.0, outlining future AI video generation trends for 2026.",
-            "published": "2026-12-30T12:34:16+00:00"
+            "title": "Evaluating AI Model Performance: Rational Perspectives on Benchmark Score Discrepancies",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWnAtajdtSUoyVlQ0SkFsOFR5UXlnTEh2c3BLYUpNYnBrZ05MT2sxWG50Ym0zOUV4cVJfWDhlRzQ2d2RnRU1RaGpIanZlaWxFOWsxcW0xMA?oc=5",
+            "source": "Baidu AI Cloud",
+            "blurb": "Baidu outlines rational reasons why benchmark scores can diverge between models.",
+            "published": "2026-12-31T04:47:42+00:00"
           }
         ]
       }
