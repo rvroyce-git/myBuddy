@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:00:17+05:30",
+  "generated_at": "2027-01-01T07:15:19+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -116,30 +116,16 @@
       "schedule": "Daily · 07:15 IST",
       "bit": 2,
       "report": {
-        "created_at": "2026-12-30T07:15:17+05:30",
-        "headline": "AI tools surge: top GitHub repos see hundreds of new stars",
-        "summary": "Hermes‑Agent, Archify, and RAGFlow each added over 400 stars, showing strong interest in AI agents, diagramming and retrieval‑augmented generation.",
+        "created_at": "2027-01-01T07:15:18+05:30",
+        "headline": "Deer‑Flow, a Python SuperAgent framework, surges with 455 new stars, reaching 88k total.",
+        "summary": "Deer‑Flow is an open‑source Python tool that lets AI agents research, code, and create using sandboxes, memory, and sub‑agents. Its 455‑star jump shows strong interest in long‑horizon AI workflows.",
         "items": [
           {
-            "title": "NousResearch/hermes-agent",
-            "url": "https://github.com/NousResearch/hermes-agent",
+            "title": "bytedance/deer-flow",
+            "url": "https://github.com/bytedance/deer-flow",
             "source": "GitHub Trending",
-            "blurb": "Hermes‑Agent, a Python AI assistant, gained 549 stars; useful for developers building adaptable agents.",
-            "published": "2026-12-30T01:43:47+00:00"
-          },
-          {
-            "title": "tt-a1i/archify",
-            "url": "https://github.com/tt-a1i/archify",
-            "source": "GitHub Trending",
-            "blurb": "Archify turns ideas or code into interactive diagrams, earned 405 stars; helps engineers visualize projects quickly.",
-            "published": "2026-12-29T20:57:50+00:00"
-          },
-          {
-            "title": "infiniflow/ragflow",
-            "url": "https://github.com/infiniflow/ragflow",
-            "source": "GitHub Trending",
-            "blurb": "RAGFlow, a Go‑based RAG engine, added 415 stars; serves AI teams needing searchable context databases.",
-            "published": "2026-12-30T01:44:38+00:00"
+            "blurb": "Open‑source Python SuperAgent framework for research, coding, creation; trending with 455 new stars, total 88,304",
+            "published": "2027-01-01T01:41:51+00:00"
           }
         ]
       }
