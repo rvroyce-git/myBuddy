@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:00:10+05:30",
+  "generated_at": "2027-01-01T08:15:03+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -295,16 +295,16 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2026-12-31T08:15:01+05:30",
-        "headline": "MiniCPM-o-5_5 draws attention on Hugging Face",
-        "summary": "The openbmb MiniCPM-o-5_5 model is trending, noted for its any-to-any capability.",
+        "created_at": "2027-01-01T08:15:01+05:30",
+        "headline": "New tool links AI agents to global open data",
+        "summary": "The Hugging Face blog introduces Agentic Resource Discovery 1.0 and Banyan, enabling agents to access and use worldwide open datasets.",
         "items": [
           {
-            "title": "openbmb/MiniCPM-o-5_5",
-            "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
-            "source": "Hugging Face Trending",
-            "blurb": "any-to-any model gaining traction, 702 downloads and 762 likes on Hugging Face",
-            "published": "2026-12-28T07:14:29+00:00"
+            "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+            "url": "https://huggingface.co/blog/agentic-resource-discovery",
+            "source": "Hugging Face Blog",
+            "blurb": "Agentic Resource Discovery 1.0 lets AI agents find and use open data sources.",
+            "published": "2026-12-30T00:00:00+00:00"
           }
         ]
       }
