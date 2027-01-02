@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T06:30:42+05:30",
+  "generated_at": "2027-01-02T07:00:15+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -31,51 +31,44 @@
       "schedule": "Daily · 07:00 IST",
       "bit": 1,
       "report": {
-        "created_at": "2027-01-01T07:00:15+05:30",
-        "headline": "Active exploits hit HaloPSA, VMware, Trellix; ZeroTier breach prompts network rebuild",
-        "summary": "CISA flags actively exploited flaws in HaloPSA, Trellix HX, VMware vCenter and PaperCut. ZeroTier warns of a breach and advises recreating networks; GitHub, Zoho and Google also issue updates.",
+        "created_at": "2027-01-02T07:00:13+05:30",
+        "headline": "Active exploits hit HaloPSA, Foxit, Zapier, iOS, and Nuclei tools",
+        "summary": "CISA warns of actively exploited HaloPSA flaw; Foxit, Zapier, iOS and Nuclei users should patch or revoke credentials now.",
         "items": [
           {
-            "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-            "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
-            "source": "CISA Advisories",
-            "blurb": "CISA adds CVE-2026-160777 HaloPSA authentication bypass; actively exploited.",
-            "published": "2026-12-31T12:00:00+00:00"
-          },
-          {
-            "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-            "url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+            "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+            "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
             "source": "The Hacker News",
-            "blurb": "Eight active flaws hit Trellix HX Console, VMware vCenter, PaperCut NG/MF.",
-            "published": "2026-12-31T08:48:35+00:00"
+            "blurb": "CISA reports active exploitation of HaloPSA (CVE‑2026‑160777, CVSS 9.3); apply the patch immediately.",
+            "published": "2027-01-01T05:47:13+00:00"
           },
           {
-            "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-            "url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+            "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+            "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
             "source": "The Hacker News",
-            "blurb": "ZeroTier breach via suspected zero‑day; users urged to recreate networks.",
-            "published": "2026-12-31T15:17:26+00:00"
+            "blurb": "Foxit Admin Console breach; Microsoft Entra users should revoke compromised app secrets now.",
+            "published": "2027-01-01T07:02:29+00:00"
           },
           {
-            "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
-            "url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+            "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+            "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
             "source": "The Hacker News",
-            "blurb": "GitHub patched a potential issue that could compromise Actions CI/CD workflows.",
-            "published": "2026-12-31T11:54:01+00:00"
+            "blurb": "Zapier breach exposed records and may have leaked API keys; rotate tokens and monitor usage.",
+            "published": "2027-01-01T06:54:38+00:00"
           },
           {
-            "title": "Zoho confirms data breach after hackers compromise employee accounts",
-            "url": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+            "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+            "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
             "source": "BleepingComputer",
-            "blurb": "Zoho breach after social‑engineering attack on employee accounts; data exposed.",
-            "published": "2026-12-31T14:45:30+00:00"
+            "blurb": "New iOS exploit kit d0wnp0ur steals session cookies; keep iOS updated and avoid suspicious sites.",
+            "published": "2027-01-01T13:31:39+00:00"
           },
           {
-            "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
-            "url": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+            "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+            "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
             "source": "The Hacker News",
-            "blurb": "Google rolls out post‑quantum TLS for Android 12+ devices.",
-            "published": "2026-12-31T08:34:19+00:00"
+            "blurb": "ProjectDiscovery’s Nuclei templates were poisoned with credential‑stealing code; update scanner and verify templates.",
+            "published": "2027-01-01T11:20:28+00:00"
           }
         ]
       }
