@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:45:05+05:30",
+  "generated_at": "2027-01-02T06:30:42+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -9,44 +9,16 @@
       "schedule": "Daily · 06:30 IST",
       "bit": 0,
       "report": {
-        "created_at": "2027-01-01T06:30:48+05:30",
-        "headline": "Open‑weight 2.66‑trillion‑parameter model released, boosting accessible AI power",
-        "summary": "Hacker News reports a new 2.66 T‑parameter open‑weight model, while India plans to multiply government AI labs, SpaceXSI tests its Grok 5 beta, and sovereign funds shift capital toward Asia’s AI sector.",
+        "created_at": "2027-01-02T06:30:41+05:30",
+        "headline": "Tiny C program can detect speech without AI",
+        "summary": "A new 18 KB C implementation can recognize spoken words without machine‑learning models. It shows low‑resource speech detection is possible.",
         "items": [
           {
-            "title": "River-1-Base: 2.66T-parameter open-weight model",
-            "url": "https://river.ai/river-1-base",
+            "title": "Detecting speech without AI in just 18 KiB of C",
+            "url": "https://arxiv.org/abs/2612.49265",
             "source": "Hacker News",
-            "blurb": "River‑1‑Base releases a 2.66 trillion‑parameter open‑weight model, expanding large‑scale AI access.",
-            "published": "2026-12-31T18:35:42+00:00"
-          },
-          {
-            "title": "Centre plans to expand government-funded AI labs eightfold by 2027",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYlBCQUlpc1RXT3BzX1dmWEFicEpTUmpibnpHOHZiLTF5djdvTWpXcVVmMV9NZ0V2djdjWnYxZFd6clNOci1DaFBzR2dJcDJNRXBhYXQteFdzM3JQaHd3eXZDa3Q4LXRrQ3BIOTVWZGZ5dTJSZjJ3MURaazM0dVV1UFdqMUozZWdvVGNEckFscmNIQ3Q4R2MydjdSelk1VzQwMTBxOWhIc2Zac0R3cGMyLWJiZVZKbHlSeXVjUlk5NDFNMHhMbDJYZHlBbUFKeHRrOTZJQTdMdDRCUlRIRDFqNlppRdIB6AFBVV95cUxQRUNfam1OREdrZHFaSE5nS3Q5RTI0YWhLS1pOUmx5WlRYRUtzdmt1T0dvQXNLZGpHdVBYcTMybGFDY240TzZmZ21qaGZNZnh4SDNuRktHSHZPeXN4VDVmSWc5WlhrV1czenQ2eVVVQ1dCMDdpd3p6N2RCSUpkOUc0bV9RbWh1cU5lemhCNEI1d1ZGcFZHUHV0bGJvc05IUkx1YmRoc3dyUGt2N1BOc1BzMndUd09qY3RrQ0VJWE4wUTVXeWpGQ18wSzVGMmxoQlJyNnNBVVRTMlpwd05XLUZvWjlnTFdzU3c1?oc=5",
-            "source": "The Economic Times",
-            "blurb": "India’s government aims to increase AI labs eightfold by 2027, boosting national research capacity.",
-            "published": "2027-01-01T00:30:00+00:00"
-          },
-          {
-            "title": "SpaceXSI opens Grok 5 beta, claiming top results on SpaceX and Tesla engineering tests",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOFo2V2Y1OGRmMGlNcXVBalMzOGxxNUJGWnJzcmdSbmZPY0xUX3Exekh3U2JKd2E3Mk9BaElSWFAyWjZWVHJZN2llR0l1Ql9LeFVYb1Y3NTNJVVZtWnNMX0paR1l4dDRQRkFKSk9HbU12eVRMdDlfR0NZUHRsNEIzRW5TMG1TQUgxNy1yT19NeXhCWjJNNlp6cnVVRXAxdUNBRU42M2RvS3JmMzNOMjlkRmRlMUJBQXg3RS15U2JoQQ?oc=5",
-            "source": "SiliconANGLE",
-            "blurb": "SpaceXSI launches Grok 5 beta, claiming top performance on SpaceX and Tesla engineering tests.",
-            "published": "2026-12-31T22:35:00+00:00"
-          },
-          {
-            "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
-            "source": "Reuters",
-            "blurb": "Sovereign funds reduce US holdings, redirecting more capital to Asian markets and AI investments.",
-            "published": "2027-01-01T00:05:03+00:00"
-          },
-          {
-            "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
-            "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
-            "source": "Hacker News",
-            "blurb": "AI audits of scientific papers spark debate over errors versus fraud, highlighting need for verification tools.",
-            "published": "2026-12-31T22:05:10+00:00"
+            "blurb": "18 KB C program detects speech without AI, enabling ultra‑lightweight voice interfaces.",
+            "published": "2027-01-01T20:54:03+00:00"
           }
         ]
       }
