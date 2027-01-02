@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T08:00:05+05:30",
+  "generated_at": "2027-01-02T08:15:03+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -267,16 +267,23 @@
       "schedule": "Daily · 08:15 IST",
       "bit": 6,
       "report": {
-        "created_at": "2027-01-01T08:15:01+05:30",
-        "headline": "New tool links AI agents to global open data",
-        "summary": "The Hugging Face blog introduces Agentic Resource Discovery 1.0 and Banyan, enabling agents to access and use worldwide open datasets.",
+        "created_at": "2027-01-02T08:15:01+05:30",
+        "headline": "Two new open-source AI models appear on Hugging Face: image-to-video and text generation",
+        "summary": "Lightricks released LTX-2.5 for turning images into video, while riverai-org posted River-1-Base for text generation.",
         "items": [
           {
-            "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-            "url": "https://huggingface.co/blog/agentic-resource-discovery",
-            "source": "Hugging Face Blog",
-            "blurb": "Agentic Resource Discovery 1.0 lets AI agents find and use open data sources.",
-            "published": "2026-12-30T00:00:00+00:00"
+            "title": "Lightricks/LTX-2.5",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5",
+            "source": "Hugging Face Trending",
+            "blurb": "Lightricks' LTX-2.5 converts images to video, gaining strong community interest.",
+            "published": "2026-07-23T07:55:24+00:00"
+          },
+          {
+            "title": "riverai-org/River-1-Base",
+            "url": "https://huggingface.co/riverai-org/River-1-Base",
+            "source": "Hugging Face Trending",
+            "blurb": "riverai-org's River-1-Base generates text, showing modest early adoption.",
+            "published": "2026-12-31T02:52:44+00:00"
           }
         ]
       }
