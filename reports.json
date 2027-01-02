@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:00:15+05:30",
+  "generated_at": "2027-01-02T07:45:04+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -160,51 +160,51 @@
       "schedule": "Daily · 07:45 IST",
       "bit": 4,
       "report": {
-        "created_at": "2027-01-01T07:45:03+05:30",
-        "headline": "New AI papers push agents toward real‑world tasks and faster performance",
-        "summary": "Researchers introduced benchmarks for adaptable robots, explored multimodal agents for professional audio‑visual work, and built faster computer‑use agents, while also advancing clinical data models, diffusion…",
+        "created_at": "2027-01-02T07:45:03+05:30",
+        "headline": "New AI papers push robots, LLMs, and privacy‑focused learning toward real‑world use",
+        "summary": "Researchers introduce video‑only training for robot action models, methods to learn from robot failures, and ways to shape LLM behavior with minimal context. Other work tackles long‑context reasoning, federated…",
         "items": [
           {
-            "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
-            "url": "https://arxiv.org/abs/2612.49708v1",
+            "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+            "url": "https://huggingface.co/papers/2612.51192",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "DreamOne lets robots learn physical actions from video alone, aiming to generalize to new tasks.",
+            "published": "2026-12-30T19:00:00+00:00"
+          },
+          {
+            "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+            "url": "https://huggingface.co/papers/2612.51119",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "RoboITT replays robot failures twice, teaching prevention before errors and correction after mistakes.",
+            "published": "2026-12-30T19:00:00+00:00"
+          },
+          {
+            "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+            "url": "https://arxiv.org/abs/2612.51184v1",
             "source": "arXiv AI/CL/LG",
-            "blurb": "Benchmark tests robots’ ability to adapt when users change instructions or the environment.",
-            "published": "2026-12-31T03:48:38+00:00"
+            "blurb": "Minimal inter‑agent context can noticeably alter large language model behavior in multi‑agent settings.",
+            "published": "2026-12-31T18:57:20+00:00"
           },
           {
-            "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
-            "url": "https://huggingface.co/papers/2612.48821",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "SkyCUA predicts actions directly, cutting reasoning delay for real‑time computer use.",
-            "published": "2026-12-29T19:00:00+00:00"
+            "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+            "url": "https://arxiv.org/abs/2612.51130v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Sapience combines fast episodic memory with slow learning to handle long inputs and continual tasks.",
+            "published": "2026-12-31T18:45:25+00:00"
           },
           {
-            "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
-            "url": "https://huggingface.co/papers/2612.48633",
+            "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+            "url": "https://huggingface.co/papers/2612.51060",
             "source": "Hugging Face Daily Papers",
-            "blurb": "Youtu‑VL‑GUI runs on a compact model, controlling Windows, macOS, Ubuntu via screenshots.",
-            "published": "2026-12-29T19:00:00+00:00"
+            "blurb": "ARM‑FAT adds adaptive mixup to federated learning, boosting security against adversarial attacks.",
+            "published": "2026-12-30T19:00:00+00:00"
           },
           {
-            "title": "Omni Agents' Last Exam",
-            "url": "https://huggingface.co/papers/2612.48994",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Omni Agents study if multimodal models can handle full professional audio‑visual workflows.",
-            "published": "2026-12-29T19:00:00+00:00"
-          },
-          {
-            "title": "Learning the dynamics of clinical trajectories during hospitalization",
-            "url": "https://huggingface.co/papers/2612.47620",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "Paper proposes learning patient trajectory dynamics to unify diverse hospital data for many tasks.",
-            "published": "2026-12-29T19:00:00+00:00"
-          },
-          {
-            "title": "R-DiT: Recursive Diffusion Transformers",
-            "url": "https://huggingface.co/papers/2612.48479",
-            "source": "Hugging Face Daily Papers",
-            "blurb": "R‑DiT introduces recursive diffusion transformers, aiming for better generation without huge models.",
-            "published": "2026-12-29T19:00:00+00:00"
+            "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+            "url": "https://arxiv.org/abs/2612.51122v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "LaFreeWM trains world models on unlabeled video, needing only few action labels later.",
+            "published": "2026-12-31T18:42:34+00:00"
           }
         ]
       }
