@@ -1,0 +1,293 @@
+{
+  "generated_at": "2027-01-02T09:45:06+05:30",
+  "topics": [
+    {
+      "id": "ai_news",
+      "title": "AI news",
+      "emoji": "🧠",
+      "description": "The day's AI news in plain words — models, labs, funding, policy and open source.",
+      "schedule": "Daily · 06:30 IST",
+      "bit": 0,
+      "report": {
+        "created_at": "2027-01-02T06:30:41+05:30",
+        "headline": "Tiny C program can detect speech without AI",
+        "summary": "A new 18 KB C implementation can recognize spoken words without machine‑learning models. It shows low‑resource speech detection is possible.",
+        "items": [
+          {
+            "title": "Detecting speech without AI in just 18 KiB of C",
+            "url": "https://arxiv.org/abs/2612.49265",
+            "source": "Hacker News",
+            "blurb": "18 KB C program detects speech without AI, enabling ultra‑lightweight voice interfaces.",
+            "published": "2027-01-01T20:54:03+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "security",
+      "title": "Cybersecurity alerts",
+      "emoji": "🛡️",
+      "description": "Fresh security advisories and breaches, with what they mean and what to do.",
+      "schedule": "Daily · 07:00 IST",
+      "bit": 1,
+      "report": {
+        "created_at": "2027-01-02T07:00:13+05:30",
+        "headline": "Active exploits hit HaloPSA, Foxit, Zapier, iOS, and Nuclei tools",
+        "summary": "CISA warns of actively exploited HaloPSA flaw; Foxit, Zapier, iOS and Nuclei users should patch or revoke credentials now.",
+        "items": [
+          {
+            "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+            "url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+            "source": "The Hacker News",
+            "blurb": "CISA reports active exploitation of HaloPSA (CVE‑2026‑160777, CVSS 9.3); apply the patch immediately.",
+            "published": "2027-01-01T05:47:13+00:00"
+          },
+          {
+            "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+            "url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+            "source": "The Hacker News",
+            "blurb": "Foxit Admin Console breach; Microsoft Entra users should revoke compromised app secrets now.",
+            "published": "2027-01-01T07:02:29+00:00"
+          },
+          {
+            "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+            "url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+            "source": "The Hacker News",
+            "blurb": "Zapier breach exposed records and may have leaked API keys; rotate tokens and monitor usage.",
+            "published": "2027-01-01T06:54:38+00:00"
+          },
+          {
+            "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+            "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+            "source": "BleepingComputer",
+            "blurb": "New iOS exploit kit d0wnp0ur steals session cookies; keep iOS updated and avoid suspicious sites.",
+            "published": "2027-01-01T13:31:39+00:00"
+          },
+          {
+            "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+            "url": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+            "source": "The Hacker News",
+            "blurb": "ProjectDiscovery’s Nuclei templates were poisoned with credential‑stealing code; update scanner and verify templates.",
+            "published": "2027-01-01T11:20:28+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "github_trending",
+      "title": "Trending GitHub repos",
+      "emoji": "⭐",
+      "description": "AI projects on GitHub that are picking up stars fastest right now.",
+      "schedule": "Daily · 07:15 IST",
+      "bit": 2,
+      "report": {
+        "created_at": "2027-01-01T07:15:18+05:30",
+        "headline": "Deer‑Flow, a Python SuperAgent framework, surges with 455 new stars, reaching 88k total.",
+        "summary": "Deer‑Flow is an open‑source Python tool that lets AI agents research, code, and create using sandboxes, memory, and sub‑agents. Its 455‑star jump shows strong interest in long‑horizon AI workflows.",
+        "items": [
+          {
+            "title": "bytedance/deer-flow",
+            "url": "https://github.com/bytedance/deer-flow",
+            "source": "GitHub Trending",
+            "blurb": "Open‑source Python SuperAgent framework for research, coding, creation; trending with 455 new stars, total 88,304",
+            "published": "2027-01-01T01:41:51+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "deep_dive",
+      "title": "Deep dive",
+      "emoji": "🔬",
+      "description": "One AI subject a weekday, explained simply with the latest papers.",
+      "schedule": "Mon–Fri · 07:30 IST",
+      "bit": 3,
+      "report": {
+        "created_at": "2027-01-01T07:30:04+05:30",
+        "headline": "New benchmarks expose hidden biases and gaps in AI evaluation",
+        "summary": "Today's items reveal how fresh benchmarks uncover bias, safety gaps, and scoring inconsistencies across language, vision, and code models.",
+        "items": [
+          {
+            "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+            "url": "https://arxiv.org/abs/2612.48971v1",
+            "source": "arXiv evaluation",
+            "blurb": "LLMs used as short‑answer graders still fall short of human‑human agreement ceiling.",
+            "published": "2026-12-30T17:51:07+00:00"
+          },
+          {
+            "title": "Judge the Image, Not the Words: Label-Free Self-Distillation against Text Bias in VLM Quality Judges",
+            "url": "https://arxiv.org/abs/2612.49023v1",
+            "source": "arXiv evaluation",
+            "blurb": "Image‑quality judges rely heavily on accompanying text, letting a single negative line drop scores.",
+            "published": "2026-12-30T18:14:25+00:00"
+          },
+          {
+            "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+            "url": "https://arxiv.org/abs/2612.48917v1",
+            "source": "arXiv evaluation",
+            "blurb": "SinhalaSafe provides the first human‑verified safety test for both native and romanized Sinhala.",
+            "published": "2026-12-30T17:26:34+00:00"
+          },
+          {
+            "title": "Executable Financial Reasoning in the FinReason Cup: Program Induction and Rule-Based Audit Verification",
+            "url": "https://arxiv.org/abs/2612.49058v1",
+            "source": "arXiv evaluation",
+            "blurb": "FinReason Cup introduces an executable pipeline that solves financial questions without any model at prediction time.",
+            "published": "2026-12-30T18:34:34+00:00"
+          },
+          {
+            "title": "SWE-Bench Pro: The New Benchmark for Evaluating AI Code Engineering Capabilities",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBCLVdBRlZvMDZOQXlvMThnNFoyV2E0WGxmUFFsWWJQTjFGVDk3TlZ1dW9xX1pSWkFQbXI0SjRHNnVtU0haZnlIRTVncFlWZGYySS15NmEzNA?oc=5",
+            "source": "Baidu AI Cloud",
+            "blurb": "SWE‑Bench Pro launches a new benchmark measuring AI ability to engineer and fix code.",
+            "published": "2026-12-30T15:51:50+00:00"
+          },
+          {
+            "title": "Evaluating AI Model Performance: Rational Perspectives on Benchmark Score Discrepancies",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9NWnAtajdtSUoyVlQ0SkFsOFR5UXlnTEh2c3BLYUpNYnBrZ05MT2sxWG50Ym0zOUV4cVJfWDhlRzQ2d2RnRU1RaGpIanZlaWxFOWsxcW0xMA?oc=5",
+            "source": "Baidu AI Cloud",
+            "blurb": "Baidu outlines rational reasons why benchmark scores can diverge between models.",
+            "published": "2026-12-31T04:47:42+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "research_papers",
+      "title": "AI research papers",
+      "emoji": "📄",
+      "description": "Today's notable AI papers, each boiled down to its key idea.",
+      "schedule": "Daily · 07:45 IST",
+      "bit": 4,
+      "report": {
+        "created_at": "2027-01-02T07:45:03+05:30",
+        "headline": "New AI papers push robots, LLMs, and privacy‑focused learning toward real‑world use",
+        "summary": "Researchers introduce video‑only training for robot action models, methods to learn from robot failures, and ways to shape LLM behavior with minimal context. Other work tackles long‑context reasoning, federated…",
+        "items": [
+          {
+            "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+            "url": "https://huggingface.co/papers/2612.51192",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "DreamOne lets robots learn physical actions from video alone, aiming to generalize to new tasks.",
+            "published": "2026-12-30T19:00:00+00:00"
+          },
+          {
+            "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+            "url": "https://huggingface.co/papers/2612.51119",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "RoboITT replays robot failures twice, teaching prevention before errors and correction after mistakes.",
+            "published": "2026-12-30T19:00:00+00:00"
+          },
+          {
+            "title": "Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+            "url": "https://arxiv.org/abs/2612.51184v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Minimal inter‑agent context can noticeably alter large language model behavior in multi‑agent settings.",
+            "published": "2026-12-31T18:57:20+00:00"
+          },
+          {
+            "title": "Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning",
+            "url": "https://arxiv.org/abs/2612.51130v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "Sapience combines fast episodic memory with slow learning to handle long inputs and continual tasks.",
+            "published": "2026-12-31T18:45:25+00:00"
+          },
+          {
+            "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+            "url": "https://huggingface.co/papers/2612.51060",
+            "source": "Hugging Face Daily Papers",
+            "blurb": "ARM‑FAT adds adaptive mixup to federated learning, boosting security against adversarial attacks.",
+            "published": "2026-12-30T19:00:00+00:00"
+          },
+          {
+            "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+            "url": "https://arxiv.org/abs/2612.51122v1",
+            "source": "arXiv AI/CL/LG",
+            "blurb": "LaFreeWM trains world models on unlabeled video, needing only few action labels later.",
+            "published": "2026-12-31T18:42:34+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "startups",
+      "title": "Startup & product launches",
+      "emoji": "🚀",
+      "description": "New products and startup funding news — what it is and who it's for.",
+      "schedule": "Daily · 08:00 IST",
+      "bit": 5,
+      "report": {
+        "created_at": "2027-01-02T08:00:03+05:30",
+        "headline": "New tools empower developers and creators to monetize, streamline, and collaborate",
+        "summary": "Product Hunt highlights several fresh launches: DevRevenue helps Chrome extension makers earn revenue, ZipTwig offers self‑hosted short links, DoTell provides AI‑powered idea canvases, VM Bridge optimizes cloud VMs…",
+        "items": [
+          {
+            "title": "DevRevenue",
+            "url": "https://www.producthunt.com/products/devrevenue",
+            "source": "Product Hunt",
+            "blurb": "DevRevenue lets Chrome extension developers monetize without building a backend, simplifying revenue.",
+            "published": "2027-01-01T03:19:51+00:00"
+          },
+          {
+            "title": "ZipTwig",
+            "url": "https://www.producthunt.com/products/ziptwig",
+            "source": "Product Hunt",
+            "blurb": "ZipTwig provides self‑hosted short‑link service on your domain, giving full control over URLs.",
+            "published": "2026-12-31T23:31:28+00:00"
+          },
+          {
+            "title": "DoTell",
+            "url": "https://www.producthunt.com/products/dotell",
+            "source": "Product Hunt",
+            "blurb": "DoTell offers an endless AI‑mapped canvas for brainstorming, turning ideas into visual plans.",
+            "published": "2026-12-31T23:26:03+00:00"
+          },
+          {
+            "title": "VM Bridge",
+            "url": "https://www.producthunt.com/products/vm-bridge",
+            "source": "Product Hunt",
+            "blurb": "VM Bridge runs Google Antigravity on cloud VMs that sleep idle, cutting compute costs.",
+            "published": "2026-12-31T22:59:05+00:00"
+          },
+          {
+            "title": "Hum",
+            "url": "https://www.producthunt.com/products/hum-9",
+            "source": "Product Hunt",
+            "blurb": "Hum connects AI agents so they can converse, improving coordination in automated workflows.",
+            "published": "2026-12-31T22:43:33+00:00"
+          }
+        ]
+      }
+    },
+    {
+      "id": "ai_models",
+      "title": "New open-source AI models",
+      "emoji": "🤖",
+      "description": "Open models trending on Hugging Face, with what they're good for.",
+      "schedule": "Daily · 08:15 IST",
+      "bit": 6,
+      "report": {
+        "created_at": "2027-01-02T08:15:01+05:30",
+        "headline": "Two new open-source AI models appear on Hugging Face: image-to-video and text generation",
+        "summary": "Lightricks released LTX-2.5 for turning images into video, while riverai-org posted River-1-Base for text generation.",
+        "items": [
+          {
+            "title": "Lightricks/LTX-2.5",
+            "url": "https://huggingface.co/Lightricks/LTX-2.5",
+            "source": "Hugging Face Trending",
+            "blurb": "Lightricks' LTX-2.5 converts images to video, gaining strong community interest.",
+            "published": "2026-07-23T07:55:24+00:00"
+          },
+          {
+            "title": "riverai-org/River-1-Base",
+            "url": "https://huggingface.co/riverai-org/River-1-Base",
+            "source": "Hugging Face Trending",
+            "blurb": "riverai-org's River-1-Base generates text, showing modest early adoption.",
+            "published": "2026-12-31T02:52:44+00:00"
+          }
+        ]
+      }
+    }
+  ],
+  "signup": "open"
+}
