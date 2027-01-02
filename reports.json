@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T07:45:04+05:30",
+  "generated_at": "2027-01-02T08:00:05+05:30",
   "topics": [
     {
       "id": "ai_news",
@@ -217,37 +217,44 @@
       "schedule": "Daily · 08:00 IST",
       "bit": 5,
       "report": {
-        "created_at": "2027-01-01T08:00:04+05:30",
-        "headline": "New AI tools for media creation and security debut on Product Hunt",
-        "summary": "Product Hunt highlighted three fresh tools: Unsloth Creative Studio for local AI‑generated media, 0security for open‑source AI security agents, and blood‑dav, a single‑binary WebDAV solution.",
+        "created_at": "2027-01-02T08:00:03+05:30",
+        "headline": "New tools empower developers and creators to monetize, streamline, and collaborate",
+        "summary": "Product Hunt highlights several fresh launches: DevRevenue helps Chrome extension makers earn revenue, ZipTwig offers self‑hosted short links, DoTell provides AI‑powered idea canvases, VM Bridge optimizes cloud VMs…",
         "items": [
           {
-            "title": "Unsloth Creative Studio",
-            "url": "https://www.producthunt.com/products/unsloth",
+            "title": "DevRevenue",
+            "url": "https://www.producthunt.com/products/devrevenue",
             "source": "Product Hunt",
-            "blurb": "Unsloth Creative Studio lets creators generate images, video, and audio locally with AI, avoiding cloud costs.",
-            "published": "2026-12-31T04:02:02+00:00"
+            "blurb": "DevRevenue lets Chrome extension developers monetize without building a backend, simplifying revenue.",
+            "published": "2027-01-01T03:19:51+00:00"
           },
           {
-            "title": "0security",
-            "url": "https://www.producthunt.com/products/0security",
+            "title": "ZipTwig",
+            "url": "https://www.producthunt.com/products/ziptwig",
             "source": "Product Hunt",
-            "blurb": "0security offers open‑source AI agents that automatically detect and patch security vulnerabilities.",
-            "published": "2026-12-30T17:01:50+00:00"
+            "blurb": "ZipTwig provides self‑hosted short‑link service on your domain, giving full control over URLs.",
+            "published": "2026-12-31T23:31:28+00:00"
           },
           {
-            "title": "blood-dav",
-            "url": "https://www.producthunt.com/products/blood-dav",
+            "title": "DoTell",
+            "url": "https://www.producthunt.com/products/dotell",
             "source": "Product Hunt",
-            "blurb": "blood‑dav provides a single binary WebDAV server written in the Blood language for simple deployment.",
-            "published": "2026-12-30T13:38:47+00:00"
+            "blurb": "DoTell offers an endless AI‑mapped canvas for brainstorming, turning ideas into visual plans.",
+            "published": "2026-12-31T23:26:03+00:00"
           },
           {
-            "title": "UAE Startup Funding 2025: $3.52B Raised",
-            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfVUtONkFrM1VlR3M5Rjc0RmtnYm0xREdmcHNjTG9SaUhxaUhrV2htSXdfWl9NUGJiZDAwQ0xTT2VfeE5LaXNyaW5uRWNmS2hXbllVTXdmcUp0MDBp?oc=5",
-            "source": "Arageek",
-            "blurb": "UAE startups raised $3.52 B in 2025, showing strong regional investor activity.",
-            "published": "2026-12-31T18:34:34+00:00"
+            "title": "VM Bridge",
+            "url": "https://www.producthunt.com/products/vm-bridge",
+            "source": "Product Hunt",
+            "blurb": "VM Bridge runs Google Antigravity on cloud VMs that sleep idle, cutting compute costs.",
+            "published": "2026-12-31T22:59:05+00:00"
+          },
+          {
+            "title": "Hum",
+            "url": "https://www.producthunt.com/products/hum-9",
+            "source": "Product Hunt",
+            "blurb": "Hum connects AI agents so they can converse, improving coordination in automated workflows.",
+            "published": "2026-12-31T22:43:33+00:00"
           }
         ]
       }
